@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "DigiVault iepriekš nav izmantots?"
-  },
   "logInWithPasskey": {
     "message": "Pieteikties ar piekļuves atslēgu"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Ir kādas nebūšanas?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Lejupielādēt un tad kopīgot nepilnību noteikšānas atskaiti ar"
   },
   "bitwardenSupport": {
     "message": "DigiVault atbalsts",

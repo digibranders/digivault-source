@@ -1508,9 +1508,6 @@
   "createAccount": {
     "message": "创建账户"
   },
-  "newToBitwarden": {
-    "message": "DigiVault 新手吗？"
-  },
   "setAStrongPassword": {
     "message": "设置强密码"
   },

@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "سازمان جدید"
   },
-  "addPlan": {
-    "message": "Add plan"
-  },
-  "addPlanDesc": {
-    "message": "You can create a new shared vault with 1 other person for free. If you'd like to store, manage, and share items with more people, you will need to add a new plan first. Just know that some options may require a billing change."
-  },
   "noOrganizationsList": {
     "message": "شما به هیچ سازمانی تعلق ندارید. سازمان‌ها به شما اجازه می‌دهند تا داده‌های خود را با کاربران دیگر به صورت امن به اشتراک بگذارید."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which of your accounts support them."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which accounts in your vault support passkeys for a simpler, passwordless sign-in experience. Learn"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "how passkeys work"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "این حساب متعلق به یک کسب و کار است."
-  },
-  "billingEmail": {
-    "message": "ایمیل صورتحساب"
   },
   "businessName": {
     "message": "نام کسب و کار"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "عیب یابی"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "با مشکلی مواجه شدید؟ گزارش تشخیصی را بارگیری کنید و سپس با دیگران به اشتراک بگذارید"
   },
   "bitwardenSupport": {
     "message": "پشتیبانی DigiVault",

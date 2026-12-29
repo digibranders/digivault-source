@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "Newydd i DigiVault?"
-  },
   "logInWithPasskey": {
     "message": "Mewngofnodi gyda phasgwd"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Yn cael problem?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Lawrlwythwch yna rhannwch yr adroddiad diagnostig gyda"
   },
   "bitwardenSupport": {
     "message": "Cymorth DigiVault",

@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Nová organizace"
   },
-  "addPlan": {
-    "message": "Přidat plán"
-  },
-  "addPlanDesc": {
-    "message": "Můžete vytvořit nový sdílený trezor s 1 další osobou zdarma. Pokud chcete ukládat, spravovat a sdílet položky s více lidmi, musíte nejprve přidat nový tarif. Upozorňujeme, že některé volby mohou vyžadovat změnu fakturace."
-  },
   "noOrganizationsList": {
     "message": "Nepatříte do žádné organizace. Organizace umožňují bezpečné sdílení položek s ostatními uživateli."
   },
@@ -4897,9 +4891,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Přístupové klíče představují bezpečnou alternativu k heslům, která je odolná proti phishingu. Podívejte se, které z Vašich účtů je podporují."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Přístupové klíče představují bezpečnou alternativu k heslům, která je odolná proti phishingu. Podívejte se, které účty ve Vašem trezoru podporují přístupové klíče, a užijte si jednodušší přihlašování bez hesla. Další informace"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "o tom, jak fungují přístupová hesla"
   },
@@ -5696,9 +5687,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Tento účet je vlastněn společností."
-  },
-  "billingEmail": {
-    "message": "E-mail pro fakturaci"
   },
   "businessName": {
     "message": "Název společnosti"
@@ -9244,9 +9232,6 @@
   },
   "troubleshooting": {
     "message": "Řešení problémů"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Máte problém? Stáhněte si a pak sdílejte diagnostický report s"
   },
   "bitwardenSupport": {
     "message": "podporou DigiVault",

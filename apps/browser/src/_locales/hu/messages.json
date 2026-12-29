@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "Új vagyunk a DigiVaultben?"
-  },
   "logInWithPasskey": {
     "message": "Bejelentkezés hozzáférési kulccsal"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Problémát tapasztalunk?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Töltsük le, majd osszuk meg a diagnosztikai jelentést:"
   },
   "bitwardenSupport": {
     "message": "DigiVault támogatás",

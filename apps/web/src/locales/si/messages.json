@@ -2199,9 +2199,6 @@
       }
     }
   },
-  "deleteItemConfirmation": {
-    "message": "Do you really want to send to the trash?"
-  },
   "deletedItem": {
     "message": "Item sent to trash"
   },
@@ -2815,12 +2812,6 @@
   },
   "newOrganization": {
     "message": "නව සංවිධානය"
-  },
-  "addPlan": {
-    "message": "Add plan"
-  },
-  "addPlanDesc": {
-    "message": "You can create a new shared vault with 1 other person for free. If you'd like to store, manage, and share items with more people, you will need to add a new plan first. Just know that some options may require a billing change."
   },
   "noOrganizationsList": {
     "message": "You do not belong to any organizations. Organizations allow you to securely share items with other users."
@@ -4894,9 +4885,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which of your accounts support them."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which accounts in your vault support passkeys for a simpler, passwordless sign-in experience. Learn"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "how passkeys work"
   },
@@ -5693,9 +5681,6 @@
   },
   "accountOwnedBusiness": {
     "message": "This account is owned by a business."
-  },
-  "billingEmail": {
-    "message": "Billing email"
   },
   "businessName": {
     "message": "Business name"
@@ -9242,9 +9227,6 @@
   "troubleshooting": {
     "message": "Troubleshooting"
   },
-  "troubleshootingDiagnosticReport": {
-    "message": "Experiencing an issue? Download then share the diagnostic report with"
-  },
   "bitwardenSupport": {
     "message": "DigiVault support",
     "description": "Link text that follows the troubleshooting description sentence. 'DigiVault' should not be translated."
@@ -11298,9 +11280,6 @@
   },
   "sendUrl": {
     "message": "Send server URL"
-  },
-  "environmentSaved": {
-    "message": "Environment URLs saved"
   },
   "selfHostingTitle": {
     "message": "Self-hosting"

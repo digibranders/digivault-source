@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Neue Organisation"
   },
-  "addPlan": {
-    "message": "Tarif hinzufügen"
-  },
-  "addPlanDesc": {
-    "message": "Du kannst kostenlos einen neuen geteilten Tresor mit einer weiteren Person erstellen. Wenn du Einträge speichern, verwalten und mit weiteren Personen teilen möchtest, musst du zuerst einen neuen Tarif abschließen. Bitte beachte, dass für einige Optionen möglicherweise eine Änderung der Abrechnungsdaten erforderlich ist."
-  },
   "noOrganizationsList": {
     "message": "Du gehörst keiner Organisation an. Organisationen erlauben es dir, Passwörter sicher mit anderen zu teilen."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Passkeys sind eine sichere, gegen Phishing geschützte Alternative zu Passwörtern. Finde heraus, welche Konten in deinem Tresor Passkeys unterstützen."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys sind eine sichere, gegen Phishing geschützte Alternative zu Passwörtern. Finde heraus, welche Konten in deinem Tresor Passkeys unterstützen, um dich einfacher und ohne Passwort anzumelden. Erfahre"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "wie Passkeys funktionieren"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Dieses Konto gehört einem Unternehmen."
-  },
-  "billingEmail": {
-    "message": "Rechnungs-E-Mail-Adresse"
   },
   "businessName": {
     "message": "Firmenname"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Problembehandlung"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Hast du ein Problem? Lade den Diagnosebericht herunter und sende ihn an den"
   },
   "bitwardenSupport": {
     "message": "DigiVault Support",

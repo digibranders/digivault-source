@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "第一次使用 DigiVault？"
-  },
   "logInWithPasskey": {
     "message": "使用通行金鑰登入"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "遇到問題了嗎？"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "下載後將診斷報告分享給"
   },
   "bitwardenSupport": {
     "message": "DigiVault 支援團隊",

@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Нова організація"
   },
-  "addPlan": {
-    "message": "Додати тариф"
-  },
-  "addPlanDesc": {
-    "message": "Ви можете створити нове спільне сховище з ще однією людиною безплатно. Якщо ви хочете зберігати, керувати та ділитися елементами з більшою кількістю  людей, вам потрібно буде додати новий тариф. Деякі варіанти можуть вимагати зміни рахунка."
-  },
   "noOrganizationsList": {
     "message": "Ви не входите до жодної організації. Організації дають змогу безпечно обмінюватися записами з іншими користувачами."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Ключі доступу — це стійка до фішингу альтернатива до паролів. Перегляньте, які ваші облікові записи їх підтримують."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which accounts in your vault support passkeys for a simpler, passwordless sign-in experience. Learn"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "як працюють ключі доступу"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Цей обліковий запис належить компанії."
-  },
-  "billingEmail": {
-    "message": "Адреса електронної пошти для оплати"
   },
   "businessName": {
     "message": "Назва компанії"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Усунення проблем"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Experiencing an issue? Download then share the diagnostic report with"
   },
   "bitwardenSupport": {
     "message": "Підтримка DigiVault",

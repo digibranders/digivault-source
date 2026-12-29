@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "Baru menggunakan DigiVault?"
-  },
   "logInWithPasskey": {
     "message": "Masuk dengan kunci sandi"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Mengalami masalah?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Unduh lalu bagikan laporan diagnostik dengan"
   },
   "bitwardenSupport": {
     "message": "Dukungan DigiVault",

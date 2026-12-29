@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "新增组织"
   },
-  "addPlan": {
-    "message": "添加方案"
-  },
-  "addPlanDesc": {
-    "message": "您可以免费创建一个包含 1 名其他人员的新的共享密码库。如果您希望与更多人存储、管理和共享项目，则需要先添加一个新的方案。请注意，某些选项可能需要更改计费方式。"
-  },
   "noOrganizationsList": {
     "message": "您没有加入任何组织。组织允许您与其他用户安全地共享项目。"
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "通行密钥是一种安全的、防网络钓鱼的密码替代方案。查看您的哪些账户支持通行密钥。"
   },
-  "passkeyLoginReportDesc": {
-    "message": "通行密钥是一种安全的、防网络钓鱼的密码替代方案。查看您的密码库中哪些账户支持通行密钥，以体验更简单的无密码登录。了解"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "通行密钥的工作原理"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "此账户由商业用户拥有。"
-  },
-  "billingEmail": {
-    "message": "计费电子邮箱"
   },
   "businessName": {
     "message": "公司名称"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "故障排除"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "遇到问题了吗？下载诊断报告然后将其分享给"
   },
   "bitwardenSupport": {
     "message": "DigiVault 支持",

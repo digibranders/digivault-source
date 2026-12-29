@@ -2758,9 +2758,6 @@
   "accountOwnedBusiness": {
     "message": "Овај рачун је у власништву предузећа."
   },
-  "billingEmail": {
-    "message": "Имејл куповине"
-  },
   "businessName": {
     "message": "Име фирме"
   },

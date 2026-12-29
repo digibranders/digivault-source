@@ -2816,12 +2816,6 @@
   "newOrganization": {
     "message": "Nova organizacija"
   },
-  "addPlan": {
-    "message": "Add plan"
-  },
-  "addPlanDesc": {
-    "message": "You can create a new shared vault with 1 other person for free. If you'd like to store, manage, and share items with more people, you will need to add a new plan first. Just know that some options may require a billing change."
-  },
   "noOrganizationsList": {
     "message": "Ne pripadaš niti jednoj organizaciji. Organizacije omogućuju sigurno dijeljenje stavki s drugim korisnicima."
   },
@@ -4894,9 +4888,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which of your accounts support them."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which accounts in your vault support passkeys for a simpler, passwordless sign-in experience. Learn"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "how passkeys work"
   },
@@ -5693,9 +5684,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Ovaj je račun vlasništvo tvrtke."
-  },
-  "billingEmail": {
-    "message": "Adresa e-pošte za naplatu"
   },
   "businessName": {
     "message": "Naziv tvrtke"
@@ -9241,9 +9229,6 @@
   },
   "troubleshooting": {
     "message": "Rješavanje problema"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Imaš problem? Preuzmi dijagnostičko izvješće i podijeli ga s"
   },
   "bitwardenSupport": {
     "message": "DigiVault podrškom",

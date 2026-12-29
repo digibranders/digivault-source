@@ -2816,12 +2816,6 @@
   "newOrganization": {
     "message": "新增組織"
   },
-  "addPlan": {
-    "message": "新增方案"
-  },
-  "addPlanDesc": {
-    "message": "您可以免費建立一個與另一人共用的新密碼庫。若您想與更多人一起儲存、管理或分享項目，您需要先新增一個新方案。請留意，某些選項可能會使帳單資訊發生變更。"
-  },
   "noOrganizationsList": {
     "message": "您沒有加入任何組織。組織允許您與其他使用者安全地共用項目。"
   },
@@ -4894,9 +4888,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "通行金鑰是安全且可抵禦網路釣魚的密碼替代方案。查看哪些帳戶支援通行金鑰。"
   },
-  "passkeyLoginReportDesc": {
-    "message": "通行金鑰是安全且可抵禦網路釣魚的密碼替代方案。查看保管庫中哪些帳戶支援通行金鑰，以享有更簡單的無密碼登入體驗。深入了解"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "通行金鑰的運作方式"
   },
@@ -5693,9 +5684,6 @@
   },
   "accountOwnedBusiness": {
     "message": "此帳戶為企業所有。"
-  },
-  "billingEmail": {
-    "message": "計費電子郵件"
   },
   "businessName": {
     "message": "企業名稱"
@@ -9241,9 +9229,6 @@
   },
   "troubleshooting": {
     "message": "疑難排解"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "遇到問題嗎？請下載並將診斷報告分享給"
   },
   "bitwardenSupport": {
     "message": "DigiVault 支援團隊",

@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Nova organização"
   },
-  "addPlan": {
-    "message": "Adicionar plano"
-  },
-  "addPlanDesc": {
-    "message": "Você pode criar um novo cofre compartilhado com mais 1 pessoa gratuitamente. Se quiser armazenar, gerenciar e compartilhar itens com mais pessoas, precisará adicionar um novo plano primeiro. Algumas opções podem exigir uma alteração na cobrança."
-  },
   "noOrganizationsList": {
     "message": "Você não pertence a nenhuma organização. As organizações permitem compartilhar itens com segurança com outros usuários."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Chaves de acesso são uma alternativa segura e resistente a phishing em relação às senhas. Veja quais das suas contas são compatíveis."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Chaves de acesso são uma alternativa segura e resistente a phishing em relação às senhas. Veja quais contas no seu cofre são compatíveis com chaves de acesso para uma experiência mais simples e sem senha. Saiba"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "como as chaves de acesso funcionam"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Esta conta pertence a uma empresa."
-  },
-  "billingEmail": {
-    "message": "E-mail de faturamento"
   },
   "businessName": {
     "message": "Nome da empresa"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Solução de problemas"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Tendo algum problema? Baixe e compartilhe o relatório de diagnóstico com"
   },
   "bitwardenSupport": {
     "message": "Suporte do DigiVault",

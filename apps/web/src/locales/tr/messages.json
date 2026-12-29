@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Yeni kuruluş"
   },
-  "addPlan": {
-    "message": "Paket ekle"
-  },
-  "addPlanDesc": {
-    "message": "1 kişiyle ücretsiz olarak yeni bir paylaşılan kasa oluşturabilirsiniz. Daha fazla kişiyle kayıt saklamak, yönetmek ve paylaşmak isterseniz önce yeni bir paket eklemeniz gerekir. Bazı seçeneklerin faturalandırma değişikliği gerektirebileceğini unutmayın."
-  },
   "noOrganizationsList": {
     "message": "Herhangi bir kuruluşa dahil değilsiniz. Kuruluşlar, kayıtlarınızı diğer kullanıcılarla güvenli bir şekilde paylaşmanıza olanak verir."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Geçiş anahtarları, parolalara karşı güvenli ve kimlik avına dayanıklı bir alternatiftir. Hangi hesaplarınızın bunları desteklediğini görün."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Geçiş anahtarları, parolalara karşı güvenli ve kimlik avına dayanıklı bir alternatiftir. Daha basit, parolasız bir giriş deneyimi için kasanızdaki hangi hesapların geçiş anahtarlarını desteklediğini görün. Şunları öğrenin:"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "geçiş anahtarlarının nasıl çalıştığı"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Bu hesap bir işletmeye aittir."
-  },
-  "billingEmail": {
-    "message": "Fatura için e-posta"
   },
   "businessName": {
     "message": "Firma adı"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Sorun giderme"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Sorun mu yaşıyorsunuz? Tanılama raporunuzu indirip"
   },
   "bitwardenSupport": {
     "message": "DigiVault destek ekibiyle paylaşın",

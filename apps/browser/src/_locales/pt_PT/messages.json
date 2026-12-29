@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Crie a sua conta ou inicie sessão"
   },
-  "newToBitwarden": {
-    "message": "Novo no DigiVault?"
-  },
   "logInWithPasskey": {
     "message": "Iniciar sessão com chave de acesso"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Está a ter algum problema?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Transfira e partilhe o relatório de diagnóstico com o"
   },
   "bitwardenSupport": {
     "message": "suporte do DigiVault⁠",

@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "New to DigiVault?"
-  },
   "logInWithPasskey": {
     "message": "Log in with passkey"
   },
@@ -877,9 +874,6 @@
   "experiencingAnIssue": {
     "message": "Experiencing an issue?"
   },
-  "downloadDiagnosticReportWith": {
-    "message": "Download then share the diagnostic report with"
-  },
   "bitwardenSupport": {
     "message": "DigiVault support",
     "description": "Link text following the troubleshooting description sentence. 'DigiVault' should not be translated."
@@ -1259,9 +1253,6 @@
       }
     }
   },
-  "deleteItemConfirmation": {
-    "message": "Do you really want to send to the trash?"
-  },
   "deletedItem": {
     "message": "Item sent to trash"
   },
@@ -1402,14 +1393,6 @@
     "message": "Unlock to save this login",
     "description": "User prompt to take action in order to save the login they just entered."
   },
-  "saveLogin": {
-    "message": "Save login",
-    "description": "Prompt asking the user if they want to save their login details."
-  },
-  "updateLogin": {
-    "message": "Update existing login",
-    "description": "Prompt asking the user if they want to update an existing login entry."
-  },
   "loginSaveSuccess": {
     "message": "Login saved",
     "description": "Message displayed when login details are successfully saved."
@@ -1442,14 +1425,6 @@
   "nextSecurityTaskAction": {
     "message": "Change next password",
     "description": "Message prompting user to undertake completion of another security task."
-  },
-  "saveFailure": {
-    "message": "Error saving",
-    "description": "Error message shown when the system fails to save login details."
-  },
-  "saveFailureDetails": {
-    "message": "Oh no! We couldn't save this. Try entering the details manually.",
-    "description": "Detailed error message shown when saving login details fails."
   },
   "changePasswordWarning": {
     "message": "After changing your password, you will need to log in with your new password. Active sessions on other devices will be logged out within one hour."
@@ -2198,9 +2173,6 @@
   },
   "sendUrl": {
     "message": "Send server URL"
-  },
-  "environmentSaved": {
-    "message": "Environment URLs saved"
   },
   "showAutoFillMenuOnFormFields": {
     "message": "Show autofill menu on form fields",
@@ -5176,10 +5148,6 @@
     "message": "Unlock your account to view matching logins",
     "description": "Text to display in overlay when the account is locked."
   },
-  "unlockYourAccountToViewAutofillSuggestions": {
-    "message": "Unlock your account to view autofill suggestions",
-    "description": "Text to display in overlay when the account is locked."
-  },
   "unlockAccount": {
     "message": "Unlock account",
     "description": "Button text to display in overlay when the account is locked."
@@ -7734,9 +7702,6 @@
   },
   "unlockPinSet": {
     "message": "Unlock PIN set"
-  },
-  "authenticating": {
-    "message": "Authenticating"
   },
   "fillGeneratedPassword": {
     "message": "Fill generated password",

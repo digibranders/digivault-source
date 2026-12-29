@@ -2816,12 +2816,6 @@
   "newOrganization": {
     "message": "Uus organisatsioon"
   },
-  "addPlan": {
-    "message": "Add plan"
-  },
-  "addPlanDesc": {
-    "message": "You can create a new shared vault with 1 other person for free. If you'd like to store, manage, and share items with more people, you will need to add a new plan first. Just know that some options may require a billing change."
-  },
   "noOrganizationsList": {
     "message": "Sa ei kuulu ühessegi organisatsiooni. Organisatsioonid võimaldavad sul kirjeid turvaliselt teiste kasutajatega jagada."
   },
@@ -4894,9 +4888,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which of your accounts support them."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys are a secure, phishing-resistant alternative to passwords. See which accounts in your vault support passkeys for a simpler, passwordless sign-in experience. Learn"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "how passkeys work"
   },
@@ -5693,9 +5684,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Seda kontot omab ettevõte."
-  },
-  "billingEmail": {
-    "message": "Arve saaja e-posti aadress"
   },
   "businessName": {
     "message": "Ettevõtte nimi"
@@ -9242,9 +9230,6 @@
   "troubleshooting": {
     "message": "Troubleshooting"
   },
-  "troubleshootingDiagnosticReport": {
-    "message": "Experiencing an issue? Download then share the diagnostic report with"
-  },
   "bitwardenSupport": {
     "message": "DigiVault support",
     "description": "Link text that follows the troubleshooting description sentence. 'DigiVault' should not be translated."
@@ -11298,9 +11283,6 @@
   },
   "sendUrl": {
     "message": "Send server URL"
-  },
-  "environmentSaved": {
-    "message": "Environment URLs saved"
   },
   "selfHostingTitle": {
     "message": "Self-hosting"

@@ -1502,9 +1502,6 @@
   "createAccount": {
     "message": "បង្កើតគណនី"
   },
-  "newToBitwarden": {
-    "message": "ថ្មីចំពោះ DigiVault?"
-  },
   "setAStrongPassword": {
     "message": "កំណត់ពាក្យសម្ងាត់ដ៏រឹងមាំ"
   },
@@ -7878,9 +7875,6 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send sensitive files without the risk"
-  },
-  "fileSendUpgradeDescription": {
-    "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments."
   },
   "fileSendUnlockEncrypted": {
     "message": "End-to-end encrypted"

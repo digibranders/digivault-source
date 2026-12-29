@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "Berria DigiVaulten?"
-  },
   "logInWithPasskey": {
     "message": "Sartu giltz orokorrarekin"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Arazo bat duzu?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Deskargatu eta gero partekatu diagnostiko-txostena honekin"
   },
   "bitwardenSupport": {
     "message": "DigiVault laguntza",

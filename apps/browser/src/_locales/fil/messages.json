@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "Bago sa DigiVault?"
-  },
   "logInWithPasskey": {
     "message": "Mag-log in gamit ang passkey"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Nakakaranas ng isyu?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "I-download at ibahagi ang diagnostic report sa"
   },
   "bitwardenSupport": {
     "message": "DigiVault support",

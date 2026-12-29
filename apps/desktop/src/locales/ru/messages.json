@@ -1508,9 +1508,6 @@
   "createAccount": {
     "message": "Создать аккаунт"
   },
-  "newToBitwarden": {
-    "message": "Впервые на DigiVault?"
-  },
   "setAStrongPassword": {
     "message": "Задайте надежный пароль"
   },

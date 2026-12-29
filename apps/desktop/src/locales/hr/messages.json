@@ -1508,9 +1508,6 @@
   "createAccount": {
     "message": "Stvori račun"
   },
-  "newToBitwarden": {
-    "message": "Novi u DigiVaultu?"
-  },
   "setAStrongPassword": {
     "message": "Postavi jaku lozinku"
   },
@@ -2706,9 +2703,6 @@
   },
   "passwordProtected": {
     "message": "Zaštićeno lozinkom"
-  },
-  "passwordProtectedOptionDescription": {
-    "message": "DigiVault omogućuje dijeljenje trezora s drugima pomoću organizacijskog računa. Za više informacija posjeti DigiVault. com."
   },
   "exportTypeHeading": {
     "message": "Tip izvoza"
@@ -7884,9 +7878,6 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send sensitive files without the risk"
-  },
-  "fileSendUpgradeDescription": {
-    "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments."
   },
   "fileSendUnlockEncrypted": {
     "message": "End-to-end encrypted"

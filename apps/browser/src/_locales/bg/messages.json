@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Създайте акаунт или се впишете"
   },
-  "newToBitwarden": {
-    "message": "За пръв път ли ползвате DigiVault?"
-  },
   "logInWithPasskey": {
     "message": "Вписване със секретен ключ"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Имате проблем?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Свалете и после споделете доклада от диагностиката чрез"
   },
   "bitwardenSupport": {
     "message": "поддръжката на DigiVault",

@@ -2816,12 +2816,6 @@
   "newOrganization": {
     "message": "Nieuwe organisatie"
   },
-  "addPlan": {
-    "message": "Abonnement toevoegen"
-  },
-  "addPlanDesc": {
-    "message": "Je kunt gratis een nieuwe gedeelde kluis aanmaken  met 1 andere persoon. Als je items met meer mensen wilt bewaren, beheren en delen, moet je eerst een nieuw abonnement toevoegen. Weet dat sommige opties mogelijk een wijziging in de factuur vereisen."
-  },
   "noOrganizationsList": {
     "message": "Je behoort niet tot een organisatie. Via organisaties deel je je items veilig met andere gebruikers."
   },
@@ -4894,9 +4888,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Passkeys zijn een veilig, phishing-resistent alternatief voor wachtwoorden. Zie welke van je accounts deze ondersteunen."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys zijn een veilig, phishing-resistent alternatief voor wachtwoorden. Zie welke accounts in je kluis ondersteuning hebben voor passkeys voor een eenvoudigere, wachtwoordloze aanmeldervaring. Lees"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "hoe passkeys werken"
   },
@@ -5693,9 +5684,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Dit account is eigendom van een bedrijf."
-  },
-  "billingEmail": {
-    "message": "E-mailadres voor facturering"
   },
   "businessName": {
     "message": "Bedrijfsnaam"
@@ -9241,9 +9229,6 @@
   },
   "troubleshooting": {
     "message": "Probleemoplossing"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Probleem ervaren? Download het diagnostische rapport en deel het met"
   },
   "bitwardenSupport": {
     "message": "DigiVault-ondersteuning",

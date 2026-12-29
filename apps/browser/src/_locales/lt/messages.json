@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "Pirmą kartą „DigiVault“?"
-  },
   "logInWithPasskey": {
     "message": "Prisijungti naudojant prieigos raktą"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Susidūrėte su problema?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Atsisiųskite ir bendrinkite diagnostikos ataskaitą su"
   },
   "bitwardenSupport": {
     "message": "DigiVault palaikymas",

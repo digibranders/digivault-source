@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Ny organisation"
   },
-  "addPlan": {
-    "message": "Lägg till abonnemang"
-  },
-  "addPlanDesc": {
-    "message": "Du kan kostnadsfritt skapa ett nytt delat valv med 1 annan person. Om du vill lagra, hantera och dela objekt med fler personer måste du först lägga till ett nytt abonnemang. Tänk på att vissa alternativ kan kräva en ändring av faktureringen."
-  },
   "noOrganizationsList": {
     "message": "Du tillhör inte några organisationer. Organisationer möjliggör säker delning av objekt med andra användare."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Passkeys är ett säkert och nätfiskeresistent alternativ till lösenord. Se vilka av dina konton som stöder dem."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Passkeys är ett säkert och nätfiskeresistent alternativ till lösenord. Se vilka konton i valvet som stöder passkeys för en enklare inloggning utan lösenord. Läs"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "hur passkeys fungerar"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Detta konto ägs av ett företag."
-  },
-  "billingEmail": {
-    "message": "E-postadress för fakturering"
   },
   "businessName": {
     "message": "Företagsnamn"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Felsökning"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Har du problem? Hämta och dela sedan diagnosrapporten med"
   },
   "bitwardenSupport": {
     "message": "DigiVault support",

@@ -1508,9 +1508,6 @@
   "createAccount": {
     "message": "계정 만들기"
   },
-  "newToBitwarden": {
-    "message": "DigiVault이 처음 이신가요?"
-  },
   "setAStrongPassword": {
     "message": "강력한 비밀번호 설정"
   },
@@ -7884,9 +7881,6 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send sensitive files without the risk"
-  },
-  "fileSendUpgradeDescription": {
-    "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments."
   },
   "fileSendUnlockEncrypted": {
     "message": "End-to-end encrypted"

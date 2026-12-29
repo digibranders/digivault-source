@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "เพิ่งเคยใช้งาน DigiVault ใช่หรือไม่"
-  },
   "logInWithPasskey": {
     "message": "เข้าสู่ระบบด้วยพาสคีย์"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "พบปัญหาหรือไม่?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "ดาวน์โหลดแล้วแชร์รายงานการวินิจฉัยกับ"
   },
   "bitwardenSupport": {
     "message": "ฝ่ายสนับสนุน DigiVault",

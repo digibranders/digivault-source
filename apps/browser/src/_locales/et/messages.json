@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "Esimene kord?"
-  },
   "logInWithPasskey": {
     "message": "Logi sisse pääsuvõtmega"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Kas sul on probleem?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Laadi alla ja jagage diagnostikaaruannet"
   },
   "bitwardenSupport": {
     "message": "DigiVaulti tugi",

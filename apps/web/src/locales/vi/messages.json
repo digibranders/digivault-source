@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Tổ chức mới"
   },
-  "addPlan": {
-    "message": "Thêm gói"
-  },
-  "addPlanDesc": {
-    "message": "You can create a new shared vault with 1 other person for free. If you'd like to store, manage, and share items with more people, you will need to add a new plan first. Just know that some options may require a billing change."
-  },
   "noOrganizationsList": {
     "message": "Bạn chưa thuộc tổ chức nào. Tổ chức sẽ cho phép bạn chia sẻ các mục với người dùng khác một cách bảo mật."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Mã khóa là một phương thức thay thế mật khẩu an toàn và có khả năng chống lừa đảo. Hãy xem những tài khoản nào của bạn hỗ trợ mã khóa."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Mã khóa là một phương thức thay thế mật khẩu an toàn và có khả năng chống lừa đảo. Hãy xem những tài khoản nào trong kho lưu trữ của bạn hỗ trợ mã khóa để có trải nghiệm đăng nhập đơn giản hơn mà không cần mật khẩu. Tìm hiểu"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "cách mã khóa hoạt động"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Tài khoản này thuộc sở hữu của một doanh nghiệp."
-  },
-  "billingEmail": {
-    "message": "Email thanh toán"
   },
   "businessName": {
     "message": "Tên doanh nghiệp"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Khắc phục sự cố"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Gặp phải sự cố? Tải xuống sau đó chia sẻ báo cáo chẩn đoán với"
   },
   "bitwardenSupport": {
     "message": "bộ phận hỗ trợ DigiVault",

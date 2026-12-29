@@ -1508,9 +1508,6 @@
   "createAccount": {
     "message": "கணக்கை உருவாக்கு"
   },
-  "newToBitwarden": {
-    "message": "DigiVault க்குப் புதியவரா?"
-  },
   "setAStrongPassword": {
     "message": "ஒரு வலிமையான கடவுச்சொல்லை அமை"
   },
@@ -7884,9 +7881,6 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send sensitive files without the risk"
-  },
-  "fileSendUpgradeDescription": {
-    "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments."
   },
   "fileSendUnlockEncrypted": {
     "message": "End-to-end encrypted"

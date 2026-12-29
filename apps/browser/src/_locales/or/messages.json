@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "DigiVault ପାଇଁ ନୂଆ କି?"
-  },
   "logInWithPasskey": {
     "message": "ପାସ୍କି ସହିତ ଲଗ୍ ଇନ୍ କରନ୍ତୁ"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "ଏକ ସମସ୍ୟାର ସମ୍ମୁଖୀନ ହେଉଛନ୍ତି କି?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "ଡାଇଗ୍ନୋଷ୍ଟିକ୍ ରିପୋର୍ଟ ଡାଉନଲୋଡ୍ କରନ୍ତୁ ତାପରେ ସେୟାର କରନ୍ତୁ"
   },
   "bitwardenSupport": {
     "message": "DigiVault ସହାୟତା",

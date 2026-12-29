@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Yeni təşkilat"
   },
-  "addPlan": {
-    "message": "Plan əlavə et"
-  },
-  "addPlanDesc": {
-    "message": "Yeni bir paylaşımlı qovluğu ödənişsiz olaraq başqa 1 nəfərlə yarada bilərsiniz. Elementləri daha çox insanla saxlamaq, idarə etmək və paylaşmaq istəyirsinizsə, əvvəlcə yeni bir plan əlavə etməlisiniz. Bilməyiniz lazımdır ki, bəzi seçənəklər fakturada dəyişiklik tələb edə bilər."
-  },
   "noOrganizationsList": {
     "message": "Heç bir təşkilata aid deyilsiniz. Təşkilatlar, elementlərinizi digər istifadəçilərlə güvənli şəkildə paylaşmağınızı təmin edir."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Keçid açarları parollara görə daha təhlükəsizdir və fişinq qarşı davamlıdır. Hansı hesablarınızın onları dəstəklədiyini görün."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Keçid açarları parollara görə daha təhlükəsizdir və fişinq qarşı davamlıdır. Daha asan və parolsuz daxil olma təcrübəsi üçün seyfinizdəki hansı hesabların keçid açarlarını dəstəklədiyini görün. Öyrən"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "keçid açarları necə çalışır"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Bu hesab bir biznesə aiddir."
-  },
-  "billingEmail": {
-    "message": "Faktura e-poçtu"
   },
   "businessName": {
     "message": "Biznes adı"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Problemlərin aradan qaldırılması"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Çətinliyiniz var? Diaqnostika hesabatını endirib paylaşın"
   },
   "bitwardenSupport": {
     "message": "DigiVault dəstək",

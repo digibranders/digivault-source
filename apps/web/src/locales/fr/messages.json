@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Nouvelle organisation"
   },
-  "addPlan": {
-    "message": "Ajouter un plan"
-  },
-  "addPlanDesc": {
-    "message": "Vous pouvez créer un nouveau coffre partagé avec une autre personne gratuitement. Si vous souhaitez stocker, gérer et partager des éléments avec plus de personnes, vous devrez d'abord ajouter un nouvel abonnement. Sachez simplement que certaines options peuvent nécessiter un changement de facturation."
-  },
   "noOrganizationsList": {
     "message": "Vous ne faites partie d'aucune organisation. Les organisations vous permettent de partager des éléments de façon sécurisée avec d'autres utilisateurs."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Les clés d'accès sont une alternative sécuritaire et résistante à l'hameçonnage des mots de passe. Voyez ceux de vos comptes qui les supportent."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Les clés d'accès sont une alternative sécuritaire et résistante à l'hameçonnage des mots de passe. Voyez les comptes de votre coffre qui supportent les clés d'accès pour une expérience de connexion simplifiée et sans mot de passe. Apprenez"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "comment fonctionnent les clés d'accès"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Ce compte est détenu par une entreprise."
-  },
-  "billingEmail": {
-    "message": "Courriel de facturation"
   },
   "businessName": {
     "message": "Nom de l'entreprise"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Dépannage"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Vous rencontrez un problème ? Téléchargez puis partagez le rapport de diagnostic avec"
   },
   "bitwardenSupport": {
     "message": "Support DigiVault",

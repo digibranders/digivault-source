@@ -1214,9 +1214,6 @@
       }
     }
   },
-  "deleteItemConfirmation": {
-    "message": "Do you really want to send to the trash?"
-  },
   "deletedItem": {
     "message": "Item sent to trash"
   },
@@ -1501,9 +1498,6 @@
   },
   "createAccount": {
     "message": "Create account"
-  },
-  "newToBitwarden": {
-    "message": "New to DigiVault?"
   },
   "setAStrongPassword": {
     "message": "Set a strong password"
@@ -1845,9 +1839,6 @@
   },
   "sendUrl": {
     "message": "Send server URL"
-  },
-  "environmentSaved": {
-    "message": "Environment URLs saved"
   },
   "ok": {
     "message": "Ok"
@@ -7878,9 +7869,6 @@
   },
   "fileSendUpgradeTitle": {
     "message": "Send sensitive files without the risk"
-  },
-  "fileSendUpgradeDescription": {
-    "message": "Send files like tax returns, contracts, and IDs securely — and skip the risky email attachments."
   },
   "fileSendUnlockEncrypted": {
     "message": "End-to-end encrypted"

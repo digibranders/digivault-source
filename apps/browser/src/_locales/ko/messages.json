@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Create your account or log in"
   },
-  "newToBitwarden": {
-    "message": "DigiVault을 처음 이용하시나요?"
-  },
   "logInWithPasskey": {
     "message": "패스키를 사용하여 로그인하기"
   },
@@ -873,9 +870,6 @@
   },
   "experiencingAnIssue": {
     "message": "문제가 발생했나요?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "진단 보고서를 다운로드한 후 공유하세요"
   },
   "bitwardenSupport": {
     "message": "DigiVault 지원",

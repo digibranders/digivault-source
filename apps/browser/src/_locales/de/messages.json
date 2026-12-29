@@ -32,9 +32,6 @@
   "createYourAccountOrLogIn": {
     "message": "Erstelle dein Konto oder melde dich an"
   },
-  "newToBitwarden": {
-    "message": "Neu bei DigiVault?"
-  },
   "logInWithPasskey": {
     "message": "Mit Passkey anmelden"
   },
@@ -876,9 +873,6 @@
   },
   "experiencingAnIssue": {
     "message": "Hast du ein Problem?"
-  },
-  "downloadDiagnosticReportWith": {
-    "message": "Lade den Diagnosebericht herunter und sende ihn an den"
   },
   "bitwardenSupport": {
     "message": "DigiVault Support",
@@ -1977,9 +1971,6 @@
   },
   "premiumManage": {
     "message": "Mitgliedschaft verwalten"
-  },
-  "premiumManageAlert": {
-    "message": "Du kannst deine Mitgliedschaft im DigiVault.com Webtresor verwalten. Möchtest du die Seite jetzt aufrufen?"
   },
   "premiumRefresh": {
     "message": "Mitgliedschaft erneuern"

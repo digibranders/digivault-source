@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Organització nova"
   },
-  "addPlan": {
-    "message": "Afegeix un pla"
-  },
-  "addPlanDesc": {
-    "message": "Podeu crear gratuïtament una caixa forta compartida nova amb 1 altra persona. Si voleu desar, gestionar i compartir elements amb més persones, primer haureu d'afegir un pla nou. Tingueu en compte que algunes opcions poden requerir un canvi de facturació."
-  },
   "noOrganizationsList": {
     "message": "No pertanyeu a cap organització. Les organitzacions permeten compartir elements amb altres usuaris de forma segura."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Les claus d'accés són una alternativa a les contrasenyes segura i resistent a la pesca de credencials. Vegeu quins dels vostres comptes les admeten."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Les claus d'accés són una alternativa a les contrasenyes segura i resistent a la pesca de credencials. Vegeu quins comptes de la vostra caixa forta admeten claus d'accés per iniciar sessió de manera més senzilla i sense contrasenya. Més informació sobre"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "com funcionen les claus d'accés"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Aquest compte és propietat d'una empresa."
-  },
-  "billingEmail": {
-    "message": "Correu electrònic de facturació"
   },
   "businessName": {
     "message": "Nom comercial"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Resolució de problemes"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Experiencing an issue? Download then share the diagnostic report with"
   },
   "bitwardenSupport": {
     "message": "DigiVault support",

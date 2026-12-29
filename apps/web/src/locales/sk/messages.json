@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Nová organizácia"
   },
-  "addPlan": {
-    "message": "Pridať predplatné"
-  },
-  "addPlanDesc": {
-    "message": "Zadarmo môžete vytvoriť novy trezor zdieľaný s 1 ďalšou osobou. Ak chcete ukladať, spravovať a zdieľať položky s viacerými ľuďmi, musíte najskôr pridať predplatné. Niektoré možnosti predplatného môžu vyžadovať zmenu účtovania."
-  },
   "noOrganizationsList": {
     "message": "Nie ste členom žiadnej organizácie. Organizácie umožňujú bezpečne zdieľať položky s ostatnými používateľmi."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "Prístupové kľúče sú bezpečná alternatíva k heslám odolná voči phishingu. Pozrite sa ktoré vaše kontá ich podporujú."
   },
-  "passkeyLoginReportDesc": {
-    "message": "Prístupové kľúče sú bezpečná alternatíva k heslám odolná voči phishingu. Pozrite sa ktoré vaše kontá ich podporujú pre jednoduchšie prihlasovanie bez hesla. Naučte sa"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "ako prístupové kľúče fungujú"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Tento účet je vo vlastníctve firmy."
-  },
-  "billingEmail": {
-    "message": "Fakturačný e-mail"
   },
   "businessName": {
     "message": "Obchodné meno"
@@ -9248,9 +9236,6 @@
   "troubleshooting": {
     "message": "Riešenie problémov"
   },
-  "troubleshootingDiagnosticReport": {
-    "message": "Zaznamenali ste problém? Stiahnite a zdieľajte diagnostický report s"
-  },
   "bitwardenSupport": {
     "message": "podporou DigiVaultu",
     "description": "Link text that follows the troubleshooting description sentence. 'DigiVault' should not be translated."
@@ -11304,9 +11289,6 @@
   },
   "sendUrl": {
     "message": "URL adresa pre Send"
-  },
-  "environmentSaved": {
-    "message": "Environment URLs saved"
   },
   "selfHostingTitle": {
     "message": "Vlastný hosting"

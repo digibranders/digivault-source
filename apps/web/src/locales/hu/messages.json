@@ -2822,12 +2822,6 @@
   "newOrganization": {
     "message": "Új szervezet"
   },
-  "addPlan": {
-    "message": "Add plan"
-  },
-  "addPlanDesc": {
-    "message": "Létrehozhatunk egy új megosztott széfet 1 másik személlyel ingyenesen. Ha több emberrel szeretnénk tárolni, kezelni és megosztani elemeket, először új csomagott kell hozzáadni. Egyes opciók számlázási változtatást igényelhetnek."
-  },
   "noOrganizationsList": {
     "message": "Még nem tartozunk egyik szervezethez sem. A szervezetek lehetővé teszik az elemek megosztását más felhasználókkal."
   },
@@ -4900,9 +4894,6 @@
   "passkeyLoginReportMenuDesc": {
     "message": "A belépő kulcsok a jelszavak biztonságos, adathalászatnak ellenálló alternatívája. Nézzük meg, melyik fiók támogatja ezeket."
   },
-  "passkeyLoginReportDesc": {
-    "message": "A belépő kulcsok a jelszavak biztonságos, adathalászatnak ellenálló alternatívája. Tekintsük meg, hogy a széf támogató kulcsok mely fiókjai támogatják az egyszerűbb, jelszó nélküli bejelentkezési élményt. További információ:"
-  },
   "passkeyLoginReportHowTheyWork": {
     "message": "hogyan működnek a belépő kulcsok"
   },
@@ -5699,9 +5690,6 @@
   },
   "accountOwnedBusiness": {
     "message": "Ez a fiók egy vállalkozás tulajdonában van."
-  },
-  "billingEmail": {
-    "message": "Számlázási email cím"
   },
   "businessName": {
     "message": "Vállalkozás neve"
@@ -9247,9 +9235,6 @@
   },
   "troubleshooting": {
     "message": "Hibaelhárítás"
-  },
-  "troubleshootingDiagnosticReport": {
-    "message": "Problémát tapasztalunk? Töltsük le, majd osszuk meg a diagnosztikai jelentést:"
   },
   "bitwardenSupport": {
     "message": "DigiVault támogatás",

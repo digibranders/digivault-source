@@ -1508,9 +1508,6 @@
   "createAccount": {
     "message": "Δημιουργία λογαριασμού"
   },
-  "newToBitwarden": {
-    "message": "Μόλις ήρθες στο DigiVault;"
-  },
   "setAStrongPassword": {
     "message": "Ορίστε έναν ισχυρό κωδικό πρόσβασης"
   },
