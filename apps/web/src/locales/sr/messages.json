@@ -14,14 +14,8 @@
   "accessIntelligence": {
     "message": "Приступи интелигенцији"
   },
-  "riskInsights": {
-    "message": "Увид у ризик"
-  },
   "passwordRisk": {
     "message": "Ризик од лозинке"
-  },
-  "reviewAtRiskPasswords": {
-    "message": "Прегледај ризичне лозинке (слабе, изложене или поново коришћене) у апликацијама. Изабери своје најкритичније апликације да би дао приоритет безбедносним радњама како би твоји корисници адресирали ризичне лозинке."
   },
   "dataLastUpdated": {
     "message": "Подаци су последњи пут ажурирани: $DATE$",
@@ -44,26 +38,8 @@
   "cannotRestoreAccessError": {
     "message": "Није могуће повратити приступ организацији"
   },
-  "allApplicationsWithCount": {
-    "message": "Све апликације ($COUNT$)",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "3"
-      }
-    }
-  },
   "createNewLoginItem": {
     "message": "Креирајте нову ставку за пријаву"
-  },
-  "criticalApplicationsWithCount": {
-    "message": "Критичне апликације ($COUNT$)",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "3"
-      }
-    }
   },
   "notifiedMembersWithCount": {
     "message": "Обавештени чланови ($COUNT$)",
@@ -73,27 +49,6 @@
         "example": "3"
       }
     }
-  },
-  "noAppsInOrgTitle": {
-    "message": "Није пронађена ниједна апликација у $ORG NAME$",
-    "placeholders": {
-      "org name": {
-        "content": "$1",
-        "example": "Company Name"
-      }
-    }
-  },
-  "noAppsInOrgDescription": {
-    "message": "Док корисници чувају пријаве, апликације се појављују овде, приказујући све ризичне лозинке. Означите критичне апликације и обавестите кориснике да ажурирају лозинке."
-  },
-  "noCriticalAppsTitle": {
-    "message": "Нисте означили ниједну апликацију као критичну"
-  },
-  "noCriticalAppsDescription": {
-    "message": "Изаберите своје најкритичније апликације да бисте открили ризичне лозинке и обавестите кориснике да промене те лозинке."
-  },
-  "markCriticalApps": {
-    "message": "Означите критичне апликације"
   },
   "markAppAsCritical": {
     "message": "Означите апликацију као критичну"
@@ -137,9 +92,6 @@
       }
     }
   },
-  "atRiskMembersDescription": {
-    "message": "Ови чланови се пријављују у апликације са слабим, откривеним или поново коришћеним лозинкама."
-  },
   "atRiskMembersDescriptionNone": {
     "message": "Нема чланова пријављена у апликације са слабим, откривеним или поново коришћеним лозинкама."
   },
@@ -175,12 +127,6 @@
   },
   "totalApplications": {
     "message": "Укупно апликација"
-  },
-  "unmarkAsCriticalApp": {
-    "message": "Уклони ознаку критичне апликације"
-  },
-  "criticalApplicationSuccessfullyUnmarked": {
-    "message": "Успешно уклоњена ознака са критичне апликације"
   },
   "whatTypeOfItem": {
     "message": "Који је ово тип елемента?"
@@ -501,9 +447,6 @@
   "folderName": {
     "message": "Име фасцикле"
   },
-  "folderHintText": {
-    "message": "Угнездите фасциклу додавањем имена надређене фасцкле праћеног знаком „/“. Пример: Друштвени/Форуми"
-  },
   "deleteFolderPermanently": {
     "message": "Да ли сте сигурни да желите да трајно избришете ову фасциклу?"
   },
@@ -725,33 +668,6 @@
   "viewItem": {
     "message": "Види ставку"
   },
-  "newItemHeader": {
-    "message": "Нови $TYPE$",
-    "placeholders": {
-      "type": {
-        "content": "$1",
-        "example": "login"
-      }
-    }
-  },
-  "editItemHeader": {
-    "message": "Уреди $TYPE$",
-    "placeholders": {
-      "type": {
-        "content": "$1",
-        "example": "login"
-      }
-    }
-  },
-  "viewItemType": {
-    "message": "Видети $ITEMTYPE$",
-    "placeholders": {
-      "itemtype": {
-        "content": "$1",
-        "example": "login"
-      }
-    }
-  },
   "new": {
     "message": "Ново/а",
     "description": "for adding new items"
@@ -774,9 +690,6 @@
   },
   "share": {
     "message": "Подели"
-  },
-  "moveToOrganization": {
-    "message": "Прмести у организацију"
   },
   "valueCopied": {
     "message": "$VALUE$ копиран(а/о)",
@@ -973,9 +886,6 @@
   "deletedItems": {
     "message": "Ставке послане у отпад"
   },
-  "movedItems": {
-    "message": "Ставке померене"
-  },
   "overwritePasswordConfirmation": {
     "message": "Сигурно преписати тренутну лозинку?"
   },
@@ -1054,26 +964,17 @@
   "needAnotherOptionV1": {
     "message": "Треба Вам друга опције?"
   },
-  "loginWithMasterPassword": {
-    "message": "Пријавите се са главном лозинком"
-  },
   "readingPasskeyLoading": {
     "message": "Читање притупачног кључа..."
   },
   "readingPasskeyLoadingInfo": {
     "message": "Држите овај прозор отворен и пратите упутства из прегледача."
   },
-  "useADifferentLogInMethod": {
-    "message": "Користи други начин пријављивања"
-  },
   "logInWithPasskey": {
     "message": "Пријавите се са приступним кључем"
   },
   "useSingleSignOn": {
     "message": "Употребити једнократну пријаву"
-  },
-  "welcomeBack": {
-    "message": "Добродошли назад"
   },
   "invalidPasskeyPleaseTryAgain": {
     "message": "Неважећи приступни кључ. Молим вас, покушајте поново."
@@ -1156,9 +1057,6 @@
   "createAccount": {
     "message": "Креирај налог"
   },
-  "newToDigiVault": {
-    "message": "Нови сте у DigiVault-у?"
-  },
   "setAStrongPassword": {
     "message": "Поставите јаку лозинку"
   },
@@ -1173,9 +1071,6 @@
   },
   "logIn": {
     "message": "Пријавите се"
-  },
-  "logInToDigiVault": {
-    "message": "Пријавите се на DigiVault"
   },
   "enterTheCodeSentToYourEmail": {
     "message": "Унесите кôд послат на ваш имејл"
@@ -1277,9 +1172,6 @@
   "enterYourAccountEmailAddressAndYourPasswordHintWillBeSentToYou": {
     "message": "Унеси адресу Е-поште свог налога и биће ти послат савет за лозинку"
   },
-  "getMasterPasswordHint": {
-    "message": "Добити савет за Главну Лозинку"
-  },
   "emailRequired": {
     "message": "Адреса Е-поште је неопходна."
   },
@@ -1369,9 +1261,6 @@
   "noPermissionToViewAllCollectionItems": {
     "message": "Немате дозволу да видите све ставке у овој колекцији."
   },
-  "youDoNotHavePermissions": {
-    "message": "Немате дозволе за ову колекцију"
-  },
   "noCollectionsInList": {
     "message": "Нема колекције у листи."
   },
@@ -1398,9 +1287,6 @@
   },
   "notificationSentDevicePart1": {
     "message": "Откључај DigiVault на твом уређају или на "
-  },
-  "areYouTryingToAccessYourAccount": {
-    "message": "Да ли покушавате да приступите вашем налогу?"
   },
   "accessAttemptBy": {
     "message": "Покушај приступа са $EMAIL$",
@@ -1475,9 +1361,6 @@
   "selectTwoStepLoginMethod": {
     "message": "Одабрати методу пријављивања у два корака"
   },
-  "recoveryCodeDesc": {
-    "message": "Изгубили сте приступ свим својим двофакторским добављачима? Употребите код за опоравак да онемогућите све двофакторске добављаче из налога."
-  },
   "recoveryCodeTitle": {
     "message": "Шифра за опоравак"
   },
@@ -1550,15 +1433,6 @@
       }
     }
   },
-  "deleteSelectedCollectionsDesc": {
-    "message": "$COUNT$ колекција/е ће бити трајно избрисана/е.",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "150"
-      }
-    }
-  },
   "deleteSelectedConfirmation": {
     "message": "Желите ли заиста да наставите?"
   },
@@ -1595,9 +1469,6 @@
   "confirmSecretsExport": {
     "message": "Потврдите извоз тајни"
   },
-  "exportWarningDesc": {
-    "message": "Овај извоз садржи податке сефа у нешифрираном формату. Не бисте смели да сачувате или шаљете извезену датотеку преко несигурних канала (као што је имејл). Избришите датотеку одмах након што завршите са коришћењем."
-  },
   "exportSecretsWarningDesc": {
     "message": "Овај извоз садржи тајне податке у нешифрираном формату. Не бисте смели да сачувате или шаљете извезену датотеку преко несигурних канала (као што је имејл). Избришите датотеку одмах након што завршите са коришћењем."
   },
@@ -1607,17 +1478,8 @@
   "encExportAccountWarningDesc": {
     "message": "Кључеви за шифровање налога су јединствени за сваки DigiVault кориснички налог, тако да не можете да увезете шифровани извоз на други налог."
   },
-  "export": {
-    "message": "Извези"
-  },
   "exportFrom": {
     "message": "Извоз од"
-  },
-  "exportVault": {
-    "message": "Извоз сефа"
-  },
-  "exportSecrets": {
-    "message": "Извоз тајне"
   },
   "fileFormat": {
     "message": "Формат датотеке"
@@ -1630,9 +1492,6 @@
   },
   "confirmMasterPassword": {
     "message": "Потрдити Главну Лозинку"
-  },
-  "confirmFormat": {
-    "message": "Потврдити формат"
   },
   "filePassword": {
     "message": "Лозинка датотеке"
@@ -1654,9 +1513,6 @@
   },
   "passwordProtected": {
     "message": "Заштићено лозинком"
-  },
-  "filePasswordAndConfirmFilePasswordDoNotMatch": {
-    "message": "Унете лозинке се не подударају."
   },
   "confirmVaultImport": {
     "message": "Потврдите увоз сефа"
@@ -1735,9 +1591,6 @@
   "clearGeneratorHistoryTitle": {
     "message": "Испразнити генератор историје"
   },
-  "cleargGeneratorHistoryDescription": {
-    "message": "Ако наставите, сви уноси ће бити трајно избрисани из генератора историје. Да ли сте сигурни да желите да наставите?"
-  },
   "noPasswordsInList": {
     "message": "Нама лозинке у листи."
   },
@@ -1814,9 +1667,6 @@
   "encKeySettings": {
     "message": "Подешавања кључа шифровања"
   },
-  "kdfAlgorithm": {
-    "message": "KDF Алгоритам"
-  },
   "kdfIterations": {
     "message": "KDF понављања"
   },
@@ -1850,9 +1700,6 @@
   },
   "argon2Desc": {
     "message": "Веће KDF итерације, меморија и паралелизам могу помоћи у заштити ваше главне лозинке од грубе присиле од стране нападача."
-  },
-  "changeKdf": {
-    "message": "Променити KDF"
   },
   "encKeySettingsChanged": {
     "message": "Подешавања кључа шифровања промењена"
@@ -1950,26 +1797,6 @@
   "importData": {
     "message": "Увези податке"
   },
-  "onboardingImportDataDetailsPartOne": {
-    "message": "Ако немате податке за увоз, можете креирати ",
-    "description": "This will be part of a larger sentence, that will read like this: If you don't have any data to import, you can create a new item instead. (Optional second half: You may need to wait until your administrator confirms your organization membership.)"
-  },
-  "onboardingImportDataDetailsLink": {
-    "message": "нову ставку",
-    "description": "This will be part of a larger sentence, that will read like this: If you don't have any data to import, you can create a new item instead. (Optional second half: You may need to wait until your administrator confirms your organization membership.)"
-  },
-  "onboardingImportDataDetailsLoginLink": {
-    "message": "нова пријава",
-    "description": "This will be part of a larger sentence, that will read like this: If you don't have any data to import, you can create a new login instead. (Optional second half: You may need to wait until your administrator confirms your organization membership.)"
-  },
-  "onboardingImportDataDetailsPartTwoNoOrgs": {
-    "message": " уместо.",
-    "description": "This will be part of a larger sentence, that will read like this: If you don't have any data to import, you can create a new item instead."
-  },
-  "onboardingImportDataDetailsPartTwoWithOrgs": {
-    "message": " уместо. Можда ћете морати да сачекате док администратор не потврди чланство.",
-    "description": "This will be part of a larger sentence, that will read like this: If you don't have any data to import, you can create a new item instead. You may need to wait until your administrator confirms your organization membership."
-  },
   "importError": {
     "message": "Грешка при увозу"
   },
@@ -2014,22 +1841,6 @@
   },
   "learnAboutImportOptions": {
     "message": "Сазнајте више о опцијама увоза"
-  },
-  "selectImportFolder": {
-    "message": "Изабери фасциклу"
-  },
-  "selectImportCollection": {
-    "message": "Изабери колекцију"
-  },
-  "importTargetHint": {
-    "message": "Изаберите ову опцију ако желите да се садржај увезене датотеке премести у $DESTINATION$",
-    "description": "Located as a hint under the import target. Will be appended by either folder or collection, depending if the user is importing into an individual or an organizational vault.",
-    "placeholders": {
-      "destination": {
-        "content": "$1",
-        "example": "folder or collection"
-      }
-    }
   },
   "importUnassignedItemsError": {
     "message": "Датотека садржи недодељене ставке."
@@ -2077,12 +1888,6 @@
   "languageDesc": {
     "message": "Променити језик за Сеф."
   },
-  "enableFavicon": {
-    "message": "Прикажи иконе сајтова"
-  },
-  "faviconDesc": {
-    "message": "Прикажи препознатљиву иконицу поред сваке ставке за пријаву."
-  },
   "default": {
     "message": "Подразумевано"
   },
@@ -2106,9 +1911,6 @@
   },
   "customize": {
     "message": "Прилагоди"
-  },
-  "newCustomDomain": {
-    "message": "Прилагођен домен"
   },
   "newCustomDomainDesc": {
     "message": "Унесите листу домена одвојених зарезима. Дозвољени су само „основни“ домени. Не уносите поддомене. На пример, унесите „google.com“ у место „www.google.com“. Такође можете унети „androidapp://package.name“ да асоцирате андроид апликацију са другим доменима."
@@ -2152,12 +1954,6 @@
   },
   "twoStepLoginRecoveryWarning": {
     "message": "Омогућавање пријаве у два корака може вас трајно закључати са вашег DigiVault-а налога. Код за опоравак омогућава вам приступ вашем налогу у случају да више не можете да користите свог уобичајеног добављача услуге пријављивања у два корака (нпр. ако изгубите уређај). Подршка DigiVault-а неће вам моћи помоћи ако изгубите приступ свом налогу. Препоручујемо да запишете или одштампате код за опоравак и сачувате га на сигурном месту."
-  },
-  "restrictedItemTypesPolicy": {
-    "message": "Remove card item type"
-  },
-  "restrictedItemTypesPolicyDesc": {
-    "message": "Do not allow members to create card item types."
   },
   "yourSingleUseRecoveryCode": {
     "message": "Ваш јединствени кôд за опоравак може се користити за искључивање у два корака у случају да изгубите приступ свом двоструком провајдеру пријаве. DigiVault препоручује да запишете кôд за опоравак и држите га на сигурном месту."
@@ -2253,12 +2049,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Напуштате DigiVault и покрећете спољне веб странице у новом прозору."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Наставити на bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "DigiVault Authenticator омогућава вам да чувате кључеве аутентификатора и генеришете ТОТП кодове за токове верификације у 2 корака. Сазнајте више на bitwarden.com."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Скенирајте КР кôд у наставку помоћу апликације за аутентификацију или унесите кључ."
@@ -2430,10 +2220,6 @@
     "message": "Идентификујте и затворите безбедносне празнине у вашим онлајн налозима кликом на извештаје у наставку.",
     "description": "Vault health reports can be used to evaluate the security of your DigiVault individual or organization vault."
   },
-  "orgsReportsDesc": {
-    "message": "Идентификујте и затворите безбедносне празнине у вашим налозима организације кликом на извештаје у наставку.",
-    "description": "Vault health reports can be used to evaluate the security of your DigiVault individual or organization vault."
-  },
   "unsecuredWebsitesReport": {
     "message": "Извештај о несигурним веб локацијама"
   },
@@ -2598,37 +2384,12 @@
   "breachDesc": {
     "message": "„Кршење“ је инцидент у коме су хакери илегално приступили подацима странице, а затим их јавно објавили. Прегледајте врсте података који су угрожени (имејл, лозинке, кредитне картице итд.) и предузмите одговарајуће мере, као што је промена лозинке."
   },
-  "breachCheckUsernameEmail": {
-    "message": "Проверите сва корисничка имена или имејл које користите."
-  },
   "checkBreaches": {
     "message": "Провери кршења"
-  },
-  "breachUsernameNotFound": {
-    "message": "$USERNAME$ није пронађен ни у једном познатом кршењу података.",
-    "placeholders": {
-      "username": {
-        "content": "$1",
-        "example": "user@example.com"
-      }
-    }
   },
   "goodNews": {
     "message": "Добре вести",
     "description": "ex. Good News, No Breached Accounts Found!"
-  },
-  "breachUsernameFound": {
-    "message": "$USERNAME$ је пронађен у $COUNT$ различите повреде података на мрежи.",
-    "placeholders": {
-      "username": {
-        "content": "$1",
-        "example": "user@example.com"
-      },
-      "count": {
-        "content": "$2",
-        "example": "7"
-      }
-    }
   },
   "breachFound": {
     "message": "Пронађени су неисправни рачуни"
@@ -2698,32 +2459,8 @@
   "premiumSignUpStorage": {
     "message": "1ГБ шифровано складиште за прилоге."
   },
-  "premiumSignUpTwoStepOptions": {
-    "message": "Приоритарне опције пријаве у два корака као што су YubiKey и Duo."
-  },
   "premiumSignUpEmergency": {
     "message": "Улаз у хитним случајевима"
-  },
-  "premiumSignUpReports": {
-    "message": "Извештаји о хигијени лозинки, здравственом стању налога и кршењу података да бисте заштитили сеф."
-  },
-  "premiumSignUpTotp": {
-    "message": "Генератор једнократног кода (2FA) за пријаве из сефа."
-  },
-  "premiumSignUpSupport": {
-    "message": "Приоритетна корисничка подршка."
-  },
-  "premiumSignUpFuture": {
-    "message": "Све будуће премијум функције. Више долазе ускоро!"
-  },
-  "premiumPrice": {
-    "message": "Све то за само $PRICE$ годишње!",
-    "placeholders": {
-      "price": {
-        "content": "$1",
-        "example": "$10"
-      }
-    }
   },
   "premiumPriceWithFamilyPlan": {
     "message": "Идите на премиум за само $PRICE$ годишње, или набавите премијум налоге за $FAMILYPLANUSERCOUNT$ корисника и неограничено породично дељење са ",
@@ -2817,9 +2554,6 @@
   "paymentChargedWithUnpaidSubscription": {
     "message": "Ваш начин плаћања ће бити наплаћен за све неплаћене претплате."
   },
-  "paymentChargedWithTrial": {
-    "message": "Ваш план долази са бесплатним 7-дневним пробним периодом. Начин плаћања неће бити наплаћен док се пробно време не заврши. Наплата ће се вршити периодично, сваки $INTERVAL$. Можете отказати било када."
-  },
   "paymentInformation": {
     "message": "Информације о плаћању"
   },
@@ -2840,9 +2574,6 @@
   },
   "subscriptionExpiration": {
     "message": "Истицање претплате"
-  },
-  "subscriptionCanceled": {
-    "message": "Претплата је отказана."
   },
   "pendingCancellation": {
     "message": "Отказивање на чекању"
@@ -3021,12 +2752,6 @@
   "accountEmailMustBeVerified": {
     "message": "Имејл вашег налога мора бити верификован."
   },
-  "newOrganizationDesc": {
-    "message": "Организације вам омогућавају да делите делове сефа са другима, као и да управљате повезаним корисницима за одређени ентитет, попут породице, малог тима или велике компаније."
-  },
-  "generalInformation": {
-    "message": "Опште информације"
-  },
   "organizationName": {
     "message": "Име организације"
   },
@@ -3038,9 +2763,6 @@
   },
   "businessName": {
     "message": "Име фирме"
-  },
-  "chooseYourPlan": {
-    "message": "Изаберите план"
   },
   "users": {
     "message": "Корисници"
@@ -3137,15 +2859,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Ограничено на $COUNT$ колекције",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "addShareLimitedUsers": {
     "message": "Додајте и делите до $COUNT$ корисника",
     "placeholders": {
@@ -3157,9 +2870,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Додајте и делите са неограниченим корисницима"
-  },
-  "createUnlimitedCollections": {
-    "message": "Креирајте неограничене колекције"
   },
   "gbEncryptedFileStorage": {
     "message": "$SIZE$ шифрованог складишта",
@@ -3200,15 +2910,6 @@
       }
     }
   },
-  "trialThankYou": {
-    "message": "Хвала што сте се пријавили за DigiVault за $PLAN$!",
-    "placeholders": {
-      "plan": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "trialSecretsManagerThankYou": {
     "message": "Хвала што сте се пријавили за DigiVault Secrets Manager за $PLAN$!",
     "placeholders": {
@@ -3217,18 +2918,6 @@
         "example": "Teams"
       }
     }
-  },
-  "trialPaidInfoMessage": {
-    "message": "Када се заврши бесплатни период плана $PLAN$ (7 дана), биће претворен у плаћеном плану.",
-    "placeholders": {
-      "plan": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
-  "trialConfirmationEmail": {
-    "message": "Послали смо имејл са потврдом на адресу за обрачун вашег тима на "
   },
   "monthly": {
     "message": "Месечно"
@@ -3290,9 +2979,6 @@
   "groups": {
     "message": "Групе"
   },
-  "newGroup": {
-    "message": "Нова група"
-  },
   "addGroup": {
     "message": "Додај групу"
   },
@@ -3335,26 +3021,17 @@
   "ssoExternalIdDesc": {
     "message": "SSO Спољни ИД је неуредна референца између DigiVault-а и вашег конфигурисаног SSO провајдера."
   },
-  "nestCollectionUnder": {
-    "message": "Постави колекцију испод"
-  },
   "accessControl": {
     "message": "Контрола Приступа"
   },
   "readOnly": {
     "message": "Само за читање"
   },
-  "newCollection": {
-    "message": "Нова колекција"
-  },
   "addCollection": {
     "message": "Додај колекцију"
   },
   "editCollection": {
     "message": "Уреди колекцију"
-  },
-  "collectionInfo": {
-    "message": "Инфо колекције"
   },
   "deleteCollectionConfirmation": {
     "message": "Сигурно обрисати ову колекцију?"
@@ -3370,9 +3047,6 @@
         "example": "Collection info"
       }
     }
-  },
-  "inviteUserDesc": {
-    "message": "Позовите новог корисника у своју организацију тако што ћете доле унети имејл његовог DigiVault налога. Ако немају DigiVault налог, биће затражено да креирају нови налог."
   },
   "inviteMultipleEmailDesc": {
     "message": "Можете позвати одједном до $COUNT$ корисника раздвајајући листу имејла зарезом.",
@@ -3421,9 +3095,6 @@
   },
   "user": {
     "message": "Корисник"
-  },
-  "userDesc": {
-    "message": "Редовни корисник са приступом додељеним колекцијама у вашој организацији."
   },
   "all": {
     "message": "Све"
@@ -3603,15 +3274,6 @@
       }
     }
   },
-  "viewCollectionWithName": {
-    "message": "Преглед колекције - $NAME$",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Collection1"
-      }
-    }
-  },
   "editItemWithName": {
     "message": "Уредити ставку - $NAME$",
     "placeholders": {
@@ -3674,9 +3336,6 @@
         "example": "Server Passwords"
       }
     }
-  },
-  "deletedCollections": {
-    "message": "Избрисане колекције"
   },
   "deletedCollectionId": {
     "message": "Колекција $ID$ избрисана.",
@@ -3795,15 +3454,6 @@
       }
     }
   },
-  "editedCollectionsForItem": {
-    "message": "Коекције промењене за $ID$.",
-    "placeholders": {
-      "id": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
   "invitedUserId": {
     "message": "Корисник $ID$ позван.",
     "placeholders": {
@@ -3870,15 +3520,6 @@
       }
     }
   },
-  "removedOrganizationId": {
-    "message": "Организација $ID$ уклоњена.",
-    "placeholders": {
-      "id": {
-        "content": "$1",
-        "example": "Google"
-      }
-    }
-  },
   "accessedClientVault": {
     "message": "Приступљено сефу $ID$ организације.",
     "placeholders": {
@@ -3903,9 +3544,6 @@
   "needsApproval": {
     "message": "Потребно је одобрење"
   },
-  "areYouTryingtoLogin": {
-    "message": "Да ли покушавате да се пријавите?"
-  },
   "logInAttemptBy": {
     "message": "Покушај пријаве од $EMAIL$",
     "placeholders": {
@@ -3929,22 +3567,6 @@
   },
   "thisRequestIsNoLongerValid": {
     "message": "Овај захтев више није важећи."
-  },
-  "logInConfirmedForEmailOnDevice": {
-    "message": "Пријава потврђена за $EMAIL$ на $DEVICE$",
-    "placeholders": {
-      "email": {
-        "content": "$1",
-        "example": "name@example.com"
-      },
-      "device": {
-        "content": "$2",
-        "example": "iOS"
-      }
-    }
-  },
-  "youDeniedALogInAttemptFromAnotherDevice": {
-    "message": "Одбили сте покушај пријаве са другог уређаја. Ако сте то заиста били ви, покушајте поново да се пријавите помоћу уређаја."
   },
   "loginRequestHasAlreadyExpired": {
     "message": "Захтев за пријаву је већ истекао."
@@ -3999,9 +3621,6 @@
   },
   "groupAccess": {
     "message": "Приступ групе"
-  },
-  "groupAccessUserDesc": {
-    "message": "Уредите групе којима овај корисник припада."
   },
   "invitedUsers": {
     "message": "Позван(и) корисник(ци)."
@@ -4077,9 +3696,6 @@
   },
   "updateBrowser": {
     "message": "Ажурирајте Претраживач"
-  },
-  "generatingYourRiskInsights": {
-    "message": "Генерисање прегледа вашег ризика..."
   },
   "updateBrowserDesc": {
     "message": "Користите неподржани веб прегледач. Веб сеф можда неће правилно функционисати."
@@ -4159,9 +3775,6 @@
   },
   "inviteAccepted": {
     "message": "Позив прихваћен"
-  },
-  "inviteAcceptedDesc": {
-    "message": "Овој организацији можете приступити када администратор потврди ваше чланство. Послаћемо вам имејл када се то догоди."
   },
   "inviteInitAcceptedDesc": {
     "message": "Сада можете приступити овој организацији."
@@ -4259,10 +3872,6 @@
   },
   "changeBillingPlan": {
     "message": "Промените план",
-    "description": "A billing plan/package. For example: Families, Teams, Enterprise, etc."
-  },
-  "changeBillingPlanUpgrade": {
-    "message": "Надоградите свој рачун на други план тако што ћете пружити информације у наставку. Обавезно проверите да имате активни начин плаћања на рачун.",
     "description": "A billing plan/package. For example: Families, Teams, Enterprise, etc."
   },
   "invoiceNumber": {
@@ -4563,9 +4172,6 @@
   "nothingSelected": {
     "message": "Нисте ништа изабрали."
   },
-  "receiveMarketingEmailsV2": {
-    "message": "Добијајте савете, најаве и могућности истраживања од DigiVault-а у пријемном сандучету."
-  },
   "unsubscribe": {
     "message": "Одјави се"
   },
@@ -4652,9 +4258,6 @@
   },
   "serviceAccountsCannotCreate": {
     "message": "Сервисни налози се не могу креирати у суспендованим организацијама. За помоћ контактирајте власника своје организације."
-  },
-  "disabledOrganizationFilterError": {
-    "message": "Није могуће приступити ставкама у онемогућене организације. Обратите се власнику организације за помоћ."
   },
   "licenseIsExpired": {
     "message": "Лиценца је истекла."
@@ -4804,14 +4407,8 @@
   "twoStepLoginPolicyDesc": {
     "message": "Захтевајте од корисника да поставе пријаву у два корака на своје личне налоге."
   },
-  "twoStepLoginPolicyWarning": {
-    "message": "Чланови организације који нису власници или администратори и немају омогућено пријављивање у два корака за свој лични налог биће уклоњени из организације и добиће имејл са обавештењем о промени."
-  },
   "twoStepLoginPolicyUserWarning": {
     "message": "Члан сте организације која захтева пријаву у два корака да буде омогућена на вашем корисничком налогу. Ако онемогућите све добављаче услуге пријављивања у два корака, аутоматски ћете бити уклоњени из ових организација."
-  },
-  "passwordGeneratorPolicyDesc": {
-    "message": "Поставите минималне захтеве за конфигурацију генератора лозинки."
   },
   "masterPasswordPolicyInEffect": {
     "message": "Једна или више смерница организације захтевају да ваша главна лозинка да би испуњавали следеће захтеве:"
@@ -4857,10 +4454,6 @@
   },
   "minimumNumberOfWords": {
     "message": "Минимални број речи"
-  },
-  "overridePasswordTypePolicy": {
-    "message": "Тип лозинке",
-    "description": "Name of the password generator policy that overrides the user's password/passphrase selection."
   },
   "userPreference": {
     "message": "Подешавање Корисника"
@@ -5029,10 +4622,6 @@
   "ssoIdentifier": {
     "message": "SSO идентификација"
   },
-  "ssoIdentifierHintPartOne": {
-    "message": "Дајте овај ИД својим члановима да се пријаве са ССО. Да бисте заобишли овај корак, подесите ",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Provide this ID to your members to login with SSO. To bypass this step, set up Domain verification'"
-  },
   "unlinkSso": {
     "message": "Откачи SSO"
   },
@@ -5048,26 +4637,14 @@
   "singleOrgDesc": {
     "message": "Ограничите корисницима могућност придруживања било којој другој организацији."
   },
-  "singleOrgPolicyDesc": {
-    "message": "Restrict members from joining other organizations. This policy is required for organizations that have enabled domain verification."
-  },
   "singleOrgBlockCreateMessage": {
     "message": "Ваша тренутна организација има смернице које не дозвољавају да се придружите више организација. Молимо контактирајте администраторе своје организације или се пријавите са другим DigiVault налога."
-  },
-  "singleOrgPolicyMemberWarning": {
-    "message": "Non-compliant members will be placed in revoked status until they leave all other organizations. Administrators are exempt and can restore members once compliance is met."
   },
   "requireSso": {
     "message": "Аутентификација једнократном пријавом"
   },
-  "requireSsoPolicyDesc": {
-    "message": "Захтевати од корисника да се пријаве помоћу Enterprise Single Sign-On методом."
-  },
   "prerequisite": {
     "message": "Предуслови"
-  },
-  "requireSsoPolicyReq": {
-    "message": "Политика предузећа за јединствену организацију мора бити омогућена пре активирања ове политике."
   },
   "requireSsoPolicyReqError": {
     "message": "Смернице за јединствену организацију нису омогућене."
@@ -5104,10 +4681,6 @@
   },
   "sendTypeText": {
     "message": "Текст"
-  },
-  "sendPasswordDescV3": {
-    "message": "Додајте опционалну лозинку за примаоце да приступе овом Send.",
-    "description": "'Send' is a noun and the name of a feature called 'DigiVault Send'. It should not be translated."
   },
   "createSend": {
     "message": "Креирај ново „Send“",
@@ -5177,9 +4750,6 @@
   "removedPassword": {
     "message": "Лозинка укљоњена"
   },
-  "removePasswordConfirmation": {
-    "message": "Да ли сте сигурни да желите уклонити лозинку?"
-  },
   "allSends": {
     "message": "Све „Send“"
   },
@@ -5206,10 +4776,6 @@
   },
   "sendProtectedPasswordDontKnow": {
     "message": "Не знате лозинку? Затражите од пошиљаоца лозинку потребну за приступ овом Слању.",
-    "description": "'Send' is a noun and the name of a feature called 'DigiVault Send'. It should not be translated."
-  },
-  "sendHiddenByDefault": {
-    "message": "Ово Слање је подразумевано скривено. Можете да пребацујете његову видљивост помоћу дугмета испод.",
     "description": "'Send' is a noun and the name of a feature called 'DigiVault Send'. It should not be translated."
   },
   "downloadAttachments": {
@@ -5583,7 +5149,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault Secrets Manager"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Више производа од DigiVault"
   },
   "requestAccessToSecretsManager": {
@@ -5721,15 +5287,6 @@
       }
     }
   },
-  "eventAdminPasswordReset": {
-    "message": "Главна лозинка ресетована за $ID$.",
-    "placeholders": {
-      "id": {
-        "content": "$1",
-        "example": "John Smith"
-      }
-    }
-  },
   "eventResetSsoLink": {
     "message": "Рисетуј Sso везу за корисника $ID$",
     "placeholders": {
@@ -5751,15 +5308,6 @@
   "resetPassword": {
     "message": "Ресетуј лозинку"
   },
-  "resetPasswordLoggedOutWarning": {
-    "message": "Ако наставите, објавићете $NAME$ са тренутне сесије, захтевајући их да се поново пријаве. Активне сесије на другим уређајима могу наставити да остају активне до једног сата.",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "John Smith"
-      }
-    }
-  },
   "thisUser": {
     "message": "овај корисник"
   },
@@ -5775,20 +5323,11 @@
   "accountRecoveryPolicy": {
     "message": "Администрација опоравка налога"
   },
-  "accountRecoveryPolicyDesc": {
-    "message": "На основу методе шифровања, опоравите налоге када су главне лозинке или поуздани уређаји заборављени или изгубљени."
-  },
-  "accountRecoveryPolicyWarning": {
-    "message": "Постојећи налози са главним лозинкама ће захтевати да се чланови сами пријаве пре него што администратори могу да опораве њихове налоге. Аутоматска регистрација ће укључити опоравак налога за нове чланове."
-  },
   "accountRecoverySingleOrgRequirementDesc": {
     "message": "Политика предузећа за јединствену организацију мора бити омогућена пре активирања ове политике."
   },
   "resetPasswordPolicyAutoEnroll": {
     "message": "Ауто уписивање"
-  },
-  "resetPasswordPolicyAutoEnrollCheckbox": {
-    "message": "Аутоматски упишите нове кориснике"
   },
   "resetPasswordAutoEnrollInviteWarning": {
     "message": "Ова организација има политику која ће вас аутоматски уписати у ресетовање лозинке. Упис ће омогућити администраторима организације да промене вашу главну лозинку."
@@ -5882,17 +5421,6 @@
   },
   "decryptionError": {
     "message": "Грешка при декрипцији"
-  },
-  "couldNotDecryptVaultItemsBelow": {
-    "message": "DigiVault није могао да декриптује ставке из трезора наведене испод."
-  },
-  "contactCSToAvoidDataLossPart1": {
-    "message": "Обратите се корисничкој подршци",
-    "description": "This is part of a larger sentence. The full sentence will read 'Contact customer success to avoid additional data loss.'"
-  },
-  "contactCSToAvoidDataLossPart2": {
-    "message": "да бисте избегли додатни губитак података.",
-    "description": "This is part of a larger sentence. The full sentence will read 'Contact customer success to avoid additional data loss.'"
   },
   "accountRecoveryManageUsers": {
     "message": "Корисницима за управљање такође мора бити додељена дозвола за опоравак налога за управљање"
@@ -6040,12 +5568,6 @@
   "updateWeakMasterPasswordWarning": {
     "message": "Ваша главна лозинка не испуњава једну или више смерница ваше организације. Да бисте приступили сефу, морате одмах да ажурирате главну лозинку. Ако наставите, одјавићете се са ваше тренутне сесије, што захтева да се поново пријавите. Активне сесије на другим уређајима могу да остану активне до један сат."
   },
-  "automaticAppLogin": {
-    "message": "Аутоматски пријавите кориснике за дозвољене апликације"
-  },
-  "automaticAppLoginDesc": {
-    "message": "Обрасци за пријаву ће аутоматски бити попуњени и послати за апликације које покреће ваш провајдер идентитета."
-  },
   "automaticAppLoginIdpHostLabel": {
     "message": "Хост добављача идентитета"
   },
@@ -6054,18 +5576,6 @@
   },
   "tdeDisabledMasterPasswordRequired": {
     "message": "Ваша организација је ажурирала опције дешифровања. Поставите главну лозинку за приступ вашем сефу."
-  },
-  "maximumVaultTimeout": {
-    "message": "Тајмаут сефа"
-  },
-  "maximumVaultTimeoutDesc": {
-    "message": "Конфигуришите максимално време сефа за све кориснике."
-  },
-  "maximumVaultTimeoutLabel": {
-    "message": "Максимални тајмаут сефа"
-  },
-  "invalidMaximumVaultTimeout": {
-    "message": "Погрешан максимални тајмаут сефа."
   },
   "hours": {
     "message": "Сати/а"
@@ -6134,29 +5644,11 @@
   "vaultTimeoutRangeError": {
     "message": "Временско ограничење сефа није у дозвољеном опсегу."
   },
-  "disablePersonalVaultExport": {
-    "message": "Онемогућите извоз личног сефа"
-  },
-  "disablePersonalVaultExportDescription": {
-    "message": "Не дозволи члановима да извозе податке из свог индивидуалног сефа."
-  },
   "vaultExportDisabled": {
     "message": "Извоз сефа онемогућен"
   },
   "personalVaultExportPolicyInEffect": {
     "message": "Једна или више полиса ваше организације вас спречава да извезете ваш сеф."
-  },
-  "activateAutofill": {
-    "message": "Активирати ауто-пуњење"
-  },
-  "activateAutofillPolicyDesc": {
-    "message": "Активирајте ауто-пуњење при учитавању странице на додатку прегледача за све постојеће и нове чланове."
-  },
-  "experimentalFeature": {
-    "message": "Компромитоване или непоуздане веб локације могу да искористе ауто-пуњење при учитавању странице."
-  },
-  "learnMoreAboutAutofill": {
-    "message": "Сазнајте више о ауто-пуњење"
   },
   "selectType": {
     "message": "Одабрати тип SSO-а"
@@ -6281,35 +5773,14 @@
   "sponsoredFamilies": {
     "message": "Бесплатно DigiVault Families"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Sponsored families"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Нема спонзорисаних породица"
-  },
-  "nosponsoredFamiliesDetails": {
-    "message": "Овде ће се приказати планови не-чланова породице"
-  },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Чланови ваше организације су прихватљиви за Free DigiVault Families. Можете спонзорисати Free DigiVault Families за запослене који нису члан ваше DigiVault организације. За спонзорисање не-члана потребно је доступно седиште у вашој организацији."
-  },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "When you remove an active sponsorship, a seat within your organization will be available after the renewal date of the sponsored organization."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Ви и ваша породица испуњавате услове за бесплатне DigiVault Families. Искористите својом личном е-поштом да бисте заштитили своје податке чак и када нисте на послу."
   },
   "sponsoredFamiliesEligibleCard": {
     "message": "Искористите свој бесплатни план DigiVault for Families данас да бисте заштитили своје податке чак и када нисте на послу."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "DigiVault for Families укључује"
-  },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Премиум приступ за до 6 корисника"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Дељене колекције за чланове породице"
   },
   "memberFamilies": {
     "message": "Member families"
@@ -6341,9 +5812,6 @@
   "redeem": {
     "message": "Откупити"
   },
-  "sponsoredFamiliesSelectOffer": {
-    "message": "Изаберите организацију коју желите да спонзоришете"
-  },
   "familiesSponsoringOrgSelect": {
     "message": "Коју понуду Free Families желите да искористите?"
   },
@@ -6352,9 +5820,6 @@
   },
   "sponsoredFamiliesLeaveCopy": {
     "message": "If you remove an offer or are removed from the sponsoring organization, your Families sponsorship will expire at the next renewal date."
-  },
-  "acceptDigiVaultFamiliesHelp": {
-    "message": "Accept offer for an existing organization or create a new Families organization."
   },
   "setupSponsoredFamiliesLoginDesc": {
     "message": "You've been offered a free DigiVault Families plan organization. To continue, you need to log in to the account that received the offer."
@@ -6370,9 +5835,6 @@
         "example": "You must have at least one existing Families organization."
       }
     }
-  },
-  "sponsoredFamiliesOffer": {
-    "message": "Прихвати Бесплатно Free DigiVault Families"
   },
   "sponsoredFamiliesOfferRedeemed": {
     "message": "Бесплатна понуда за DigiVault Families је успешно искоришћена"
@@ -6455,9 +5917,6 @@
   "invalidVerificationCode": {
     "message": "Неисправан верификациони код"
   },
-  "removeMasterPasswordForOrganizationUserKeyConnector": {
-    "message": "Главна лозинка више није потребна за чланове следеће организације. Молимо потврдите домен са администратором организације."
-  },
   "keyConnectorDomain": {
     "message": "Домен конектора кључа"
   },
@@ -6515,9 +5974,6 @@
   "enabledSso": {
     "message": "SSO омогућен"
   },
-  "disabledSso": {
-    "message": "SSO онемогућен"
-  },
   "enabledKeyConnector": {
     "message": "Омогућити Key Connector"
   },
@@ -6530,14 +5986,8 @@
   "migratedKeyConnector": {
     "message": "Мигрирано на Key Connector"
   },
-  "paymentSponsored": {
-    "message": "Please provide a payment method to associate with the organization. Don't worry, we won't charge you anything unless you select additional features or your sponsorship expires. "
-  },
   "orgCreatedSponsorshipInvalid": {
     "message": "The sponsorship offer has expired. You may delete the organization you created to avoid a charge at the end of your 7 day trial. Otherwise you may close this prompt to keep the organization and assume billing responsibility."
-  },
-  "newFamiliesOrganization": {
-    "message": "Нова организација Families"
   },
   "acceptOffer": {
     "message": "Прихвати понуду"
@@ -6595,9 +6045,6 @@
   },
   "customEnvironment": {
     "message": "Прилагођено окружење"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Наведите основну УРЛ адресу вашег локалног хостовања DigiVault-а. Пример: https://bitwarden.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "За напредну конфигурацију, можете навести основну УРЛ адресу сваке услуге независно."
@@ -6729,33 +6176,6 @@
   "exportingOrganizationVaultTitle": {
     "message": "Извоз сефа организације"
   },
-  "exportingIndividualVaultDescription": {
-    "message": "Само појединачне ставке сефа повезане са $EMAIL$ ће бити извењене. Ставке организационог сефа неће бити укључене. Само информације о ставкама из сефа ће бити извезене и неће укључивати повезане прилоге.",
-    "placeholders": {
-      "email": {
-        "content": "$1",
-        "example": "name@example.com"
-      }
-    }
-  },
-  "exportingIndividualVaultWithAttachmentsDescription": {
-    "message": "Извешће се само појединачни сеф, укључујући прилоге повезане са $EMAIL$. Организациони сефски предмети неће бити укључени",
-    "placeholders": {
-      "email": {
-        "content": "$1",
-        "example": "name@example.com"
-      }
-    }
-  },
-  "exportingOrganizationVaultDesc": {
-    "message": "Биће извезен само сеф организације повезан са $ORGANIZATION$. Ставке у појединачним сефовима или другим организацијама неће бити укључене.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "My Org Name"
-      }
-    }
-  },
   "accessDenied": {
     "message": "Одбијен приступ. Немате дозволу да видите ову страницу."
   },
@@ -6770,9 +6190,6 @@
   },
   "billingHistory": {
     "message": "Историјат куповине"
-  },
-  "backToReports": {
-    "message": "Назад на извештаје"
   },
   "organizationPicker": {
     "message": "Бирач организације"
@@ -6999,54 +6416,6 @@
       }
     }
   },
-  "forwaderInvalidToken": {
-    "message": "Погрешан АПИ токен $SERVICENAME$",
-    "description": "Displayed when the user's API token is empty or rejected by the forwarding service.",
-    "placeholders": {
-      "servicename": {
-        "content": "$1",
-        "example": "SimpleLogin"
-      }
-    }
-  },
-  "forwaderInvalidTokenWithMessage": {
-    "message": "Погрешан АПИ токен $SERVICENAME$: $ERRORMESSAGE$",
-    "description": "Displayed when the user's API token is rejected by the forwarding service with an error message.",
-    "placeholders": {
-      "servicename": {
-        "content": "$1",
-        "example": "SimpleLogin"
-      },
-      "errormessage": {
-        "content": "$2",
-        "example": "Please verify your email address to continue."
-      }
-    }
-  },
-  "forwaderInvalidOperation": {
-    "message": "$SERVICENAME$ refused your request. Please contact your service provider for assistance.",
-    "description": "Displayed when the user is forbidden from using the API by the forwarding service.",
-    "placeholders": {
-      "servicename": {
-        "content": "$1",
-        "example": "SimpleLogin"
-      }
-    }
-  },
-  "forwaderInvalidOperationWithMessage": {
-    "message": "$SERVICENAME$ refused your request: $ERRORMESSAGE$",
-    "description": "Displayed when the user is forbidden from using the API by the forwarding service with an error message.",
-    "placeholders": {
-      "servicename": {
-        "content": "$1",
-        "example": "SimpleLogin"
-      },
-      "errormessage": {
-        "content": "$2",
-        "example": "Please verify your email address to continue."
-      }
-    }
-  },
   "forwarderNoAccountId": {
     "message": "Није могуће добити ИД налога маскираног имејла $SERVICENAME$.",
     "description": "Displayed when the forwarding service fails to return an account ID.",
@@ -7122,27 +6491,12 @@
       }
     }
   },
-  "premiumSubcriptionRequired": {
-    "message": "Premium претплата је потребна"
-  },
   "scim": {
     "message": "SCIM provisioning",
     "description": "The text, 'SCIM', is an acronym and should not be translated."
   },
   "scimDescription": {
     "message": "Automatically provision users and groups with your preferred identity provider via SCIM provisioning",
-    "description": "the text, 'SCIM', is an acronym and should not be translated."
-  },
-  "scimIntegrationDescription": {
-    "message": "Automatically provision users and groups with your preferred identity provider via SCIM provisioning. Find supported integrations",
-    "description": "the text, 'SCIM', is an acronym and should not be translated."
-  },
-  "scimEnabledCheckboxDesc": {
-    "message": "Упали SCIM",
-    "description": "the text, 'SCIM', is an acronym and should not be translated."
-  },
-  "scimEnabledCheckboxDescHelpText": {
-    "message": "Set up your preferred identity provider by configuring the URL and SCIM API Key",
     "description": "the text, 'SCIM', is an acronym and should not be translated."
   },
   "scimApiKeyHelperText": {
@@ -7446,10 +6800,6 @@
     "message": "Налог сервиса",
     "description": "A machine user which can be used to automate processes and access secrets in the system."
   },
-  "serviceAccounts": {
-    "message": "Налози сервиса",
-    "description": "The title for the section that deals with service accounts."
-  },
   "secrets": {
     "message": "Тајне",
     "description": "The title for the section of the application that deals with secrets."
@@ -7605,10 +6955,6 @@
     "message": "Услужни налог ажуриран",
     "description": "Notifies that a service account has been updated"
   },
-  "newSaSelectAccess": {
-    "message": "Унесите или изаберите пројекте или тајне",
-    "description": "Instructions for selecting projects or secrets for a new service account"
-  },
   "newSaTypeToFilter": {
     "message": "Тип за филтрирање",
     "description": "Instructions for filtering a list of projects or secrets"
@@ -7691,10 +7037,6 @@
   "accessTokens": {
     "message": "Приступни токени",
     "description": "Title for the section displaying access tokens."
-  },
-  "newAccessToken": {
-    "message": "Нови приступни токен",
-    "description": "Button label for creating a new access token."
   },
   "expires": {
     "message": "Истиче",
@@ -7785,15 +7127,6 @@
   "groupInfo": {
     "message": "Информације о групи"
   },
-  "editGroupMembersDesc": {
-    "message": "Grant members access to the group's assigned collections."
-  },
-  "editGroupCollectionsDesc": {
-    "message": "Grant access to collections by adding them to this group."
-  },
-  "restrictedCollectionAssignmentDesc": {
-    "message": "Можете да доделите само колекције којима управљате."
-  },
   "selectMembers": {
     "message": "Изаберите чланове"
   },
@@ -7812,9 +7145,6 @@
   "noCollection": {
     "message": "Нема колекције"
   },
-  "noCollectionsAdded": {
-    "message": "Ниједна колекција додата"
-  },
   "noMembersAdded": {
     "message": "Ниједан члан додат"
   },
@@ -7826,9 +7156,6 @@
   },
   "domainVerification": {
     "message": "Верификација домена"
-  },
-  "newDomain": {
-    "message": "Нови домен"
   },
   "noDomains": {
     "message": "Нема домена"
@@ -7971,47 +7298,11 @@
   "memberRole": {
     "message": "Улога члана"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Више од DigiVault"
   },
   "switchProducts": {
     "message": "Пребацити призвод"
-  },
-  "freeOrgInvLimitReachedManageBilling": {
-    "message": "Free organizations may have up to $SEATCOUNT$ members. Upgrade to a paid plan to invite more members.",
-    "placeholders": {
-      "seatcount": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
-  "freeOrgInvLimitReachedNoManageBilling": {
-    "message": "Free organizations may have up to $SEATCOUNT$ members. Contact your organization owner to upgrade.",
-    "placeholders": {
-      "seatcount": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
-  "teamsStarterPlanInvLimitReachedManageBilling": {
-    "message": "Teams Starter plans may have up to $SEATCOUNT$ members. Upgrade to your plan to invite more members.",
-    "placeholders": {
-      "seatcount": {
-        "content": "$1",
-        "example": "10"
-      }
-    }
-  },
-  "teamsStarterPlanInvLimitReachedNoManageBilling": {
-    "message": "Teams Starter планови могу имати до $SEATCOUNT$ чланова. Контактирајте влацника ваше организације да надоградите свој план и позовете још чланова.",
-    "placeholders": {
-      "seatcount": {
-        "content": "$1",
-        "example": "10"
-      }
-    }
   },
   "freeOrgMaxCollectionReachedManageBilling": {
     "message": "Free organizations may have up to $COLLECTIONCOUNT$ collections. Upgrade to a paid plan to add more collections.",
@@ -8033,9 +7324,6 @@
   },
   "server": {
     "message": "Сервер"
-  },
-  "exportData": {
-    "message": "Увези податке"
   },
   "exportingOrganizationSecretDataTitle": {
     "message": "Извоз тајних података организације"
@@ -8148,15 +7436,6 @@
   "groupSlashUser": {
     "message": "Група/Корисник"
   },
-  "lowKdfIterations": {
-    "message": "Ниска KDF понављања"
-  },
-  "updateLowKdfIterationsDesc": {
-    "message": "Ажурирајте подешавања шифровања да бисте испунили нове безбедносне препоруке и побољшали заштиту налога."
-  },
-  "kdfSettingsChangeLogoutWarning": {
-    "message": "Ако наставите, одјавићете се са свих активних сесија. Мораћете поново да се пријавите и завршитепријаве у два корака, ако имате. Препоручујемо да извезете трезор пре него што промените подешавања шифровања да бисте спречили губитак података."
-  },
   "secretsManager": {
     "message": "Менаџер тајни"
   },
@@ -8206,9 +7485,6 @@
   "sdk": {
     "message": "SDK",
     "description": "Software Development Kit"
-  },
-  "createAnAccount": {
-    "message": "Креирај налог"
   },
   "createSecret": {
     "message": "Креирати тајну"
@@ -8385,30 +7661,6 @@
     "message": "Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The",
     "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The single organization policy, SSO required policy, and account recovery administration policy will turn on when this option is used.'"
   },
-  "memberDecryptionOptionTdeDescLink1": {
-    "message": "single organization",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The single organization policy, SSO required policy, and account recovery administration policy will turn on when this option is used.'"
-  },
-  "memberDecryptionOptionTdeDescPart2": {
-    "message": "policy,",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The single organization policy, SSO required policy, and account recovery administration policy will turn on when this option is used.'"
-  },
-  "memberDecryptionOptionTdeDescLink2": {
-    "message": "SSO required",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The single organization policy, SSO required policy, and account recovery administration policy will turn on when this option is used.'"
-  },
-  "memberDecryptionOptionTdeDescPart3": {
-    "message": "policy, and",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The single organization policy, SSO required policy, and account recovery administration policy will turn on when this option is used.'"
-  },
-  "memberDecryptionOptionTdeDescLink3": {
-    "message": "account recovery administration",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The single organization policy, SSO required policy, and account recovery administration policy will turn on when this option is used.'"
-  },
-  "memberDecryptionOptionTdeDescPart4": {
-    "message": "policy will turn on when this option is used.",
-    "description": "This will be used as part of a larger sentence, broken up to include links. The full sentence will read 'Members will not need a master password when logging in with SSO. Master password is replaced with an encryption key stored on the device, making that device trusted. The first device a member creates their account and logs into will be trusted. New devices will need to be approved by an existing trusted device or by an administrator. The single organization policy, SSO required policy, and account recovery administration policy will turn on when this option is used.'"
-  },
   "orgPermissionsUpdatedMustSetPassword": {
     "message": "Дозволе за вашу организацију су ажуриране, што захтева да поставите главну лозинку.",
     "description": "Used as a card title description on the set password page to explain why the user is there"
@@ -8441,9 +7693,6 @@
   },
   "recoverAccount": {
     "message": "Опоравак налога"
-  },
-  "updatedTempPassword": {
-    "message": "Корисник је ажурирао лозинку издату путем опоравка налога."
   },
   "activatedAccessToSecretsManager": {
     "message": "Активиран приступ Манаџеру тајни",
@@ -8607,21 +7856,6 @@
   "inviteUsers": {
     "message": "Позови кориснике"
   },
-  "secretsManagerForPlan": {
-    "message": "Secrets Manager for $PLAN$",
-    "placeholders": {
-      "plan": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
-  "secretsManagerForPlanDesc": {
-    "message": "For engineering and DevOps teams to manage secrets throughout the software development lifecycle."
-  },
-  "free2PersonOrganization": {
-    "message": "Бесплатна организација за 2 особе"
-  },
   "unlimitedSecrets": {
     "message": "Неограничене тајне"
   },
@@ -8655,9 +7889,6 @@
       }
     }
   },
-  "subscribeToSecretsManager": {
-    "message": "Пријави се на Secrets Manager"
-  },
   "addSecretsManagerUpgradeDesc": {
     "message": "Add Secrets Manager to your upgraded plan to maintain access to any secrets created with your previous plan."
   },
@@ -8685,24 +7916,6 @@
   "collectionManagement": {
     "message": "Управљање збирке"
   },
-  "collectionManagementDesc": {
-    "message": "Управљајте понашањем збирке за организацију"
-  },
-  "limitCollectionCreationDesc": {
-    "message": "Ограничите креирање збирке на власнике и администраторе"
-  },
-  "limitCollectionDeletionDesc": {
-    "message": "Ограничите брисање збирке на власнике и администраторе"
-  },
-  "limitItemDeletionDescription": {
-    "message": "Limit item deletion to members with the Manage collection permissions"
-  },
-  "allowAdminAccessToAllCollectionItemsDesc": {
-    "message": "Власници и администратори могу да управљају свим колекцијама и ставкама"
-  },
-  "updatedCollectionManagement": {
-    "message": "Ажурирано подешавање управљања колекцијом"
-  },
   "passwordManagerPlanPrice": {
     "message": "Цена плана менаџера лозинки"
   },
@@ -8729,12 +7942,6 @@
   },
   "loggedInExclamation": {
     "message": "Пријављено!"
-  },
-  "beta": {
-    "message": "Бета"
-  },
-  "assignCollectionAccess": {
-    "message": "Додели приступ збирке"
   },
   "editedCollections": {
     "message": "Уређене колекције"
@@ -8767,60 +7974,14 @@
   "passkeyNotCopiedAlert": {
     "message": "Приступни кључ неће бити копиран на клонирану ставку. Да ли желите да наставите са клонирањем ставке?"
   },
-  "modifiedCollectionManagement": {
-    "message": "Измењено подешавање управљања колекцијом $ID$.",
-    "placeholders": {
-      "id": {
-        "content": "$1",
-        "example": "Unique ID"
-      }
-    }
-  },
-  "seeDetailedInstructions": {
-    "message": "Погледајте детаљна упутства на нашој веб локацији за помоћ на",
-    "description": "This is followed a by a hyperlink to the help website."
-  },
-  "installBrowserExtension": {
-    "message": "Инсталирајте додатак претраживача"
-  },
-  "installBrowserExtensionDetails": {
-    "message": "Користите додатак за брзо чување пријава и аутоматско попуњавање образаца без отварања веб апликације."
-  },
   "projectAccessUpdated": {
     "message": "Приступ пројекту је ажуриран"
   },
   "unexpectedErrorSend": {
     "message": "Дошло је до неочекиване грешке при учитавању овога Send. Покушати поново касније."
   },
-  "seatLimitReached": {
-    "message": "Достигнуто је ограничење броја места"
-  },
-  "contactYourProvider": {
-    "message": "Обратите се свом провајдеру да бисте купили додатна места."
-  },
-  "seatLimitReachedContactYourProvider": {
-    "message": "Достигнуто је ограничење броја места. Обратите се свом провајдеру да бисте купили додатна места."
-  },
   "collectionAccessRestricted": {
     "message": "Приступ колекцији је ограничен"
-  },
-  "readOnlyCollectionAccess": {
-    "message": "Немате приступ за управљање овом колекцијом."
-  },
-  "grantManageCollectionWarningTitle": {
-    "message": "Missing Manage Collection Permissions"
-  },
-  "grantManageCollectionWarning": {
-    "message": "Grant Manage collection permissions to allow full collection management including deletion of collection."
-  },
-  "grantCollectionAccess": {
-    "message": "Одобрите групама или члановима приступ овој колекцији."
-  },
-  "grantCollectionAccessMembersOnly": {
-    "message": "Одобрите члановима приступ овој колекцији."
-  },
-  "adminCollectionAccess": {
-    "message": "Администратори могу да приступе и управљају колекцијама."
   },
   "serviceAccountAccessUpdated": {
     "message": "Приступ услужног налога ажуриран"
@@ -8848,9 +8009,6 @@
   },
   "confirmationDetails": {
     "message": "Детаљи потврде"
-  },
-  "smFreeTrialThankYou": {
-    "message": "Хвала што сте се пријавили за DigiVault Secrets Manager!"
   },
   "smFreeTrialConfirmationEmail": {
     "message": "Послали смо е-поруку са потврдом на ваш имејл на "
@@ -8887,9 +8045,6 @@
     "message": "Превише скупо",
     "description": "An option for the offboarding survey shown when a user cancels their subscription."
   },
-  "freeForOneYear": {
-    "message": "Бесплатно 1 годину"
-  },
   "newWebApp": {
     "message": "Добродошли у нову и побољшану веб апликацију. Сазнајте више о томе шта се променило."
   },
@@ -8908,9 +8063,6 @@
   "restrictedGroupAccess": {
     "message": "Не можете да се додате у групе."
   },
-  "cannotAddYourselfToCollections": {
-    "message": "Не можете да се додате у колекције."
-  },
   "assign": {
     "message": "Додели"
   },
@@ -8919,15 +8071,6 @@
   },
   "assignToTheseCollections": {
     "message": "Додели овим колекцијама"
-  },
-  "bulkCollectionAssignmentDialogDescriptionSingular": {
-    "message": "Only organization members with access to these collections will be able to see the item."
-  },
-  "bulkCollectionAssignmentDialogDescriptionPlural": {
-    "message": "Only organization members with access to these collections will be able to see the items."
-  },
-  "selectCollectionsToAssign": {
-    "message": "Изаберите колекције за доделу"
   },
   "noCollectionsAssigned": {
     "message": "Није додељена ниједна колекција"
@@ -9053,10 +8196,6 @@
     "message": "Налози машине",
     "description": "The title for the section that deals with machine accounts."
   },
-  "newMachineAccount": {
-    "message": "Нов налог машине",
-    "description": "Title for creating a new machine account."
-  },
   "machineAccountsNoItemsMessage": {
     "message": "Креирајте нови налог машине да бисте започели аутоматизацију тајног приступа.",
     "description": "Message to encourage the user to start creating machine accounts."
@@ -9150,15 +8289,6 @@
   },
   "smAccessRemovalWarningMaMessage": {
     "message": "Ова радња ће вам уклонити приступ налогу машине."
-  },
-  "machineAccountsIncluded": {
-    "message": "$COUNT$ рачуни машина укључени",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "3"
-      }
-    }
   },
   "additionalMachineAccountCost": {
     "message": "$COST$ месечно за додатне рачуне машина",
@@ -9402,17 +8532,8 @@
   "noAccess": {
     "message": "Немате приступ"
   },
-  "collectionAdminConsoleManaged": {
-    "message": "Овој колекцији се може приступити само са администраторске конзоле"
-  },
-  "organizationOptionsMenu": {
-    "message": "Укључи мени Организација"
-  },
   "vaultItemSelect": {
     "message": "Изаберите ставку сефа"
-  },
-  "collectionItemSelect": {
-    "message": "Изаберите ставку колекције"
   },
   "manageBillingFromProviderPortalMessage": {
     "message": "Управљајте наплатом из Provider Portal"
@@ -9514,17 +8635,8 @@
       }
     }
   },
-  "lowKDFIterationsBanner": {
-    "message": "Ниске KDF итерације. Повећајте број понављања да бисте побољшали безбедност свог налога."
-  },
-  "changeKDFSettings": {
-    "message": "Променити KDF подешавања"
-  },
   "secureYourInfrastructure": {
     "message": "Обезбедите своју инфраструктуру"
-  },
-  "protectYourFamilyOrBusiness": {
-    "message": "Заштитите своју породицу или посао"
   },
   "upgradeOrganizationCloseSecurityGaps": {
     "message": "Затворите безбедносне празнине извештајима о надгледању"
@@ -9593,9 +8705,6 @@
   "memberAccessReportDesc": {
     "message": "Уверите се да чланови имају приступ правим акредитивима и да су њихови налози сигурни. Користите овај извештај да бисте добили ЦСВ приступ чланова и конфигурације налога."
   },
-  "memberAccessReportPageDesc": {
-    "message": "Провера приступа чланова организације кроз групе, колекције и ставке колекције. ЦСВ извоз пружа детаљну анализу по члану, укључујући информације о дозволама за прикупљање и конфигурацијама налога."
-  },
   "memberAccessReportNoCollection": {
     "message": "(Нема колекције)"
   },
@@ -9617,26 +8726,8 @@
   "memberAccessReportAuthenticationEnabledFalse": {
     "message": "Не"
   },
-  "higherKDFIterations": {
-    "message": "Веће KDF итерације може помоћи у заштити ваше главне лозинке од грубе присиле од стране нападача."
-  },
-  "incrementsOf100,000": {
-    "message": "повећање од 100.000"
-  },
-  "smallIncrements": {
-    "message": "малим корацима"
-  },
   "kdfIterationRecommends": {
     "message": "Препоручујемо 600.000 или више"
-  },
-  "kdfToHighWarningIncreaseInIncrements": {
-    "message": "За старије уређаје, постављање вашег КДФ-а превисоко може довести до проблема са перформансама. Повећајте вредност у $VALUE$ и тестирајте своје уређаје.",
-    "placeholders": {
-      "value": {
-        "content": "$1",
-        "example": "increments of 100,000"
-      }
-    }
   },
   "providerReinstate": {
     "message": " Контактирајте корисничку подршку да бисте обновили претплату."
@@ -9711,29 +8802,11 @@
     "message": "контактирајте подршку DigiVault-а.",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'Notice: Later this month, client vault privacy will be improved and provider members will no longer have direct access to client vault items. For questions, please contact DigiVault support'. 'DigiVault' should not be translated"
   },
-  "sponsored": {
-    "message": "Спонзорисано"
-  },
   "licenseAndBillingManagementDesc": {
     "message": "Након ажурирања на DigiVault клауду серверу, отпремите датотеку лиценце да бисте применили најновије промене."
   },
-  "addToFolder": {
-    "message": "Додај фасцикли"
-  },
   "selectFolder": {
     "message": "Изабери фасциклу"
-  },
-  "personalItemTransferWarningSingular": {
-    "message": "1 ставка биће трајно пребачена у изабрану организацију. Више нећете имати ову ставку."
-  },
-  "personalItemsTransferWarningPlural": {
-    "message": "$PERSONAL_ITEMS_COUNT$ ставке биће трајно пребачени у изабрану организацију. Више нећете имати ове ставке.",
-    "placeholders": {
-      "personal_items_count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
   },
   "personalItemWithOrgTransferWarningSingular": {
     "message": "1 ставка биће трајно пребачена у $ORG$. Више нећете имати ову ставку.",
@@ -9823,14 +8896,8 @@
   "learnMoreAboutApi": {
     "message": "Сазнајте више о API DigiVault-а"
   },
-  "fileSend": {
-    "message": "Датотека „Send“"
-  },
   "fileSends": {
     "message": "Датотека „Send“"
-  },
-  "textSend": {
-    "message": "Текст „Send“"
   },
   "textSends": {
     "message": "Текст „Send“"
@@ -9856,35 +8923,8 @@
   "optionalOnPremHosting": {
     "message": "Optional on-premises hosting"
   },
-  "upgradeFreeOrganization": {
-    "message": "Upgrade your $NAME$ organization ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO аутентификација"
-  },
-  "familiesPlanInvLimitReachedManageBilling": {
-    "message": "Families organizations may have up to $SEATCOUNT$ members. Upgrade to a paid plan to invite more members.",
-    "placeholders": {
-      "seatcount": {
-        "content": "$1",
-        "example": "6"
-      }
-    }
-  },
-  "familiesPlanInvLimitReachedNoManageBilling": {
-    "message": "Families organizations may have up to $SEATCOUNT$ members. Contact your organization owner to upgrade.",
-    "placeholders": {
-      "seatcount": {
-        "content": "$1",
-        "example": "6"
-      }
-    }
   },
   "upgradePlans": {
     "message": "Надоградите свој план да бисте позвали чланове и искусили моћне безбедносне функције."
@@ -9918,9 +8958,6 @@
   },
   "accessToPremiumFeatures": {
     "message": "Приступ Премиум функцијама"
-  },
-  "additionalStorageGbMessage": {
-    "message": "ГБ додатног простора за складиштење"
   },
   "sshKeyAlgorithm": {
     "message": "Алгоритам кључа"
@@ -9960,9 +8997,6 @@
   },
   "unlimitedSharing": {
     "message": "Неограничено дељење"
-  },
-  "unlimitedCollections": {
-    "message": "Неограничене колекције"
   },
   "secureDataSharing": {
     "message": "Сигурносно дељење података"
@@ -10034,9 +9068,6 @@
   "linkedHelpText": {
     "message": "Користите повезано поље када имате проблема са аутоматским попуњавањем за одређену веб локацију."
   },
-  "linkedLabelHelpText": {
-    "message": "Унесите html Ид поља, име, aria-label, или placeholder."
-  },
   "uppercaseDescription": {
     "message": "Укључити велика слова",
     "description": "Tooltip for the password generator uppercase character checkbox"
@@ -10078,7 +9109,7 @@
     "message": "Manage subscription from the",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "To host DigiVault on your own server, you will need to upload your license file. To support Free Families plans and advanced billing capabilities for your self-hosted organization, you will need to set up automatic sync in your self-hosted organization."
   },
   "selfHostingTitleProper": {
@@ -10100,20 +9131,6 @@
       "description": "Title for the delete organization user dialog"
     }
   },
-  "deleteOrganizationUserWarningDesc": {
-    "message": "This will permanently delete all items owned by $NAME$. Collection items are not impacted.",
-    "description": "Warning description for the delete organization user dialog",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "John Doe"
-      }
-    }
-  },
-  "deleteManyOrganizationUsersWarningDesc": {
-    "message": "This will permanently delete all items owned by the following members. Collection items are not impacted.",
-    "description": "Warning description for the bulk delete organization users dialog"
-  },
   "organizationUserDeleted": {
     "message": "$NAME$ је обрисан",
     "placeholders": {
@@ -10125,15 +9142,6 @@
   },
   "organizationUserDeletedDesc": {
     "message": "Корисник је уклоњен из организације и сви повезани кориснички подаци су избрисани."
-  },
-  "deletedUserId": {
-    "message": "Deleted user $ID$ - an owner / admin deleted the user account",
-    "placeholders": {
-      "id": {
-        "content": "$1",
-        "example": "First 8 Character of a GUID"
-      }
-    }
   },
   "userLeftOrganization": {
     "message": "$ID$ је напустио организацију",
@@ -10170,9 +9178,6 @@
   },
   "freeFamiliesSponsorship": {
     "message": "Remove Free DigiVault Families sponsorship"
-  },
-  "freeFamiliesSponsorshipPolicyDesc": {
-    "message": "Do not allow members to redeem a Families plan through this organization."
   },
   "verifyBankAccountWithStatementDescriptorWarning": {
     "message": "Payment with a bank account is only available to customers in the United States. You will be required to verify your bank account. We will make a micro-deposit within the next 1-2 business days. Enter the statement descriptor code from this deposit on the organization's billing page to verify the bank account. Failure to verify the bank account will result in a missed payment and your subscription being suspended."
@@ -10233,12 +9238,6 @@
   },
   "domainStatusClaimed": {
     "message": "Claimed"
-  },
-  "domainStatusUnderVerification": {
-    "message": "Под провером"
-  },
-  "claimedDomainsDesc": {
-    "message": "Claim a domain to own all member accounts whose email address matches the domain. Members will be able to skip the SSO identifier when logging in. Administrators will also be able to delete member accounts."
   },
   "invalidDomainNameClaimMessage": {
     "message": "Input is not a valid format. Format: mydomain.com. Subdomains require separate entries to be claimed."
@@ -10376,14 +9375,6 @@
   "openedExtensionViewAtRiskPasswords": {
     "message": "Успешно је отворен додатак. Сада можете да прегледате своје ризичне лозинке."
   },
-  "openExtensionManuallyPart1": {
-    "message": "Имали смо проблема са отварањем додатка. Отворите DigiVault иконицу",
-    "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'We had trouble opening the DigiVault browser extension. Open the DigiVault icon [DigiVault Icon] from the toolbar.'"
-  },
-  "openExtensionManuallyPart2": {
-    "message": "са алатне траке.",
-    "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'We had trouble opening the DigiVault browser extension. Open the DigiVault icon [DigiVault Icon] from the toolbar.'"
-  },
   "resellerRenewalWarningMsg": {
     "message": "Your subscription will renew soon. To ensure uninterrupted service, contact $RESELLER$ to confirm your renewal before $RENEWAL_DATE$.",
     "placeholders": {
@@ -10515,15 +9506,6 @@
   "userkeyRotationDisclaimerTitle": {
     "message": "Untrusted encryption keys"
   },
-  "changeAtRiskPassword": {
-    "message": "Променити ризичну лозинку"
-  },
-  "removeUnlockWithPinPolicyTitle": {
-    "message": "Remove Unlock with PIN"
-  },
-  "removeUnlockWithPinPolicyDesc": {
-    "message": "Do not allow members to unlock their account with a PIN."
-  },
   "upgradeForFullEventsMessage": {
     "message": "Извештаји догађаја се не чувају за вашу организацију. Надоградите се у плану Teams или Enterprise да бисте добили потпуни приступ извештајима догађаја организације."
   },
@@ -10532,9 +9514,6 @@
   },
   "upgradeEventLogMessage": {
     "message": "Ови догађаји су само примери и не одражавају стварне догађаје у вашем DigiVault отганизацији."
-  },
-  "cannotCreateCollection": {
-    "message": "Бесплатне организације могу имати до 2 колекције. Надоградите на плаћени план за додавање више колекција."
   },
   "businessUnit": {
     "message": "Business Unit"

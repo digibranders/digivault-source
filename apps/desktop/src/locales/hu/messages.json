@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Saját üzemeltetésű környezet"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Adjuk meg a helyileg tárolt DigiVault telepítés alap webcímét. Példa: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Speciális konfigurációhoz külön-külön megadhatjuk az egyes szolgáltatások alap webcímét."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "A kétlépcsős bejelentkezés biztonságosabbá teszi a fiókot azzal, hogy meg kell erősíteni a bejelentkezést egy másik olyan eszközzel mint például biztonsági kulcs, hitelesítő alkalmazás, SMS, telefonhívás vagy email. A kétlépcsős bejelentkezést a bitwarden.com webes széfben lehet megváltoztatni. Szeretnénk felkeresni most a webhelyet?"
-  },
   "twoStepLogin": {
     "message": "Kétlépcsős bejelentkezés"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Tagság kezelése"
-  },
-  "premiumManageAlert": {
-    "message": "Prémium tagság a bitwarden.com webes széfben kezelhető. Szeretnénk most felkeresni a webhelyet?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB titkosított fájlmelléklet tárhely."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "A gyűjtemények a törlésre kerültek."
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Kijelentkezve az összes széf elérés eltávolításra kerül és webes hitelesítésre van szükség az időkifutás után. Biztosan szeretnénk használni ezt a beállítást?"
@@ -4091,7 +4070,7 @@
     "message": "A kérelem jóváhagyása után értesítés érkezik."
   },
   "needAnotherOption": {
-    "message": "Az eszközzel történő bejelentkezést a Biwarden mobilalkalmazás beállításaiban kell beállítani. Másik opcióra van szükség?"
+    "message": "Az eszközzel történő bejelentkezést a DigiVault mobilalkalmazás beállításaiban kell beállítani. Másik opcióra van szükség?"
   },
   "viewAllLogInOptions": {
     "message": "Összes bejelentkezési opció megtekintése"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "A folyamat pontosan ugyanaz, mint a Google Chrome-ból történő importálás.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "A KeePassX asztali alkalmazás segítségével navigáljunk az \"Adatbázis\" → \"Exportálás CSV-be\" elemre és mentsük el a CSV fájlt."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Írjunk be több email címet vesszővel elválasztva."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ átrendezése. A nyílbillentyűkkel mozgassuk az elemet felfelé vagy lefelé.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Hozzáadás mappához"
   },
   "deleteCollection": {
     "message": "Gyűjtemény törlése"

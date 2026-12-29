@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Môi trường tự lưu trữ"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Nhập URL cơ sở của cài đặt DigiVault được lưu trữ trên máy chủ nội bộ của bạn. Ví dụ: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Đối với cấu hình nâng cao, bạn có thể chỉ định URL cơ sở của từng dịch vụ một cách độc lập."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Đăng nhập hai bước giúp tài khoản của bạn an toàn hơn bằng cách yêu cầu bạn xác minh việc đăng nhập bằng một thiết bị khác như khóa bảo mật, ứng dụng xác thực, SMS, cuộc gọi điện thoại hoặc email. Đăng nhập hai bước có thể được thiết lập trên bitwarden.com. Bạn có muốn truy cập trang web bây giờ không?"
-  },
   "twoStepLogin": {
     "message": "Đăng nhập hai bước"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Quản lý thành viên"
-  },
-  "premiumManageAlert": {
-    "message": "Bạn có thể quản lý tài khoản thành viên của mình trên trang web bitwarden.com. Bạn có muốn truy cập trang web bây giờ không?"
   },
   "premiumSignUpStorage": {
     "message": "1GB bộ nhớ lưu trữ được mã hóa cho các tệp đính kèm."
@@ -2964,18 +2955,6 @@
   "deletedCollections": {
     "message": "Các bộ sưu tập đã bị xóa"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Đăng xuất sẽ xóa toàn bộ quyền truy cập vào kho của bạn và yêu cầu xác minh lại sau khi đóng kho. Bạn có chắc chắn muốn sử dụng cài đặt này không?"
   },
@@ -3450,7 +3429,7 @@
     "message": "Cập nhật mật khẩu chính"
   },
   "updateMasterPasswordWarning": {
-    "message": "Mật khẩu chính của bạn gần đây đã được thay đổi bởi người quản trị trong tổ chức của bạn. Để truy cập kho, bạn phải cập nhật mật khẩu chính của mình ngay bây giờ. Việc tiếp tục sẽ đăng xuất khỏi kho và bạn sẽ cần đăng nhập lại. Ứng dụng Bitwaden trên các thiết bị khác có thể tiếp tục hoạt động trong tối đa một giờ sau đó sẽ bị đăng xuất."
+    "message": "Mật khẩu chính của bạn gần đây đã được thay đổi bởi người quản trị trong tổ chức của bạn. Để truy cập kho, bạn phải cập nhật mật khẩu chính của mình ngay bây giờ. Việc tiếp tục sẽ đăng xuất khỏi kho và bạn sẽ cần đăng nhập lại. Ứng dụng DigiVault trên các thiết bị khác có thể tiếp tục hoạt động trong tối đa một giờ sau đó sẽ bị đăng xuất."
   },
   "updateWeakMasterPasswordWarning": {
     "message": "Mật khẩu chính của bạn không đáp ứng chính sách của tổ chức của bạn. Để truy cập kho, bạn phải cập nhật mật khẩu chính của mình ngay bây giờ. Việc tiếp tục sẽ đăng xuất bạn khỏi phiên hiện tại và bắt buộc đăng nhập lại. Các phiên hoạt động trên các thiết bị khác có thể tiếp tục duy trì hoạt động trong tối đa một giờ."
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Quy trình hoàn toàn giống với khi nhập từ Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Trong ứng dụng KeePassX dành cho máy tính, đi tới \"Database\" → \"Export to CSV file\" và lưu tệp CSV."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Nhập nhiều email bằng cách phân tách bằng dấu phẩy."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Sắp xếp lại $LABEL$. Sử dụng phím mũi tên để di chuyển mục lên hoặc xuống.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Thêm vào thư mục"
   },
   "deleteCollection": {
     "message": "Xóa bộ sưu tập"

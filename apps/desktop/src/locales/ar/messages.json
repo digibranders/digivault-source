@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "البيئة المستضافة ذاتيا"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "حدد عنوان URL الأساسي لتثبيت DigiVault المستضاف محليا. مثال: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "للإعدادات المتقدمة، يمكنك تحديد عنوان URL الأساسي لكل خدمة بشكل مستقل."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "تسجيل الدخول بخطوتين يجعل حسابك أكثر أمنا بواسطة مطالبتك بالتحقق من تسجيل الدخول باستخدام جهاز آخر مثل مفتاح الأمان، تطبيق المصادقة، الرسائل القصيرة، المكالمة الهاتفية، أو البريد الإلكتروني. يمكن تمكين تسجيل الدخول بخطوتين على خزنة الويب bitwarden.com. هل تريد زيارة الموقع الآن؟"
-  },
   "twoStepLogin": {
     "message": "تسجيل الدخول بخطوتين"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "إدارة العضوية"
-  },
-  "premiumManageAlert": {
-    "message": "يمكنك إدارة اشتراكك عبر خزنة الويب على bitwarden.com هل تريد زيارة الموقع الإلكتروني الآن؟"
   },
   "premiumSignUpStorage": {
     "message": "مساحة تخزين مشفرة بمقدار 1 جيغابايت لمرفقات الملفات."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "المجموعات المحذوفة"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "سيؤدي تسجيل الخروج إلى إزالة إمكانية الوصول إلى خزنتك ويتطلب مصادقة عبر الإنترنت بعد انتهاء المهلة. هل أنت متأكد من أنك تريد استخدام هذا الإعداد؟"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "العملية مماثلة تمامًا للاستيراد من Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "باستخدام تطبيق KeePassX لسطح المكتب، انتقل إلى \"Database\" → \"Export to CSV file\" واحفظ ملف CSV."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "أدخل عدة عناوين بريد إلكتروني مع الفصل بينها بفاصلة."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com ، user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com، user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "أعد ترتيب $LABEL$. استخدم مفتاح السهم لتحريك العنصر لأعلى أو لأسفل.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "إضافة إلى مجلد"
   },
   "deleteCollection": {
     "message": "حذف المجموعة"

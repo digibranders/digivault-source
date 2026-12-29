@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Amgylchedd hunan-gwesteiwr"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Nodwch URL sylfaen eich gosodiad DigiVault a gynhelir ar eich safle. Enghraifft: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Ar gyfer ffurfweddiad uwch, gallwch nodi URL sylfaen pob gwasanaeth yn annibynnol."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Mae mewngofnodi dau-gam yn gwneud eich cyfrif yn fwy diogel trwy ofyn i chi ddilysu'ch mewngofnodi gyda dyfais arall fel allwedd ddiogelwch, ap dilysydd, SMS, galwad ffôn, neu e-bost. Gellir sefydlu mewngofnodi dau-gam ar gromgell we bitwarden.com. Ydych chi am ymweld â'r wefan nawr?"
-  },
   "twoStepLogin": {
     "message": "Mewngofnodi dau-gam"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Rheoli aelodaeth"
-  },
-  "premiumManageAlert": {
-    "message": "Gallwch reoli'ch aelodaeth ar gromgell we bitwarden.com. Ydych chi am ymweld â'r wefan nawr?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB o storio amgryptiedig ar gyfer atodiadau ffeil."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Casgliadau wedi'u dileu"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Bydd allgofnodi yn dileu pob mynediad i'ch cromgell ac mae'n gofyn am ddilysiad ar-lein ar ôl y cyfnod terfyn amser. Ydych chi'n siŵr eich bod am ddefnyddio'r gosodiad hwn?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Nodwch e-byst lluosog drwy eu gwahanu gyda choma."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Aildrefnu $LABEL$. Defnyddiwch y bysell saeth i symud eitem i fyny neu i lawr.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Ychwanegu at ffolder"
   },
   "deleteCollection": {
     "message": "Dileu casgliad"

@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Egen-hostad miljö"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Ange bas-URL:en för din lokala DigiVault-installation. Exempel: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "För avancerad konfiguration kan du ange basadressen för varje tjänst separat."
   },
@@ -2963,18 +2960,6 @@
   },
   "deletedCollections": {
     "message": "Borttagna samlingar"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Genom att logga ut upphör all åtkomst till valvet och onlineautentisering krävs efter att tidsgränsen överskridits. Är du säker på att du vill använda denna inställning?"
@@ -4863,15 +4848,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Flytta alla poster till en delad mapp"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Det går inte att importera poster till $ORGANIZATION$ utan en delad mapp, och du hanterar ingen sådan där. Välj en annan plats.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Importera $COUNT$ poster",
     "placeholders": {
@@ -5186,10 +5162,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Processen är exakt samma som när du importerar från Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Använd skrivbordsappen KeePassX, gå till \"Database\" → \"Export to CSV file\" och spara CSV-filen."
@@ -7230,12 +7202,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Ange flera e-postadresser genom att separera dem med kommatecken."
   },
-  "emailPlaceholder": {
-    "message": "användare@bitwarden.com , användare@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Ordna om $LABEL$. Använd piltangenten för att flytta objektet uppåt eller nedåt.",
     "placeholders": {
@@ -7518,9 +7484,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Lägg till i mapp"
   },
   "deleteCollection": {
     "message": "Ta bort samling"

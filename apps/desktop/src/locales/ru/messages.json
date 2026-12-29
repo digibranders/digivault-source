@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Окружение пользовательского хостинга"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Укажите базовый URL вашего локального хостинга DigiVault. Пример: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Для продвинутой конфигурации можно указать базовый URL каждой службы отдельно."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Двухэтапная аутентификация делает аккаунт более защищенным, поскольку требуется подтверждение входа при помощи другого устройства, например, ключа безопасности, приложения-аутентификатора, SMS, телефонного звонка или электронной почты. Двухэтапная аутентификация включается на bitwarden.com. Перейти на сайт сейчас?"
-  },
   "twoStepLogin": {
     "message": "Двухэтапная аутентификация"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Управление Премиум"
-  },
-  "premiumManageAlert": {
-    "message": "Вы можете управлять Премиум на bitwarden.com. Перейти на сайт сейчас?"
   },
   "premiumSignUpStorage": {
     "message": "1 ГБ зашифрованного хранилища для вложенных файлов."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Коллекция удалена"
-  },
-  "itemAddedToFolder": {
-    "message": "Элемент добавлен в папку"
-  },
-  "itemsAddedToFolder": {
-    "message": "Элементы добавлены в папку"
-  },
-  "itemNowHasNoFolder": {
-    "message": "У этого элемента сейчас нет папки"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "У этих элементов сейчас нет папок"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "По истечении тайм-аута будет выполнен выход, что приведет к отмене всех прав доступа к вашему хранилищу и потребует онлайн-аутентификации. Вы уверены, что хотите использовать этот параметр?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Переместить все элементы в общую папку"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Без общей папки невозможно импортировать элементы в $ORGANIZATION$, и вы не управляете ни одной общей папкой. Выберите другое расположение.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Импортировать элементов: $COUNT$",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Этот процесс полностью аналогичен импорту из Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "В приложении KeePassX для компьютера перейдите в меню База данных → Экспорт в файл CSV и сохраните файл CSV."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Введите несколько email, разделяя их запятой."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Изменить порядок $LABEL$. Используйте клавиши курсора для перемещения элемента вверх или вниз.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Добавить в папку"
   },
   "deleteCollection": {
     "message": "Удалить коллекцию"

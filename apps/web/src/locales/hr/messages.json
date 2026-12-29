@@ -2214,18 +2214,6 @@
   "deletedItems": {
     "message": "Stavke poslane u smeće"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "Sigurno želiš prebrisati trenutnu lozinku?"
   },
@@ -2450,9 +2438,6 @@
   },
   "createAccount": {
     "message": "Stvori račun"
-  },
-  "newToDigiVault": {
-    "message": "Novi u DigiVaultu?"
   },
   "setAStrongPassword": {
     "message": "Postavi jaku lozinku"
@@ -4239,10 +4224,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
   },
@@ -4661,12 +4642,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Napuštaš DigiVault i otvaraš vanjsku web stranicu u novom prozoru."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Nastavi na bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "DigiVault autentifikator omogućuje pohranu ključeva za autentifikator i generiranje TOTP kodova za provjeru dvostruke autentifikacije. Saznaj više na bitwarden.com."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Skeniraj donji QR kôd svojom autentifikatorskom aplikacijom ili unesi ključ."
@@ -5725,9 +5700,6 @@
   "businessName": {
     "message": "Naziv tvrtke"
   },
-  "chooseYourPlan": {
-    "message": "Odaberi svoj paket"
-  },
   "choosePlan": {
     "message": "Choose plan"
   },
@@ -5826,15 +5798,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Najviše zbirki: $COUNT$",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "Limited to $COUNT$ shared folders",
     "placeholders": {
@@ -5855,9 +5818,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Dodaj i dijeli s neograničenim brojem korisnika"
-  },
-  "createUnlimitedCollections": {
-    "message": "Neograničen broj zbirki"
   },
   "createUnlimitedSharedFolders": {
     "message": "Create unlimited shared folders"
@@ -8379,7 +8339,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Copy and paste the link where your team will find it: your onboarding checklist, a Slack #new-joiners channel, Notion docs, or an email template."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "View DigiVault onboarding guide"
   },
   "coachMarkStepOfTotal": {
@@ -10066,7 +10026,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault Secrets Manager"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Više DigiVault proizvoda"
   },
   "requestAccessToSecretsManager": {
@@ -10970,35 +10930,20 @@
   "sponsoredFamilies": {
     "message": "Besplatan DigiVault Families"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Sponzorirani obiteljski paket"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Non-member redemptions"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Nema sponzoriranog Families paketa"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "No redemptions yet"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Sponsored non-member families plans will display here"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "No non-members have redeemed the Sponsored Family Plan."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Članovi tvoje organizacije ispunjavaju uvjete za besplatni DigiVault Families paket. Možeš sponzorirati besplatni DigiVault Families paket za zaposlenike koji nisu članovi tvoje DigiVault organizacije. Sponzoriranje ne-člana zahtijeva dostupno mjesto unutar vaše organizacije."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Your members are eligible to redeem a Sponsored Families Plan. You can sponsor a Families plan for employees who are not members of your DigiVault organization, but this will require available seats within your organization."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "Kada ukloniš aktivno sponzorstvo, mjesto unutar tvoje organizacije bit će dostupno nakon datuma obnove sponzorirane organizacije."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Ti i tvoja obitelj ispunjavate uvjete za besplatni DigiVault Families. Iskoristiti ponudu svojom e-poštom kako bi zaštitio svoje podatke čak i kada nisi na poslu."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "You and your family are eligible for a Sponsored Families Plan at no additional cost to you. Redeem this plan with your personal email to keep your data secure and separate from your DigiVault work account."
@@ -11006,17 +10951,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Iskoristi svoju ponudu za besplatni DigiVault Families paket već danas kako bi tvoji podaci bili sigurni čak i kada nisi na poslu."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "DigiVault Families paket uključuje"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "The DigiVault Families plan includes"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Premium pristup do 6 korisnika"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Dijeljene zbirke za članove obitelji"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Shared folders for family members"
@@ -11263,9 +11202,6 @@
   "migratedKeyConnector": {
     "message": "Migrirano na Key Connector"
   },
-  "paymentSponsored": {
-    "message": "Navedi način plaćanje za povezivanje s organizacijom. Ne brini, nećemo ti ništa naplatiti osim ako ne odabereš dodatne značajke ili istekne sponzorstvo. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Please provide a payment method to associate with your family vault. Don't worry, we won't charge you anything unless you select additional features or your sponsorship expires.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11335,9 +11271,6 @@
   },
   "customEnvironment": {
     "message": "Prilagođeno okruženje"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Navedi osnovni URL svoje lokalne DigiVault instalacije, npr.: https://bitwarden.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Kao naprednu postavku, možeš odrediti osnovni URL svake usluge zasebno."
@@ -13023,7 +12956,7 @@
   "moreSettings": {
     "message": "Više postavki"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Više od DigiVaulta"
   },
   "switchProducts": {
@@ -15216,7 +15149,7 @@
     "message": "Nastavi postavljanje DigiVault Secrets Managera"
   },
   "continueSettingUpFreeTrialSecretsManager": {
-    "message": "Nastavi s postavljanjem besplatne probe Btwarden Secrets Managera"
+    "message": "Nastavi s postavljanjem besplatne probe DigiVault Secrets Managera"
   },
   "enterTeamsOrgInfo": {
     "message": "Unesi podatke za organizaciju Timovi"
@@ -15517,9 +15450,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "Nakon ažuriranja DigiVault poslužitelja u oblaku, prenesite datoteku licence za primjenu najnovijih izmjena."
   },
-  "addToFolder": {
-    "message": "Dodaj u mapu"
-  },
   "selectFolder": {
     "message": "Odaberi mapu"
   },
@@ -15650,15 +15580,6 @@
   "optionalOnPremHosting": {
     "message": "Opcionalni lokalni poslužitelj"
   },
-  "upgradeFreeOrganization": {
-    "message": "Nadogradi svoju $NAME$ organizaciju ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO autentifikacija"
   },
@@ -15751,9 +15672,6 @@
   },
   "unlimitedSharing": {
     "message": "Neograničeno dijeljenje"
-  },
-  "unlimitedCollections": {
-    "message": "Neograničen broj zbirki"
   },
   "unlimitedSharedFolders": {
     "message": "Unlimited shared folders"
@@ -15872,7 +15790,7 @@
     "message": "Upravljaj pretplatom iz datoteke",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "Za smještanje DigiVaulta na vlastiti poslužitelj, morat ćeš prenijeti datoteku licence. Kako bi podržali besplatne Families pakete i napredne mogućnosti naplate za svoj poslužitelj, morat ćeš postaviti automatsku sinkronizaciju."
   },
   "selfHostingTitleProper": {
@@ -16269,7 +16187,7 @@
     }
   },
   "resellerRenewalWarningMsgV2": {
-    "message": "Tvoja će se pretplata uskoro obnoviti. Za neprekinutu uslugu, kontaktiraj svog davatelja usluga Birwarden za potvrdu obnove prije $RENEWAL_DATE$.",
+    "message": "Tvoja će se pretplata uskoro obnoviti. Za neprekinutu uslugu, kontaktiraj svog davatelja usluga DigiVault za potvrdu obnove prije $RENEWAL_DATE$.",
     "placeholders": {
       "renewal_date": {
         "content": "$1",
@@ -16679,14 +16597,14 @@
   "openExtensionToAutofill": {
     "message": "Otvori proširenje i prijavi se za početak korištenja auto-ispune."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Otvori DigiVault proširenje"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "Za savjete o korištenju DigiVaulta posjeti",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "centar za učenje",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16698,7 +16616,7 @@
     "message": " na alatnoj traci.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "centar za pomoć",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17133,7 +17051,7 @@
   "upgradeNow": {
     "message": "Nadogradi sada"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Get advanced online security with DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17468,9 +17386,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Već imaš pretplatu?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Otvori stranicu pretplate na svom DigiVault računu i preuzmi datoteku licence. Zatim se vrati i ovdje je prenesi."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Open the subscription page on your DigiVault account and download your license file. Then return to this screen and upload it below."
   },
@@ -17583,12 +17498,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Unesi više adresa, odvojenih zarezom."
-  },
-  "emailPlaceholder": {
-    "message": "korisnik@bitwarden.com , korisnik@primjer.hr"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "korisnik@bitwarden.com, korisnik@primjer.hr"
   },
   "whenYouRemoveStorage": {
     "message": "Kada ukloniš prostor za pohranu, proporcionalna razlika će se automatski koristiti za umanjennje tvog sljedećeg računa."

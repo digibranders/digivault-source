@@ -2214,18 +2214,6 @@
   "deletedItems": {
     "message": "Vienumi pārvietoti uz atkritni"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "Vai tiešām pārrakstīt pašreizējo paroli?"
   },
@@ -2451,9 +2439,6 @@
   "createAccount": {
     "message": "Izveidot kontu"
   },
-  "newToDigiVault": {
-    "message": "DigiVault iepriekš nav izmantots?"
-  },
   "setAStrongPassword": {
     "message": "Jāiestata droša parole"
   },
@@ -2500,7 +2485,7 @@
     "message": "Kas ir ierīce?"
   },
   "aDeviceIs": {
-    "message": "Ierīce ir atsevišķa uzstādīta Bitwarde lietotne, kurā ir veikta pieteikšanās. Atkārtota uzstādīšana, lietotnes datu vai sīkdatņu notīrīšana var beigties ar ierīces vairākkārtīgu parādīšanos."
+    "message": "Ierīce ir atsevišķa uzstādīta DigiVault lietotne, kurā ir veikta pieteikšanās. Atkārtota uzstādīšana, lietotnes datu vai sīkdatņu notīrīšana var beigties ar ierīces vairākkārtīgu parādīšanos."
   },
   "logInInitiated": {
     "message": "Uzsākta pieteikšanās"
@@ -4239,10 +4224,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
   },
@@ -4661,12 +4642,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Tiks pamests DigiVault un jaunā logā tiks atvērta ārēja tīmekļvietne."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Pāriet uz bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "DigiVault autentificētājs ļauj glabāt autentificētāja atslēgas un izveidot TOTP kodus divpakāpju apliecināšanas plūsmām. Vairāk var uzzināt tīmekļvietnē bitwarden.com."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Zemāk esošais kvadrātkods jānolasa ar autnetificētāja lietotni vai jāievada atslēga."
@@ -5725,9 +5700,6 @@
   "businessName": {
     "message": "Uzņēmuma nosaukums"
   },
-  "chooseYourPlan": {
-    "message": "Izvēlieties savu plānu"
-  },
   "choosePlan": {
     "message": "Choose plan"
   },
@@ -5826,15 +5798,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Ierobežots līdz $COUNT$ krājumiem",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "Limited to $COUNT$ shared folders",
     "placeholders": {
@@ -5855,9 +5818,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Pievieno un kopīgo ar neierobežotu lietotāju skaitu"
-  },
-  "createUnlimitedCollections": {
-    "message": "Izveido neierobežotu daudzumu krājumu"
   },
   "createUnlimitedSharedFolders": {
     "message": "Create unlimited shared folders"
@@ -8379,7 +8339,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Copy and paste the link where your team will find it: your onboarding checklist, a Slack #new-joiners channel, Notion docs, or an email template."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "View DigiVault onboarding guide"
   },
   "coachMarkStepOfTotal": {
@@ -10066,7 +10026,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault noslēpumu pārvaldnieks"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Vairāk izstrādājumu no DigiVault"
   },
   "requestAccessToSecretsManager": {
@@ -10970,35 +10930,20 @@
   "sponsoredFamilies": {
     "message": "Bezmaksas DigiVault ģimenēm"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Atbalstītas ģimenes"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Non-member redemptions"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Nav atbalstītu ģimeņu"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "No redemptions yet"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Sponsored non-member families plans will display here"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "No non-members have redeemed the Sponsored Family Plan."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Tavas apvienības dalībnieki ir tiesīgi uz bezmaksas DigiVault ģimenēm. Var atbalstīt bezmaksas DigiVault ģimenēm darbiniekiem, kuri nav Tavas DigiVault apvienības dalībnieki. Ne-dalībnieka atbalstīšanai ir nepieciešama brīva vieta apvienībā."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Your members are eligible to redeem a Sponsored Families Plan. You can sponsor a Families plan for employees who are not members of your DigiVault organization, but this will require available seats within your organization."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "Kad tiek noņemta izmantota atbalsta dalība, apvienībā atbrīvosies vieta pēc atbalstītāš apvienības atjaunošanas datuma."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Tu un Tava ģimene esat atbilstīgi bezmaksas DigiVault Families. Piesakies ar personīgo e-pasta adresi, lai turētu datus drošībā pat tad, kad neesi darbā!"
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "You and your family are eligible for a Sponsored Families Plan at no additional cost to you. Redeem this plan with your personal email to keep your data secure and separate from your DigiVault work account."
@@ -11006,17 +10951,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Izmanto savu bezmaksas DigiVault ģimenēm šodien, lai turētu datus drošībā pat tad, kad neesi darbā."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "DigiVault ģimenēm iekļauj"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "The DigiVault Families plan includes"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Premium piekļuve līdz 6 lietotājiem"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Kopīgoti krājumi ģimenes locekļiem"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Shared folders for family members"
@@ -11263,9 +11202,6 @@
   "migratedKeyConnector": {
     "message": "Pāriets uz Key Connector"
   },
-  "paymentSponsored": {
-    "message": "Lūgums norādīt maksājumu veidu, ko piesaistīt apvienībai. Satraukties nevajag, jo iemaksa netiks ieturēta, ja vien netiks izvēlētas papildu iespējas vai kad izbeigsies pabalstītājdarbība. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Please provide a payment method to associate with your family vault. Don't worry, we won't charge you anything unless you select additional features or your sponsorship expires.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11335,9 +11271,6 @@
   },
   "customEnvironment": {
     "message": "Pielāgota vide"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Jānorāda sava pašizvietotā Bitward servera pamata URL. Piemērs: https://bitwarden.uznemums.lv"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Papildu konfigurācijā ir iespējams norādīt URL katram pakalpojumam atsevišķi."
@@ -13023,7 +12956,7 @@
   "moreSettings": {
     "message": "More settings"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Vairāk no DigiVault"
   },
   "switchProducts": {
@@ -15517,9 +15450,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "Pēc atjauninājumu veikšanas DigiVault mākoņa serverī jāaugšupielādē sava licences datne, lai pielietotu nesenākās izmaiņas."
   },
-  "addToFolder": {
-    "message": "Pievienot mapei"
-  },
   "selectFolder": {
     "message": "Atlasīt mapi"
   },
@@ -15650,15 +15580,6 @@
   "optionalOnPremHosting": {
     "message": "Iespēja mitināt savā serverī"
   },
-  "upgradeFreeOrganization": {
-    "message": "Uzlabo savu $NAME$ apvienību ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO autentifikācija"
   },
@@ -15751,9 +15672,6 @@
   },
   "unlimitedSharing": {
     "message": "Neierobežota kopīgošana"
-  },
-  "unlimitedCollections": {
-    "message": "Neierobežoti krājumu skaits"
   },
   "unlimitedSharedFolders": {
     "message": "Unlimited shared folders"
@@ -15872,7 +15790,7 @@
     "message": "Pārvaldīt abonementu",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "Lai mitinātu DigiVault savā serverī, ir nepieciešams augšupielādēt licences datni. Lai nodrošinātu bezmaksas ģimeņu plānus un papildu norēķinu iespējas pašmitinātajai apvienībai, tajā ir nepieciešams uzstādīt automātisku sinhronizēšanu."
   },
   "selfHostingTitleProper": {
@@ -16679,14 +16597,14 @@
   "openExtensionToAutofill": {
     "message": "Jāatver paplašinājums, lai pieteiktos un uzsāktu automātisko aizpildi."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Atvērt DigiVault paplašinājumu"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "Lai iegūtu padomus par DigiVault izmantošanas uzsākšanu, jāapmeklē",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Mācīšanāš centrs",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16698,7 +16616,7 @@
     "message": " rīkjoslā.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Palīdzības centrs",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17133,7 +17051,7 @@
   "upgradeNow": {
     "message": "Uzlabot tagad"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Get advanced online security with DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17468,9 +17386,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Jau ir abonements?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Jāatver abonementu lapa DigiVault mākoņa kontā un jālejupielādē licences datne. Tad jāatgriežas šajā skatā un zemāk jāaugšupielādē."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Open the subscription page on your DigiVault account and download your license file. Then return to this screen and upload it below."
   },
@@ -17583,12 +17498,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Enter multiple emails by separating with a comma."
-  },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "Kad noņemsi krātuvi, saņemsi konta kredītu noteiktā apjomā, kas tiks automātiski izmantots nākamajā rēķinā."

@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Şirket içinde barındırılan ortam"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Yerel sunucunuzda barındırılan DigiVault kurulumunuzun temel URL’sini belirtin. Örnek: https://bitwarden.sirketiniz.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "İleri düzey yapılandırma için her hizmetin taban URL'sini bağımsız olarak belirleyebilirsiniz."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "İki aşamalı giriş, hesabınıza girererken işlemi bir güvenlik anahtarı, şifrematik uygulaması, SMS, telefon araması veya e-posta gibi ek bir yöntemle doğrulamanızı isteyerek hesabınızın güvenliğini artırır. İki aşamalı giriş özelliğini bitwarden.com web kasası üzerinden ayarlayabilirsiniz. Şimdi siteye gitmek ister misiniz?"
-  },
   "twoStepLogin": {
     "message": "İki aşamalı giriş"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Üyeliğimi yönet"
-  },
-  "premiumManageAlert": {
-    "message": "Üyeliğinizi bitwarden.com web kasası üzerinden yönetebilirsiniz. Web sitesini ziyaret etmek ister misiniz?"
   },
   "premiumSignUpStorage": {
     "message": "Dosya ekleri için 1 GB şifrelenmiş depolama."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Silinmiş koleksiyonlar"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Oturumu kapatmak kasanıza olan tüm erişiminizi kaldırır ve zaman aşımından sonra çevrimiçi kimlik doğrulaması gerektirir. Bu ayarı kullanmak istediğinizden emin misiniz?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Tüm kayıtları paylaşılan bir klasöre taşı"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Paylaşılan bir klasör olmadan kayıtlar $ORGANIZATION$ kuruluşuna içe aktarılamaz ve orada yönettiğiniz bir klasör yok. Başka bir konum seçin.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "$COUNT$ kaydı içe aktar",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "İşlem, Google Chrome'dan içe aktarmayla tamamen aynıdır.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "KeePassX masaüstü uygulamasını kullanarak \"Veritabanı\" → \"CSV dosyasına aktar\" seçeneğine gidin ve CSV dosyasını kaydedin."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "E-posta adreslerini virgülle ayırarak yazın."
   },
-  "emailPlaceholder": {
-    "message": "kullanici@bitwarden.com , kullanici@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "kullanici@bitwarden.com, kullanici@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ ögesini yeniden sıralayın. Bir kayıt yukarı veya aşağı taşımak için ok tuşlarını kullanın.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Klasöre ekle"
   },
   "deleteCollection": {
     "message": "Koleksiyonu sil"

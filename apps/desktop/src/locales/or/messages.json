@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "ସ୍ୱୟଂ-ହୋଷ୍ଟେଡ୍ ପରିବେଶ"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "ଆପଣଙ୍କ ଅନ-ପ୍ରିମିସେସ୍ ହୋଷ୍ଟେଡ୍ DigiVault ଇନଷ୍ଟଲେସନର ମୂଳ URL ନିର୍ଦ୍ଦିଷ୍ଟ କରନ୍ତୁ। ଉଦାହରଣ: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "ଉନ୍ନତ କନଫିଗରେସନ୍ ପାଇଁ, ଆପଣ ପ୍ରତ୍ୟେକ ସେବାର ମୂଳ URL ସ୍ୱତନ୍ତ୍ର ଭାବରେ ନିର୍ଦ୍ଦିଷ୍ଟ କରିପାରିବେ।"
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "ଦୁଇ-ପର୍ଯ୍ୟାୟ ଲଗଇନ୍ ଆପଣଙ୍କ ଆକାଉଣ୍ଟକୁ ଅଧିକ ସୁରକ୍ଷିତ କରେ, ଯାହା ଆପଣଙ୍କୁ ଆପଣଙ୍କ ଲଗଇନ୍ ଅନ୍ୟ ଏକ ଡିଭାଇସ୍ (ଯେପରିକି ସୁରକ୍ଷା କୀ, ପ୍ରାମାଣିକ ଆପ୍, SMS, ଫୋନ୍ କଲ୍, କିମ୍ବା ଇମେଲ୍) ସହ ଯାଞ୍ଚ କରିବାକୁ ଆବଶ୍ୟକ କରେ। ଦୁଇ-ପର୍ଯ୍ୟାୟ ଲଗଇନ୍ bitwarden.com ୱେବ୍ ଭଣ୍ଡାରରେ ସେଟଅପ୍ କରାଯାଇପାରିବ। ଆପଣ ବର୍ତ୍ତମାନ ୱେବସାଇଟ୍ ପରିଦର୍ଶନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
-  },
   "twoStepLogin": {
     "message": "ଦୁଇ-ପର୍ଯ୍ୟାୟ ଲଗଇନ୍"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "ସଦସ୍ୟତା ପରିଚାଳନା କରନ୍ତୁ"
-  },
-  "premiumManageAlert": {
-    "message": "ଆପଣ bitwarden.com ୱେବ୍ ଭଣ୍ଡାରରେ ଆପଣଙ୍କ ସଦସ୍ୟତା ପରିଚାଳନା କରିପାରିବେ। ଆପଣ ବର୍ତ୍ତମାନ ୱେବସାଇଟ୍ ପରିଦର୍ଶନ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?"
   },
   "premiumSignUpStorage": {
     "message": "ଫାଇଲ୍ ସଂଲଗ୍ନ ପାଇଁ 1 GB ଏନକ୍ରିପ୍ଟେଡ୍ ସଂରକ୍ଷଣ।"
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "ଲିଭାଯାଇଥିବା ସଂଗ୍ରହ"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "ଲଗ୍ ଆଉଟ୍ କଲେ ଆପଣଙ୍କ ଭଣ୍ଡାରର ସମସ୍ତ ପ୍ରବେଶ ହଟିଯିବ ଏବଂ ସମୟ ସୀମା ପରେ ଅନଲାଇନ୍ ପ୍ରାମାଣିକତା ଆବଶ୍ୟକ। ଆପଣ ନିଶ୍ଚିତ କି ଏହି ସେଟିଂ ବ୍ୟବହାର କରିବାକୁ ଚାହୁଁଛନ୍ତି?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "କମା ଦ୍ୱାରା ଅଲଗା କରି ଏକାଧିକ ଇମେଲ୍ ଦିଅନ୍ତୁ।"
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ ପୁନଃକ୍ରମ କରନ୍ତୁ। ଆଇଟମ୍ ଉପରେ କିମ୍ବା ତଳକୁ ଘୁଞ୍ଚାଇବାକୁ ଆରୋ କୀ ବ୍ୟବହାର କରନ୍ତୁ।",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "ଫୋଲ୍ଡରରେ ଯୋଡନ୍ତୁ"
   },
   "deleteCollection": {
     "message": "ସଂଗ୍ରହ ଲିଭାନ୍ତୁ"

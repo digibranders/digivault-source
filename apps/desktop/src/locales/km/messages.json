@@ -1803,9 +1803,6 @@
   "selfHostedEnvironment": {
     "message": "បរិស្ថានដែលធ្វើជាម្ចាស់ផ្ទះដោយខ្លួនឯង"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "បញ្ជាក់ URL មូលដ្ឋាននៃការដំឡើង DigiVault ដែលបង្ហោះនៅលើបរិវេណរបស់អ្នក។ ឧទាហរណ៍៖ https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "សម្រាប់ការកំណត់រចនាសម្ព័ន្ធកម្រិតខ្ពស់ អ្នកអាចបញ្ជាក់ URL មូលដ្ឋាននៃសេវាកម្មនីមួយៗដោយឯករាជ្យ។"
   },
@@ -2050,9 +2047,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "ការចូលពីរជំហានធ្វើឱ្យគណនីរបស់អ្នកមានសុវត្ថិភាពជាងមុន ដោយតម្រូវឱ្យអ្នកផ្ទៀងផ្ទាត់ការចូលរបស់អ្នកជាមួយឧបករណ៍ផ្សេងទៀតដូចជា កូនសោសុវត្ថិភាព កម្មវិធីផ្ទៀងផ្ទាត់ SMS ការហៅទូរស័ព្ទ ឬអ៊ីមែល។ ការចូលពីរជំហានអាចត្រូវបានកំណត់នៅលើទ្រព្យបណ្ដាញ bitwarden.com ។ តើអ្នកចង់ចូលមើលគេហទំព័រឥឡូវនេះទេ?"
-  },
   "twoStepLogin": {
     "message": "ការចូលពីរជំហាន"
   },
@@ -2283,9 +2277,6 @@
   },
   "premiumManage": {
     "message": "គ្រប់គ្រងសមាជិកភាព"
-  },
-  "premiumManageAlert": {
-    "message": "អ្នកអាចគ្រប់គ្រងសមាជិកភាពរបស់អ្នកនៅលើទ្រព្យបណ្ដាញ bitwarden.com ។ តើអ្នកចង់ចូលមើលគេហទំព័រឥឡូវនេះទេ?"
   },
   "premiumSignUpStorage": {
     "message": "ទំហំផ្ទុកអ៊ិនគ្រីប 1 GB សម្រាប់ឯកសារភ្ជាប់។"
@@ -2957,18 +2948,6 @@
   },
   "deletedCollections": {
     "message": "បានលុបបណ្តុំ"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "ការចាកចេញនឹងដកការចូលប្រើទ្រព្យរបស់អ្នកទាំងអស់ ហើយតម្រូវឱ្យមានការផ្ទៀងផ្ទាត់តាមអ៊ីនធឺណិតបន្ទាប់ពីរយៈពេលកំណត់។ តើអ្នកប្រាកដថាចង់ប្រើការកំណត់នេះទេ?"
@@ -4857,15 +4836,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5180,10 +5150,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7224,12 +7190,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "បញ្ចូលអ៊ីមែលច្រើនដោយបំបែកដោយសញ្ញាក្បៀស។"
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "តម្រៀបឡើងវិញ $LABEL$ ។ ប្រើគ្រាប់ចុចព្រួញដើម្បីផ្លាស់ទីធាតុឡើងលើ ឬចុះក្រោម។",
     "placeholders": {
@@ -7512,9 +7472,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "បន្ថែមទៅថត"
   },
   "deleteCollection": {
     "message": "លុបបណ្តុំ"

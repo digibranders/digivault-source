@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "Đã xóa mục"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "Bạn có chắc muốn ghi đè mật khẩu hiện tại không?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "Tạo tài khoản"
-  },
-  "newToDigiVault": {
-    "message": "Bạn mới sử dụng DigiVault?"
   },
   "setAStrongPassword": {
     "message": "Đặt mật khẩu mạnh"
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "Quy trình hoàn toàn giống với khi nhập từ Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "Trong ứng dụng KeePassX dành cho máy tính, đi tới \"Database\" → \"Export to CSV file\" và lưu tệp CSV."
   },
@@ -4667,12 +4648,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Bạn đang rời khỏi DigiVault và mở một trang web bên ngoài trong một cửa sổ mới."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Tiếp tục tới bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "Trình xác thực DigiVault cho phép bạn lưu trữ các khóa xác thực và tạo mã TOTP cho quy trình xác thực hai bước. Tìm hiểu thêm trên trang web bitwarden.com."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Quét mã QR bên dưới bằng ứng dụng xác thực của bạn hoặc nhập khóa."
@@ -5731,9 +5706,6 @@
   "businessName": {
     "message": "Tên doanh nghiệp"
   },
-  "chooseYourPlan": {
-    "message": "Chọn gói của bạn"
-  },
   "choosePlan": {
     "message": "Choose plan"
   },
@@ -5832,15 +5804,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Giới hạn $COUNT$ bộ sưu tập",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "Giới hạn ở $COUNT$ thư mục chia sẻ",
     "placeholders": {
@@ -5861,9 +5824,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Thêm và chia sẻ với số lượng người dùng không giới hạn"
-  },
-  "createUnlimitedCollections": {
-    "message": "Tạo số lượng bộ sưu tập không giới hạn"
   },
   "createUnlimitedSharedFolders": {
     "message": "Tạo không giới hạn thư mục chia sẻ"
@@ -8385,7 +8345,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Copy and paste the link where your team will find it: your onboarding checklist, a Slack #new-joiners channel, Notion docs, or an email template."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "View DigiVault onboarding guide"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10032,7 @@
   "bitwardenSecretsManager": {
     "message": "Trình quản lý bí mật DigiVault"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Các sản phẩm khác từ DigiVault"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10936,20 @@
   "sponsoredFamilies": {
     "message": "Gói DigiVault Gia đình miễn phí"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Gói DigiVault Gia đình được tài trợ"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Lượt quy đổi của người không phải thành viên"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Không có gói gia đình được tài trợ nào"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "Chưa có lượt quy đổi nào"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Các gói Gia đình dành cho người không phải thành viên được tài trợ sẽ hiển thị tại đây"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "Chưa có người không phải thành viên nào quy đổi Gói DigiVault Gia đình Được tài trợ."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Thành viên tổ chức của bạn đủ điều kiện sử dụng gói DigiVault Gia đình miễn phí. Bạn có thể tài trợ DigiVault Gia đình miễn phí cho nhân viên không thuộc tổ chức DigiVault của bạn. Việc tài trợ cho người không phải thành viên yêu cầu có chỗ trống trong tổ chức của bạn."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Các thành viên của bạn đủ điều kiện quy đổi Gói DigiVault Gia đình Được tài trợ. Bạn có thể tài trợ một gói Gia đình cho những nhân viên không phải là thành viên trong tổ chức DigiVault của bạn, nhưng điều này sẽ yêu cầu số ghế khả dụng trong tổ chức của bạn."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "Khi bạn hủy tài trợ đang hoạt động, một ghế trong tổ chức của bạn sẽ khả dụng sau ngày gia hạn của tổ chức được tài trợ."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Bạn và gia đình đủ điều kiện nhận Gói DigiVault Gia đình miễn phí. Hãy kích hoạt bằng email cá nhân để giữ dữ liệu của bạn an toàn ngay cả khi không ở nơi làm việc."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "Bạn và gia đình đủ điều kiện nhận Gói DigiVault Gia đình Được tài trợ mà không mất thêm chi phí. Quy đổi gói này bằng email cá nhân của bạn để giữ cho dữ liệu an toàn và tách biệt khỏi tài khoản DigiVault công việc của bạn."
@@ -11012,17 +10957,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Hãy nhận Gói DigiVault Gia đình miễn phí của bạn ngay hôm nay để bảo vệ dữ liệu an toàn ngay cả khi bạn không ở nơi làm việc."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "Gói DigiVault Gia đình bao gồm"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "Gói DigiVault Gia đình bao gồm"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Quyền truy cập Cao cấp cho tối đa 6 người dùng"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Các bộ sưu tập được chia sẻ cho các thành viên trong gia đình"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Thư mục chia sẻ cho các thành viên gia đình"
@@ -11269,9 +11208,6 @@
   "migratedKeyConnector": {
     "message": "Đã di chuyển sang Key Connector"
   },
-  "paymentSponsored": {
-    "message": "Vui lòng cung cấp phương thức thanh toán để liên kết với tổ chức. Đừng lo, chúng tôi sẽ không tính phí trừ khi bạn chọn thêm tính năng hoặc khi gói tài trợ của bạn hết hạn. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Please provide a payment method to associate with your family vault. Don't worry, we won't charge you anything unless you select additional features or your sponsorship expires.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11277,6 @@
   },
   "customEnvironment": {
     "message": "Môi trường tùy chỉnh"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Chỉ định URL gốc của cài đặt DigiVault được lưu trữ tại chỗ của bạn. Ví dụ: https://bitwarden.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Đối với cấu hình nâng cao, bạn có thể chỉ định URL gốc của từng dịch vụ một cách độc lập."
@@ -13029,7 +12962,7 @@
   "moreSettings": {
     "message": "Cài đặt thêm"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Thêm từ DigiVault"
   },
   "switchProducts": {
@@ -15523,9 +15456,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "Sau khi thực hiện các cập nhật trên máy chủ đám mây DigiVault, hãy tải lên tệp giấy phép của bạn để áp dụng các thay đổi mới nhất."
   },
-  "addToFolder": {
-    "message": "Thêm vào thư mục"
-  },
   "selectFolder": {
     "message": "Chọn thư mục"
   },
@@ -15656,15 +15586,6 @@
   "optionalOnPremHosting": {
     "message": "Lưu trữ tại chỗ tùy chọn"
   },
-  "upgradeFreeOrganization": {
-    "message": "Nâng cấp tổ chức $NAME$ của bạn ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "Xác thực SSO"
   },
@@ -15757,9 +15678,6 @@
   },
   "unlimitedSharing": {
     "message": "Chia sẻ không giới hạn"
-  },
-  "unlimitedCollections": {
-    "message": "Bộ sưu tập không giới hạn"
   },
   "unlimitedSharedFolders": {
     "message": "Thư mục chia sẻ không giới hạn"
@@ -15878,7 +15796,7 @@
     "message": "Quản lý đăng ký từ",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "Để tự lưu trữ DigiVault trên máy chủ của bạn, bạn sẽ cần tải tệp giấy phép lên. Để hỗ trợ các gói Gia đình Miễn phí và các tính năng thanh toán nâng cao cho tổ chức tự lưu trữ của bạn, bạn sẽ cần thiết lập đồng bộ tự động trong tổ chức tự lưu trữ."
   },
   "selfHostingTitleProper": {
@@ -16685,14 +16603,14 @@
   "openExtensionToAutofill": {
     "message": "Mở tiện ích mở rộng để đăng nhập và bắt đầu tự động điền."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Mở tiện ích mở rộng DigiVault"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "Để biết các mẹo bắt đầu sử dụng DigiVault, hãy truy cập",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Trung tâm học tập",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16622,7 @@
     "message": " trên thanh công cụ.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Trung tâm Trợ giúp",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17057,7 @@
   "upgradeNow": {
     "message": "Nâng cấp ngay"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Get advanced online security with DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17392,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Bạn đã có gói đăng ký?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Mở trang đăng ký trên tài khoản đám mây DigiVault của bạn và tải xuống tệp giấy phép của bạn. Sau đó quay lại màn hình này và tải nó lên bên dưới."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Mở trang đăng ký trên tài khoản DigiVault của bạn và tải xuống tệp giấy phép của bạn. Sau đó quay lại màn hình này và tải tệp lên bên dưới."
   },
@@ -17589,12 +17504,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Nhập nhiều email bằng cách phân tách bằng dấu phẩy."
-  },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "Khi bạn giảm dung lượng lưu trữ, bạn sẽ nhận được một khoản tiền thưởng tích lũy theo tỷ lệ và số tiền này sẽ tự động được cấn trừ vào hóa đơn tiếp theo của bạn."

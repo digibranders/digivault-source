@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "Törölt elemek"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "Biztosan felülírásra kerüljön a jelenlegi jelszó?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "Fiók létrehozása"
-  },
-  "newToDigiVault": {
-    "message": "Új vagyunk a DigiVaultben?"
   },
   "setAStrongPassword": {
     "message": "Erős jelszó beállítása"
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "A folyamat pontosan ugyanaz, mint a Google Chrome-ból történő importálás.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "A KeePassX asztali alkalmazás segítségével navigáljunk az \"Adatbázis\" → „Exportálás CSV-be“ elemre és mentsük el a CSV-fájlt."
   },
@@ -4667,12 +4648,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Kilépümk a DigiVaultből és egy külső webhelyet indítunk el egy új ablakban."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Folytatás a bitwarden.com webhelyen?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "A DigiVault Authenticator lehetővé teszi hitelesítő kulcsok tárolását és TOTP kódok generálását a kétlépcsős ellenőrzési folyamatokhoz. Tudjunk meg többet a bitwarden.com webhelyen."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Olvassuk be az alábbi QR kódot a hitelesítő alkalmazással,vagy írjuk be a kulcsot."
@@ -5731,9 +5706,6 @@
   "businessName": {
     "message": "Vállalkozás neve"
   },
-  "chooseYourPlan": {
-    "message": "Díjcsomag választás"
-  },
   "choosePlan": {
     "message": "Csomag kiválasztása"
   },
@@ -5832,15 +5804,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "$COUNT$ gyűjteményre korlátozva",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "$COUNT$ megosztott mappára korlátozva",
     "placeholders": {
@@ -5861,9 +5824,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Hozzáadás és megosztás legfeljebb korlátlan felhasználóval"
-  },
-  "createUnlimitedCollections": {
-    "message": "Korlátlan gyűjtemény létrehozása"
   },
   "createUnlimitedSharedFolders": {
     "message": "Korlátlan számú megosztott mappa létrehozása"
@@ -8385,7 +8345,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Másoljuk ki és illesszük be a hivatkozást, ahol csapat megtalálja azt: a beállítási ellenőrzőlistát, egy Slack #new-joiners csatornát, Notion dokumentumokat vagy egy email sablont."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "DigiVault beüzemelési útmutató megtekintése"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10032,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault Secrets Manager"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "További DigiVault termékek"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10936,20 @@
   "sponsoredFamilies": {
     "message": "Díjmentes DigiVault családi csomag"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Szponzorált családok"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Nem-tagi beváltások"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Nincsenek szponzorált családok."
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "Még nincsenek beváltások."
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "A szponzorált, nem-tag családok csomagjai itt jelennek meg."
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "Még egyetlen nem-tag sem váltotta be a Sszponzorált Családi csomagot."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "A szervezet tagjai jogosultak a Free DigiVault Families programra. Ingyenes DigiVault Családokat szponzorálhatunk olyan alkalmazottak számára, akik nem tagjai DigiVault szervezetének. A nem-tag szponzorálásához a szervezeten belül rendelkezésre álló hely szükséges."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "A tagok jogosultak a Szponzorált családok csomag beváltására. Szponzorálhatunk egy Családok csomagot olyan alkalmazottak számára, akik nem tagjai a DigiVault szervezetnek, de ehhez szabad helyekre van szükség a szervezetünkön belül."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "Amikor eltávolítunk egy aktív szponzorációt, a szponzorált szervezet megújítási dátuma után elérhető lesz egy hely a szervezeten belül."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "A felhasználó és családja jogosult az ingyenes DigiVault családok programra. Váltsuk ezt be személyes email címmel, hogy az adatok biztonságban legyenek még akkor is, amikor éppen nem dolgozunk."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "Mi és családunk jogosult a Szponzorált Családok csomagra, további költségek nélkül. Váltsuk be ezt a csomagot személyes emailünkkel, hogy adataink biztonságban legyenek és elkülönüljenek a DigiVault munkahelyi fiókjától."
@@ -11012,17 +10957,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Váltsuk be ingyenes DigiVault családoknak előfizetést még ma, hogy az adatok biztonságban legyenek, még akkor is, amikor éppen nem dolgozunk."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "A DigiVault családoknak csomag tartalmazza:"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "A DigiVault Családok csomag tartalmazza:"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Prémium hozzáférés legfeljebb 6 felhasználónak"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Megosztott gyűjtemények a családi tagoknak"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Megosztott mappák a családi tagoknak"
@@ -11269,9 +11208,6 @@
   "migratedKeyConnector": {
     "message": "Áttérve kulcskapcsolóra"
   },
-  "paymentSponsored": {
-    "message": "Adjunk meg egy, a szervezethez társítandó fizetési módot. Nem kell aggódni, nem kerül semmi felszámításra, hacsak nem választunk további funkciókat vagy ha szponzorálás lejár. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Adjunk meg egy fizetési módot a családi széfhez társításhoz. Ne aggódjunk, nem lesz felszámítva semmi, hacsak nem választunk kiegészítő funkciókat vagy ha a szponzoráció lejár.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11277,6 @@
   },
   "customEnvironment": {
     "message": "Egyedi környezet"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Adjuk meg a helyileg tárolt DigiVault telepítés alap webcímét. Példa: https://bitwarden.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Speciális konfigurációhoz külön-külön megadhatjuk az egyes szolgáltatások alap webcímét."
@@ -13029,7 +12962,7 @@
   "moreSettings": {
     "message": "További beállítások"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "További infó a DigiVaultről"
   },
   "switchProducts": {
@@ -15523,9 +15456,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "A DigiVault felhőkiszolgáló frissítése után töltsük fel a licenszfájlt a legutóbbi módosítások alkalmazásához."
   },
-  "addToFolder": {
-    "message": "Mappához adás"
-  },
   "selectFolder": {
     "message": "Mappa kiválasztása"
   },
@@ -15656,15 +15586,6 @@
   "optionalOnPremHosting": {
     "message": "Választható helyszín tárhely"
   },
-  "upgradeFreeOrganization": {
-    "message": "$NAME$ szervezet áttérés ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO hitelesítés"
   },
@@ -15757,9 +15678,6 @@
   },
   "unlimitedSharing": {
     "message": "Korlátlan megosztás"
-  },
-  "unlimitedCollections": {
-    "message": "Korlátlan gyűjtemény"
   },
   "unlimitedSharedFolders": {
     "message": "Korlátlan megosztott mappa"
@@ -15878,7 +15796,7 @@
     "message": "Előfizetés kezelése:",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "Ha a DigiVault szolgáltatást saját szerveren szeretnénk tárolni, fel kell tölteni a licenszfájlt. A Free Families csomagok és a speciális számlázási lehetőségek támogatásához a saját üzemeltetésű szervezet számára be kell állítani az automatikus szinkronizálást a saját üzemeltetésű szervezetben."
   },
   "selfHostingTitleProper": {
@@ -16244,7 +16162,7 @@
     "message": "Valami hiba történt."
   },
   "openingExtensionError": {
-    "message": "Probléma merült fel a Bitward böngésző bővítmény megnyitásakor. Kattintsunk a gombra a megnyitáshoz."
+    "message": "Probléma merült fel a DigiVault böngésző bővítmény megnyitásakor. Kattintsunk a gombra a megnyitáshoz."
   },
   "openExtension": {
     "message": "Bővítmény megnyitása"
@@ -16685,14 +16603,14 @@
   "openExtensionToAutofill": {
     "message": "Open the extension to log in and start autofilling."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Open DigiVault extension"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "For tips on getting started with DigiVault visit the",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Learning Center",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16622,7 @@
     "message": "az eszköztárból.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Help Center",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17057,7 @@
   "upgradeNow": {
     "message": "Áttérés most"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Get advanced online security with DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17392,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Már van előfizetés?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Nyissuk meg az előfizetési oldalt DigiVault felhőfiókjában és töltsük le licensz fájlt. Ezután térjünk vissza erre a képernyőre és töltsük fel lentebb."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Nyissuk meg az előfizetési oldalt DigiVault fiókban és töltsük le a licensz fájlt. Ezután térjünk vissza erre a képernyőre és töltsük fel lentebb."
   },
@@ -17589,12 +17504,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Írjunk be több email címet vesszővel elválasztva."
-  },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "A tárhely eltávolításakor arányos számlajóváírást kapunk, amely automatikusan a következő számlára kerül."

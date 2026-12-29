@@ -84,11 +84,11 @@ export const filterOptionRowClasses = [...filterRowBaseClasses, "tw-py-1"];
  */
 const OPTION_ROW_REM = 1.75;
 const SECTION_ROW_REM = 1.75;
-/** `bit-menu-divider`: a 1px rule with a 0.5rem margin above and below. */
-const DIVIDER_REM = 1;
+/** `bit-menu-divider`: a 1px rule with a 0.25rem margin above and below. */
+const DIVIDER_REM = 0.5;
 const DIVIDER_RULE_PX = 1;
 /** The menu's padding, which the list's scroll area extends into. */
-const LIST_INSET_REM = 0.5;
+const LIST_INSET_REM = 0.25;
 /** The space between two groups where each is drawn as a card. */
 const CARD_GAP_REM = 0.75;
 
@@ -305,12 +305,12 @@ export class FilterTreeComponent {
     this.scrollElement()
       ? []
       : [
-          "-tw-mx-2",
-          "-tw-mb-2",
+          "-tw-mx-1",
+          "-tw-mb-1",
           "tw-min-h-0",
           "[&>.cdk-virtual-scroll-content-wrapper]:tw-box-border",
-          "[&>.cdk-virtual-scroll-content-wrapper]:tw-px-2",
-          "[&>.cdk-virtual-scroll-content-wrapper]:tw-pb-2",
+          "[&>.cdk-virtual-scroll-content-wrapper]:tw-px-1",
+          "[&>.cdk-virtual-scroll-content-wrapper]:tw-pb-1",
         ],
   );
 

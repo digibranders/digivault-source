@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Zelfgehoste omgeving"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Specificeer de basis-URL van je zelfgehoste DigiVault-installatie. Bijvoorbeeld: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Voor geavanceerde instellingen, kun je de basis-URL van iedere dienst afzonderlijk instellen."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Tweestapsaanmelding beschermt je account door je inlogpoging te bevestigen met een ander apparaat zoals een beveiligingssleutel, authenticatie-app, SMS, spraakoproep of e-mail. Je kunt Tweestapsaanmelding inschakelen in de webkluis op bitwarden.com. Wil je de website nu bezoeken?"
-  },
   "twoStepLogin": {
     "message": "Tweestapsaanmelding"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Abonnement beheren"
-  },
-  "premiumManageAlert": {
-    "message": "Je kunt je abonnement aanpassen in de webkluis op bitwarden.com. Wil je de website nu bezoeken?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB versleutelde opslag voor bijlagen."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Verwijderde collecties"
-  },
-  "itemAddedToFolder": {
-    "message": "Item toegevoegd aan map"
-  },
-  "itemsAddedToFolder": {
-    "message": "Item toegevoegd aan map"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item heeft nu geen map"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items hebben nu geen map"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Uitloggen ontneemt je de toegang tot je kluis en vereist online authenticatie na een periode van time-out. Weet je zeker dat je deze instelling wilt gebruiken?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Alle items naar een gedeelde map verplaatsen"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items kunnen niet geïmporteerd worden in $ORGANIZATION$ zonder gedeelde map, en je beheert en geen. Kies een andere locatie.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "$COUNT$ items importeren",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Het proces is precies hetzelfde als importeren uit Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "In de KeePassX desktop-applicatie, navigeer naar \"Database\" → \"Exporteren naar CSV-bestand\" en sla het CSV-bestand op."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Voer meerdere e-mailadressen in door te scheiden met een komma."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ herschikken. Gebruik de pijltjestoets om het item omhoog of omlaag te verplaatsen.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Aan map toevoegen"
   },
   "deleteCollection": {
     "message": "Collectie verwijderen"

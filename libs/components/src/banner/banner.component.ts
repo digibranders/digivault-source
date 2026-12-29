@@ -45,7 +45,7 @@ const bannerColors: Record<BannerVariant, string> = {
     // of the scroll container, clipping it. Inside a bit-page the -mt-6 still cancels that
     // element's own py-6, so the override only applies to banners projected straight into <main>.
     class:
-      "tw-@container tw-flex tw-flex-col [bit-layout_&]:-tw-mt-4 [bit-layout_&]:tw-pb-4 [bit-layout_&]:-tw-mx-5 [bit-layout_main:has(bit-header)_&]:tw-mt-0 [bit-layout:has(bit-header)_&]:tw-pb-0",
+      "tw-@container tw-flex tw-flex-col [bit-layout_&]:-tw-mt-4 [bit-layout_&]:tw-pb-4 [bit-layout_&]:-tw-mx-4 [bit-layout_bit-page_&]:-tw-mx-5 [bit-layout_main:has(bit-header)_&]:tw-mt-0 [bit-layout:has(bit-header)_&]:tw-pb-0",
   },
   changeDetection: ChangeDetectionStrategy.OnPush,
 })

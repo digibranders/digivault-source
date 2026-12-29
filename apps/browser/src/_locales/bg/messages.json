@@ -4661,7 +4661,7 @@
     "message": "Към устройството Ви е изпратено известие."
   },
   "notificationSentDevicePart1": {
-    "message": "Отключете Битоурден на устройството си или в"
+    "message": "Отключете DigiVault на устройството си или в"
   },
   "notificationSentDeviceAnchor": {
     "message": "приложението по уеб"
@@ -5336,13 +5336,13 @@
     "message": "Нещо се обърка…"
   },
   "openingExtensionError": {
-    "message": "Добавката за браузър на Биуторден не успя да се отвори. Натиснете бутона, за да я отворите сега."
+    "message": "Добавката за браузър на DigiVault не успя да се отвори. Натиснете бутона, за да я отворите сега."
   },
   "openExtension": {
     "message": "Отваряне на добавката"
   },
   "openingExtensionToolbarErrorPart1": {
-    "message": "Добавката за браузър на Биуторден не успя да се отвори. Отворете я с иконката на DigiVault ",
+    "message": "Добавката за браузър на DigiVault не успя да се отвори. Отворете я с иконката на DigiVault ",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'We had trouble opening the DigiVault browser extension. Open the DigiVault icon [DigiVault Icon] from the toolbar.'"
   },
   "openingExtensionToolbarErrorPart2": {
@@ -7712,7 +7712,7 @@
     "message": "Отключването с биометрични данни не е налично поради неправилно настроени системни файлове."
   },
   "biometricsStatusHelptextDesktopDisconnected": {
-    "message": "Отключването с биометрични данни не е налично, тъй като приложението на Биуорден за компютър не работи."
+    "message": "Отключването с биометрични данни не е налично, тъй като приложението на DigiVault за компютър не работи."
   },
   "biometricsStatusHelptextNotEnabledInDesktop": {
     "message": "Отключването с биометрични данни не е налично, тъй като не е включено за $EMAIL$ в приложението на DigiVault за компютър.",
@@ -8962,7 +8962,7 @@
     "message": "Идентификаторът на елемента не може да бъде определен"
   },
   "newExperienceDialogTitle": {
-    "message": "Биуорден има нов облик",
+    "message": "DigiVault има нов облик",
     "description": "Title of the dialog that introduces the redesigned vault to existing users."
   },
   "newExperienceDialogDesc": {

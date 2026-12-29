@@ -1803,9 +1803,6 @@
   "selfHostedEnvironment": {
     "message": "Self-hosted Environment"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "ระบุ Base URL ของการติดตั้ง DigiVault ที่โฮสต์เองในองค์กร ตัวอย่าง: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "สำหรับการกำหนดค่าขั้นสูง คุณสามารถระบุ Base URL ของแต่ละบริการแยกกันได้"
   },
@@ -2050,9 +2047,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "การเข้าสู่ระบบแบบสองขั้นตอนทำให้บัญชีของคุณมีความปลอดภัยมากขึ้นด้วยการให้คุณตรวจสอบการเข้าสู่ระบบของคุณกับอุปกรณ์อื่นเช่นคีย์ความปลอดภัย, แอพ authenticator, SMS, โทรศัพท์หรืออีเมล. เข้าสู่ระบบแบบสองขั้นตอนสามารถเปิดใช้งานบน เว็บนิรภัย bitwarden.com คุณต้องการเยี่ยมชมเว็บไซต์เดี๋ยวนี้หรือไม่"
-  },
   "twoStepLogin": {
     "message": "เข้าสู่ระบบแบบสองขั้นตอน"
   },
@@ -2283,9 +2277,6 @@
   },
   "premiumManage": {
     "message": "Manage Membership"
-  },
-  "premiumManageAlert": {
-    "message": "คุณสามารถจัดการสมาชิกภาพของคุณได้ที่เว็บตู้เซฟ bitwarden.com คุณต้องการเยี่ยมชมเว็บไซต์ตอนนี้หรือไม่?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB of encrypted file storage."
@@ -2957,18 +2948,6 @@
   },
   "deletedCollections": {
     "message": "ลบคอลเลกชันแล้ว"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "การออกจากระบบจะลบการเข้าถึงตู้เซฟของคุณทั้งหมดและต้องมีการยืนยันตัวตนออนไลน์หลังจากหมดเวลา คุณแน่ใจหรือไม่ว่าต้องการใช้การตั้งค่านี้?"
@@ -4857,15 +4836,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5180,10 +5150,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "ขั้นตอนเหมือนกับการนำเข้าจาก Google Chrome ทุกประการ",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "ใช้แอปพลิเคชัน KeePassX บนเดสก์ท็อป ไปที่ \"Database\" → \"Export to CSV file\" และบันทึกไฟล์ CSV"
@@ -7224,12 +7190,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "ป้อนอีเมลหลายรายการโดยคั่นด้วยเครื่องหมายจุลภาค"
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "จัดลำดับ $LABEL$ ใหม่ ใช้ปุ่มลูกศรเพื่อเลื่อนรายการขึ้นหรือลง",
     "placeholders": {
@@ -7512,9 +7472,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "เพิ่มไปยังโฟลเดอร์"
   },
   "deleteCollection": {
     "message": "ลบคอลเลกชัน"

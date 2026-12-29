@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Prostredie s vlastným hostingom"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Zadajte základnú URL adresu lokálne hosťovanej inštalácie DigiVault. Napríklad: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Pre rozšírenú konfiguráciu môžete zadať základnú adresu URL každej služby nezávisle."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Dvojstupňové prihlásenie zvyšuje bezpečnosť vášho účtu tým, že vyžaduje overenie prihlásenia pomocou iného zariadenia, napríklad bezpečnostného kľúča, overovacej aplikácie, SMS, telefonického hovoru alebo e-mailu. Dvojstupňové prihlásenie môžete nastaviť na bitwarden.com. Chcete stránku navštíviť teraz?"
-  },
   "twoStepLogin": {
     "message": "Dvojstupňové prihlásenie"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Spravovať členstvo"
-  },
-  "premiumManageAlert": {
-    "message": "Svoje členstvo môžete spravovať vo webovom trezore bitwarden.com. Chcete navštíviť túto stránku teraz?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB šifrovaného úložiska."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Odstránené zbierky"
-  },
-  "itemAddedToFolder": {
-    "message": "Položka bola pridaná do priečinka"
-  },
-  "itemsAddedToFolder": {
-    "message": "Položky boli pridané do priečinka"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Položka už nie je v žiadnom priečinku"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Položky už nie sú v žiadnom priečinku"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Odhlásenie bude vyžadovať online prihlásenie po vypršaní časového limitu. Naozaj chcete použiť toto nastavenie?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Presunúť všetky položky do zdieľaného priečinka"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Položky nemôžu byť importované do $ORGANIZATION$ bez zdieľaného priečinka a žiadne v ňom nespravujete. Vyberte iné umiestnenie.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Importovať položky ($COUNT$).",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Postup je úplne rovnaký ako pri importe z prehliadača Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "V počítačovej aplikácii KeePassX prejdite do ponuky \"Databáza\" → \"Exportovať do súboru CSV\" a uložte súbor CSV."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Zadajte viacero e-mailových adries oddelených čiarkou."
   },
-  "emailPlaceholder": {
-    "message": "pouzivate@bitwarden.com, pouzivatel@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "pouzivatel@bitwarden.com, pouzivatel@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Zmeniť poradie $LABEL$. Na presun položky hore alebo dole použite klávesy so šípkami.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Pridať do priečinka"
   },
   "deleteCollection": {
     "message": "Odstrániť zbierku"

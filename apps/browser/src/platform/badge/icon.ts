@@ -4,8 +4,8 @@ export const BadgeIcon = {
     38: "/images/berry38.png",
   },
   LoggedOut: {
-    19: "/images/icon19_gray.png",
-    38: "/images/icon38_gray.png",
+    19: "/images/icon19_locked.png",
+    38: "/images/icon38_locked.png",
   } as IconPaths,
   Locked: {
     19: "/images/icon19_locked.png",

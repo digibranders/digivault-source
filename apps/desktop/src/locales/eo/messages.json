@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Singastiganta medio"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Specifu la bazan URL-on de via surloke gastigita DigiVault-instalaĵo. Ekzemplo: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Por altnivela agordo, vi povas specifi la bazan URL-on de ĉiu servo sendepende."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Duŝtupa ensaluto plisekurigas vian konton postulante, ke vi konfirmu vian ensaluton per alia aparato kiel sekureca ŝlosilo, aŭtentiga apo, SMS, telefonalvoko aŭ retpoŝto. Duŝtupa ensaluto povas esti agordita en la bitwarden.com rettrezoro. Ĉu vi volas viziti la retejon nun?"
-  },
   "twoStepLogin": {
     "message": "Duŝtupa saluto"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Administri membrecon"
-  },
-  "premiumManageAlert": {
-    "message": "Vi povas administri vian membrecon en la bitwarden.com rettrezoro. Ĉu vi volas viziti la retejon nun?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB da ĉifrita konservado por dosieraldonaĵoj."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Forigitaj kolektoj"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Elsaluti forigos ĉiun aliron al via trezoro kaj postulas retan aŭtentigon post la tempolima periodo. Ĉu vi certas, ke vi volas uzi ĉi tiun agordon?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "La procezo estas ekzakte la sama kiel importado el Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Uzante la surtablan aplikaĵon KeePassX, navigu al \"Datumbazo\" → \"Eksporti al CSV-dosiero\" kaj konservu la CSV-dosieron."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Enigu plurajn retpoŝtojn apartigante per komo."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Reordigi $LABEL$. Uzu sagon klavon por movi eron supren aŭ malsupren.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Aldoni al dosierujo"
   },
   "deleteCollection": {
     "message": "Forigi kolekton"

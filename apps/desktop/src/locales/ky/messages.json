@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Өз сервериндеги чөйрө"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Өз сервериңиздеги DigiVault орнотуунун базалык URL дарегин көрсөтүңүз. Мисалы: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Өркүндөтүлгөн конфигурация үчүн, ар бир кызматтын базалык URL дарегин өзүнчө көрсөтө аласыз."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Эки кадамдуу кирүү сиздин аккаунтуңузду коопсуз кылат, анткени кирүүнү башка түзмөк (коопсуздук ачкычы, аутентификатор колдонмосу, SMS, телефон чалуу же электрондук почта) аркылуу текшерүүнү талап кылат. Эки кадамдуу кирүүнү bitwarden.com веб-коддоочу жайында орното аласыз. Азыр веб-сайтка барууну каалайсызбы?"
-  },
   "twoStepLogin": {
     "message": "Эки кадамдуу кирүү"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Мүчөлүктү башкаруу"
-  },
-  "premiumManageAlert": {
-    "message": "Мүчөлүгүңүздү bitwarden.com веб-коддоочу жайында башкара аласыз. Азыр веб-сайтка барууну каалайсызбы?"
   },
   "premiumSignUpStorage": {
     "message": "Файл тиркемелер үчүн 1 ГБ шифрленген сактагыч."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Өчүрүлгөн жыйындылар"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Чыгуу коддоочу жайыңызга болгон бардык кирүүнү жок кылат жана убакыт чеги бүткөндөн кийин онлайн аутентификацияны талап кылат. Бул параметрди колдонгуңуз келерине ишенесизби?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Бир нече электрондук почталарды үтүр менен бөлүп киргизиңиз."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ кайра тартипке келтирүү. Элементти өйдө же ылдый жылдыруу үчүн ок баскычын колдонуңуз.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Папкага кошуу"
   },
   "deleteCollection": {
     "message": "Жыйындыны өчүрүү"

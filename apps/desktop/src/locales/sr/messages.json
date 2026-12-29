@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Самостално окружење"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Наведите основну УРЛ адресу вашег локалног хостовања DigiVault-а. Пример: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "За напредну конфигурацију, можете навести основну УРЛ адресу сваке услуге независно."
   },
@@ -2289,9 +2286,6 @@
   },
   "premiumManage": {
     "message": "Управљање чланством"
-  },
-  "premiumManageAlert": {
-    "message": "Можете управљати вашим чланством на bitwarden.com. Да ли желите да посетите веб сајт сада?"
   },
   "premiumSignUpStorage": {
     "message": "1ГБ шифровано складиште за прилоге."
@@ -2963,18 +2957,6 @@
   },
   "deletedCollections": {
     "message": "Obrisane kolekcije"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Одјава ће уклонити сваки приступ вашем сефу и захтева мрежну потврду идентитета након истека тајмаута. Да ли сте сигурни да желите да користите ову поставку?"
@@ -4863,15 +4845,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5159,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Postupak je potpuno isti kao uvoz iz Google Chrome-a.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Koristeći KeePassX desktop aplikaciju, idite na \"Database\" → \"Export to CSV file\" i sačuvajte CSV datoteku."
@@ -7230,12 +7199,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Unesite više imejl adresa odvajajući ih zapetom."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Promenite redosled $LABEL$. Koristite strelicu za pomeranje stavke gore ili dole.",
     "placeholders": {
@@ -7518,9 +7481,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Dodaj u fasciklu"
   },
   "deleteCollection": {
     "message": "Obriši kolekciju"

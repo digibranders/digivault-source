@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Entorn d'allotjament propi"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Especifica l'URL base de la teua instal·lació de DigiVault allotjada localment. Exemple: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Per a la configuració avançada, podeu especificar l'URL base de cada servei de manera independent."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "L'inici de sessió en dos passos fa que el vostre compte siga més segur, ja que obliga a comprovar el vostre inici de sessió amb un altre dispositiu, com ara una clau de seguretat, una aplicació autenticadora, un SMS, una trucada telefònica o un correu electrònic. Es pot habilitar l'inici de sessió en dos passos a la caixa forta web de bitwarden.com. Voleu visitar el lloc web ara?"
-  },
   "twoStepLogin": {
     "message": "Inici de sessió en dos passos"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Administra la subscripció"
-  },
-  "premiumManageAlert": {
-    "message": "Podeu gestionar la vostra subscripció a la caixa forta web de bitwarden.com. Voleu visitar el lloc web ara?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB d'emmagatzematge xifrat per als fitxers adjunts."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Col·leccions suprimides"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "En tancar la sessió s'eliminarà tot l'accés a la vostra caixa forta i es requerirà una autenticació en línia després del període de temps d'espera. Esteu segur que voleu utilitzar aquesta configuració?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Mou tots els elements a una carpeta compartida"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "No es poden importar elements a $ORGANIZATION$ sense una carpeta compartida, i no en gestioneu cap. Trieu una altra ubicació.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Importa $COUNT$ elements",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "El procés és exactament el mateix que per importar des de Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "A l'aplicació d'escriptori KeePassX, aneu a \"Database\" → \"Export to CSV file\" i deseu el fitxer CSV."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Introdueix diversos correus electrònics separats per comes."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Reordena $LABEL$. Utilitza la tecla de fletxa per moure l'element amunt o avall.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Afig a la carpeta"
   },
   "deleteCollection": {
     "message": "Elimina col·lecció"

@@ -14,7 +14,7 @@ const ATTRIBUTION_KEY = "aboutDigiVaultDesc";
 
 // Bitwarden's name, common misspellings of it, and how translators wrote it in other scripts.
 const OLD_NAME =
-  /bitwar|bitwad|битуорд|битвард|বিটও|बिटव|ಬಿಟ್\u200c?ವ|ബിറ്റ്\u200c?വ|බිට්ව|பிட்வ|ビットウォ|비트워든/i;
+  /bitwa|warden|б[иу][тувор]{1,4}ден|битвард|ب[يی]ت\u200c?وارد|বিটও|बिटव|ಬಿಟ್\u200c?ವ|ബിറ്റ്\u200c?വ|බිට්ව|பிட்வ|ビットウォ|비트워든/i;
 
 describe("extension translations", () => {
   const english = read("en");

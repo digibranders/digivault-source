@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Lingkungan Hos-mandiri"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Tentukan URL dasar instalasi DigiVault yang dihosting secara lokal. Contoh: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Untuk konfigurasi lanjutan, Anda dapat menentukan URL dasar setiap layanan secara independen."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Info masuk dua langkah membuat akun Anda lebih aman dengan mengharuskan Anda memverifikasi info masuk Anda dengan peranti lain seperti kode keamanan, aplikasi autentikasi, SMS, panggilan telepon, atau email. Info masuk dua langkah dapat diaktifkan di brankas web bitwarden.com. Anda ingin mengunjungi situs web sekarang?"
-  },
   "twoStepLogin": {
     "message": "Info masuk dua langkah"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Kelola Keanggotaan"
-  },
-  "premiumManageAlert": {
-    "message": "Anda dapat mengelola keanggotaan anda di Brankas Web bitwarden.com. Apakah anda ingin mengunjungi situs web itu sekarang?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB penyimpanan berkas yang dienkripsi."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Koleksi dihapus"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Keluar akan menghapus semua akses ke Brankas Anda dan memerlukan otentikasi online setelah batas waktu yang ditentukan. Anda yakin ingin menggunakan pengaturan ini?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Prosesnya sama persis dengan mengimpor dari Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Menggunakan aplikasi desktop KeePassX, buka \"Database\" → \"Export to CSV file\" dan simpan file CSV."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Masukkan beberapa email dengan memisahkan dengan koma."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Urutkan ulang $LABEL$. Gunakan tombol panah untuk memindahkan item ke atas atau bawah.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Tambah ke folder"
   },
   "deleteCollection": {
     "message": "Hapus koleksi"

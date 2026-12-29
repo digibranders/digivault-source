@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Selvbetjent miljø"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Angi basis-URL for din lokale DigiVault-installasjon. Eksempel: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "For avansert konfigurasjon kan du angi basis-URL for hver tjeneste uavhengig."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "2-trinnsinnlogging gjør kontoen din mer sikker, ved å kreve at du verifiserer din innlogging med en annen enhet, f.eks. en autentiseringsapp, SMS, E-post, telefonsamtale, eller sikkerhetsnøkkel. 2-trinnsinnlogging kan aktiveres på bitwarden.com-netthvelvet. Vil du besøke den nettsiden nå?"
-  },
   "twoStepLogin": {
     "message": "2-trinnsinnlogging"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Behandle medlemsskapet"
-  },
-  "premiumManageAlert": {
-    "message": "Du kan behandle medlemskapet ditt på bitwarden.net-netthvelvet. Vil du besøke det nettstedet nå?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB med kryptert fillagring."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Samlinger slettet"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Hvis du logger ut, fjerner du all tilgang til hvelvet ditt og det vil bli krevd online autentisering på nytt etter tidsavbruddet. Er du sikker på at du vil bruke denne innstillingen?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Skriv inn flere e-poster atskilt med komma."
   },
-  "emailPlaceholder": {
-    "message": "bruker@bitwarden.com , bruker@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "bruker@bitwarden.com, bruker@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Endre rekkefølge på $LABEL$. Bruk piltast for å flytte element opp eller ned.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Legg til i mappe"
   },
   "deleteCollection": {
     "message": "Slett samling"

@@ -3,7 +3,7 @@
     "message": "DigiVault logo"
   },
   "bitwarden": {
-    "message": "බිට්වාඩන්"
+    "message": "DigiVault"
   },
   "bitwardenBeta": {
     "message": "DigiVault Beta",
@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "ස්වයං-සත්කාරක පරිසරය"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "ඔබගේ ස්ථානගත සත්කාරක DigiVault ස්ථාපනයේ මූලික URL එක සඳහන් කරන්න. උදාහරණය: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "උසස් වින්යාසය සඳහා, ඔබට එක් එක් සේවාවේ මූලික URL එක ස්වාධීනව සඳහන් කළ හැක."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "පියවර දෙකක පුරනය මඟින් ආරක්ෂක යතුර, සත්‍යාපක යෙදුම, SMS, දුරකථන ඇමතුම, හෝ ඊමේල් වැනි වෙනත් උපාංගයක් සමඟ ඔබගේ පුරනය තහවුරු කිරීමට අවශ්‍ය කිරීමෙන් ඔබගේ ගිණුම වඩාත් ආරක්ෂිත කරයි. bitwarden.com වෙබ් සුරක්ෂිතාගාරයේ පියවර දෙකක පුරනය සැකසිය හැක. ඔබට දැන් වෙබ් අඩවියට පිවිසීමට අවශ්‍යද?"
-  },
   "twoStepLogin": {
     "message": "පියවර දෙකක පුරනය"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "සාමාජිකත්වය කළමනාකරණය කරන්න"
-  },
-  "premiumManageAlert": {
-    "message": "ඔබට bitwarden.com වෙබ් සුරක්ෂිතාගාරයේ ඔබගේ සාමාජිකත්වය කළමනාකරණය කළ හැක. ඔබට දැන් වෙබ් අඩවියට පිවිසීමට අවශ්‍යද?"
   },
   "premiumSignUpStorage": {
     "message": "ගොනු ඇමුණුම් සඳහා 1 GB ගුප්තකේතනය කළ ගබඩාව."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "එකතු මකන ලදි"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "නික්මීම ඔබගේ සුරක්ෂිතාගාරයට සියලු ප්‍රවේශය ඉවත් කරන අතර කල් ඉකුත් වීමේ කාලයෙන් පසු මාර්ගගත සත්‍යාපනය අවශ්‍ය වේ. ඔබට මෙම සැකසුම භාවිතා කිරීමට අවශ්‍ය බව විශ්වාසද?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "කොමාවකින් වෙන් කර බහු ඊමේල් ඇතුළත් කරන්න."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ නැවත ඇණවුම් කරන්න. අයිතමය ඉහළට හෝ පහළට ගෙන යාමට ඊතල යතුර භාවිතා කරන්න.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "ෆෝල්ඩරයට එක් කරන්න"
   },
   "deleteCollection": {
     "message": "එකතුව මකන්න"

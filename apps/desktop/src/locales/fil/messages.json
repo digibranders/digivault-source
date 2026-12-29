@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Kapaligirang self-hosted"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Tukuyin ang base URL ng iyong on-premises hosted DigiVault installation. Halimbawa: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Para sa advanced na configuration, maaari mong tukuyin ang base URL ng bawat serbisyo nang hiwalay."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Ang two-step login ay nagpapagaan sa iyong account sa pamamagitan ng pag-verify sa iyong login sa isa pang device tulad ng security key, authenticator app, SMS, tawag sa telepono o email. Ang two-step login ay maaaring magawa sa bitwarden.com web vault. Gusto mo bang bisitahin ang website ngayon?"
-  },
   "twoStepLogin": {
     "message": "Dalawahang-hakbang na Pag-login"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Pamahalaan ang pagiging miyembro"
-  },
-  "premiumManageAlert": {
-    "message": "Maaari mong pamahalaan ang iyong pagiging miyembro sa bitwarden.com web vault. Gusto mo bang bisitahin ang website ngayon?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB naka encrypt na imbakan para sa mga attachment ng file."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Mga naburang koleksyon"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Sigurado ka bang gusto mong gamitin ang setting na ito? Pagsasara ay magtatanggal ng lahat ng access sa iyong vault at nangangailangan ng online authentication pagkatapos ng timeout period?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Ang proseso ay eksaktong kapareho ng pag-import mula sa Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Gamit ang KeePassX desktop application, pumunta sa \"Database\" → \"Export to CSV file\" at i-save ang CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Maglagay ng maraming email sa pamamagitan ng paghihiwalay gamit ang comma."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Muling ayusin ang $LABEL$. Gamitin ang arrow key upang ilipat ang item pataas o pababa.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Idagdag sa folder"
   },
   "deleteCollection": {
     "message": "Burahin ang koleksyon"

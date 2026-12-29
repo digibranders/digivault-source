@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "Objekt skickades till papperskorgen"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "Är du säker på att du vill skriva över det nuvarande lösenordet?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "Skapa konto"
-  },
-  "newToDigiVault": {
-    "message": "Ny på DigiVault?"
   },
   "setAStrongPassword": {
     "message": "Ställ in ett starkt lösenord"
@@ -3516,10 +3501,10 @@
     "message": "Aktivera inloggningsskydd för nya enheter"
   },
   "turnOffNewDeviceLoginProtectionModalDesc": {
-    "message": "Fortsätt nedan för att stänga av de verifieringsmeddelanden som bitwarden skickar när du loggar in från en ny enhet."
+    "message": "Fortsätt nedan för att stänga av de verifieringsmeddelanden som DigiVault skickar när du loggar in från en ny enhet."
   },
   "turnOnNewDeviceLoginProtectionModalDesc": {
-    "message": "Fortsätt nedan för att bitwarden ska skicka verifieringsmeddelanden till dig när du loggar in från en ny enhet."
+    "message": "Fortsätt nedan för att DigiVault ska skicka verifieringsmeddelanden till dig när du loggar in från en ny enhet."
   },
   "turnOffNewDeviceLoginProtectionWarning": {
     "message": "När inloggningsskyddet för nya enheter är avstängt kan alla som har ditt huvudlösenord komma åt ditt konto från vilken enhet som helst. Om du vill skydda ditt konto utan verifieringsmeddelanden kan du ställa in tvåstegsinloggning."
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "Processen är exakt densamma som för import från Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "Öppna ”Database” → ”Export to CSV file” i skrivbordsprogrammet KeePassX och spara CSV-filen."
   },
@@ -4667,12 +4648,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Du lämnar DigiVault och startar en extern webbplats i ett nytt fönster."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Fortsätt till bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "Med DigiVault Authenticator kan du lagra autentiseringsnycklar och generera TOTP-koder för flöden med 2-stegsverifiering. Läs mer på webbplatsen bitwarden.com."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Skanna QR-koden nedan med din autentiseringsapp eller ange nyckeln."
@@ -5731,9 +5706,6 @@
   "businessName": {
     "message": "Företagsnamn"
   },
-  "chooseYourPlan": {
-    "message": "Välj din plan"
-  },
   "choosePlan": {
     "message": "Välj abonnemang"
   },
@@ -5832,15 +5804,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Begränsad till $COUNT$ samlingar",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "Begränsat till $COUNT$ delade mappar",
     "placeholders": {
@@ -5861,9 +5824,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Lägg till och dela med ett obegränsat antal användare"
-  },
-  "createUnlimitedCollections": {
-    "message": "Skapa ett obegränsat antal samlingar"
   },
   "createUnlimitedSharedFolders": {
     "message": "Skapa obegränsat antal delade mappar"
@@ -8385,7 +8345,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Kopiera och klistra in länken där teamet hittar den: introduktionschecklistan, Slack-kanalen #new-joiners, Notion-dokumentation eller en e-postmall."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "Visa DigiVaults introduktionsguide"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10032,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault Hemlighetshanterare"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Fler produkter från DigiVault"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10936,20 @@
   "sponsoredFamilies": {
     "message": "Gratis DigiVault Familjer"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Sponsrade familjer"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Inlösen för personer som inte är medlemmar"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Inga sponsrade familjer"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "Inga inlösen ännu"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Sponsrade Families-abonnemang utan medlemmar visas här"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "Ingen som inte är medlem har löst in det sponsrade Families-abonnemanget."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Medlemmar i din organisation är berättigade till Free DigiVault Families. Du kan sponsra Free DigiVault Families för anställda som inte är medlemmar i din DigiVault-organisation. För att sponsra en icke-medlem krävs en ledig plats inom din organisation."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Medlemmarna kan lösa in ett sponsrat Families-abonnemang. Du kan sponsra ett Families-abonnemang för anställda som inte är medlemmar i DigiVault-organisationen, men det kräver lediga platser i organisationen."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "När du tar bort ett aktivt sponsorskap kommer en plats inom din organisation att bli tillgänglig efter förnyelsedatumet för den sponsrade organisationen."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Du och din familj är berättigade till gratis DigiVault Families. Lös in med din personliga e-post för att hålla dina uppgifter säkra även när du inte är på jobbet."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "Du och din familj kan lösa in ett sponsrat Families-abonnemang utan extra kostnad. Använd din privata e-postadress när du löser in abonnemanget för att hålla data säkra och åtskilda från DigiVault-kontot för arbetet."
@@ -11012,17 +10957,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Lös in din kostnadsfria DigiVault for Families-plan idag för att skydda dina data även när du inte är på jobbet."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "DigiVault for Families-planen omfattar"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "DigiVault Families-abonnemanget innehåller"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Premiumåtkomst för upp till 6 användare"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Delade samlingar för familjemedlemmar"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Delade mappar för familjemedlemmar"
@@ -11269,9 +11208,6 @@
   "migratedKeyConnector": {
     "message": "Migrerad till Key Connector"
   },
-  "paymentSponsored": {
-    "message": "Ange en betalningsmetod som ska kopplas till organisationen. Oroa dig inte, vi kommer inte att debitera dig något om du inte väljer ytterligare funktioner eller om ditt sponsorskap upphör. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Ange en betalningsmetod som ska kopplas till familjevalvet. Du debiteras inte något om du inte väljer ytterligare funktioner eller sponsringen upphör.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11277,6 @@
   },
   "customEnvironment": {
     "message": "Anpassad miljö"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Ange bas-URL:en för din lokala DigiVault-installation. Exempel: https://bitwarden.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "För avancerad konfiguration kan du ange bas-URL:en för varje tjänst separat."
@@ -13029,7 +12962,7 @@
   "moreSettings": {
     "message": "Fler inställningar"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Mer från DigiVault"
   },
   "switchProducts": {
@@ -15523,9 +15456,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "När du har gjort uppdateringar i DigiVaults molnserver laddar du upp din licensfil för att tillämpa de senaste ändringarna."
   },
-  "addToFolder": {
-    "message": "Lägg till i mapp"
-  },
   "selectFolder": {
     "message": "Välj mapp"
   },
@@ -15656,15 +15586,6 @@
   "optionalOnPremHosting": {
     "message": "Valfri lokal hosting"
   },
-  "upgradeFreeOrganization": {
-    "message": "Uppgradera din $NAME$-organisation ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO-autentisering"
   },
@@ -15757,9 +15678,6 @@
   },
   "unlimitedSharing": {
     "message": "Obegränsad delning"
-  },
-  "unlimitedCollections": {
-    "message": "Obegränsat antal samlingar"
   },
   "unlimitedSharedFolders": {
     "message": "Obegränsat antal delade mappar"
@@ -15878,7 +15796,7 @@
     "message": "Hantera prenumeration från",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "Om du vill vara värd för DigiVault på din egen server måste du ladda upp din licensfil. För att stödja Free Families-planer och avancerade faktureringsfunktioner för din egenhostade organisation måste du ställa in automatisk synkronisering i din egenhostade organisation."
   },
   "selfHostingTitleProper": {
@@ -16685,14 +16603,14 @@
   "openExtensionToAutofill": {
     "message": "Öppna tillägget för att logga in och starta autofyllning."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Öppna DigiVault-tillägget"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "För tips om hur du kommer igång med DigiVault besök",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Lärcentrum",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16622,7 @@
     "message": " på verktygsfältet.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Hjälpcenter",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17057,7 @@
   "upgradeNow": {
     "message": "Uppgradera nu"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Få avancerad säkerhet på nätet med DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17392,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Har du redan ett abonnemang?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Öppna prenumerationssidan på ditt DigiVault-molnkonto och ladda ner din licensfil. Återvänd sedan till den här skärmen och ladda upp den nedan."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Öppna prenumerationssidan i DigiVault-kontot och hämta licensfilen. Gå sedan tillbaka till den här skärmen och ladda upp den nedan."
   },
@@ -17589,12 +17504,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Ange flera e-postadresser genom att separera dem med kommatecken."
-  },
-  "emailPlaceholder": {
-    "message": "användare@bitwarden.com , användare@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "När du tar bort lagring kommer du att få en proportionell kontokredit som automatiskt går mot din nästa faktura."

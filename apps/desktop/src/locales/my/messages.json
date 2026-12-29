@@ -1803,9 +1803,6 @@
   "selfHostedEnvironment": {
     "message": "ကိုယ်တိုင်လက်ခံထားသော ပတ်ဝန်းကျင်"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "သင့်ကိုယ်ပိုင်နေရာတွင် လက်ခံထားသော DigiVault တပ်ဆင်မှု၏ အခြေခံ URL ကို သတ်မှတ်ပါ။ ဥပမာ- https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "အဆင့်မြင့်ပြင်ဆင်မှုအတွက် ဝန်ဆောင်မှုတစ်ခုစီ၏ အခြေခံ URL ကို သီးခြားစီသတ်မှတ်နိုင်သည်။"
   },
@@ -2050,9 +2047,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "အဆင့်နှစ်ဆင့်ဝင်ရောက်ခြင်းသည် လုံခြုံရေးသော့၊ အထောက်အထားစိစစ်ကိရိယာအက်ပ်၊ SMS၊ ဖုန်းခေါ်ဆိုမှု သို့မဟုတ် အီးမေးလ်ကဲ့သို့သော အခြားစက်ပစ္စည်းဖြင့် သင့်ဝင်ရောက်မှုကို အတည်ပြုရန် လိုအပ်ခြင်းဖြင့် သင့်အကောင့်ကို ပိုမိုလုံခြုံစေသည်။ အဆင့်နှစ်ဆင့်ဝင်ရောက်ခြင်းကို bitwarden.com ဝက်ဘ်လုံခြုံသိုလှောင်ခန်းတွင် သတ်မှတ်နိုင်သည်။ ယခု ဝက်ဘ်ဆိုက်သို့ သွားရောက်လိုပါသလား။"
-  },
   "twoStepLogin": {
     "message": "အဆင့်နှစ်ဆင့် ဝင်ရောက်ခြင်း"
   },
@@ -2283,9 +2277,6 @@
   },
   "premiumManage": {
     "message": "အသင်းဝင်မှုကို စီမံခန့်ခွဲရန်"
-  },
-  "premiumManageAlert": {
-    "message": "သင့်အသင်းဝင်မှုကို bitwarden.com ဝက်ဘ်လုံခြုံသိုလှောင်ခန်းတွင် စီမံခန့်ခွဲနိုင်သည်။ ယခု ဝက်ဘ်ဆိုက်သို့ သွားရောက်လိုပါသလား။"
   },
   "premiumSignUpStorage": {
     "message": "ဖိုင်ပူးတွဲများအတွက် ၁ GB စာဝှက်ထားသော သိုလှောင်မှု။"
@@ -2957,18 +2948,6 @@
   },
   "deletedCollections": {
     "message": "စုစည်းမှုများကို ဖျက်ပြီး"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "ထွက်ခြင်းသည် သင့်လုံခြုံသိုလှောင်ခန်းသို့ ဝင်ရောက်ခွင့်အားလုံးကို ဖယ်ရှားမည်ဖြစ်ပြီး အချိန်ကုန်ကာလပြီးနောက် အွန်လိုင်းအထောက်အထားစိစစ်ခြင်း လိုအပ်မည်။ ဤဆက်တင်ကို အသုံးပြုရန် သေချာပါသလား။"
@@ -4857,15 +4836,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5180,10 +5150,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7224,12 +7190,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "ကော်မာဖြင့် ခွဲခြားကာ အီးမေးလ်များစွာကို ထည့်သွင်းပါ။"
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com၊ user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com၊ user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ ကို ပြန်လည်စီရန်။ ပစ္စည်းကို အပေါ် သို့မဟုတ် အောက်သို့ ရွှေ့ရန် မြှားခလုတ်ကို အသုံးပြုပါ။",
     "placeholders": {
@@ -7512,9 +7472,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "ဖိုလ်ဒါသို့ ထည့်ရန်"
   },
   "deleteCollection": {
     "message": "စုစည်းမှုဖျက်ရန်"

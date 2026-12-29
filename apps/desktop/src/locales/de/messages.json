@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Selbst gehostete Umgebung"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Gib die Basis-URL deiner vor Ort gehosteten DigiVault-Installation an. Beispiel: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Für eine erweiterte Konfiguration kannst du die Basis-URL jedes Dienstes unabhängig voneinander angeben."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Mit der Zwei-Faktor-Authentifizierung wird dein Konto zusätzlich abgesichert, da jede Anmeldung mit einem anderen Gerät wie einem Sicherheitsschlüssel, einer Authentifizierungs-App, einer SMS, einem Anruf oder einer E-Mail verifiziert werden muss. Die Zwei-Faktor-Authentifizierung kann im bitwarden.com Web-Tresor aktiviert werden. Möchtest du die Website jetzt öffnen?"
-  },
   "twoStepLogin": {
     "message": "Zwei-Faktor-Authentifizierung"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Mitgliedschaft verwalten"
-  },
-  "premiumManageAlert": {
-    "message": "Du kannst deine Mitgliedschaft im bitwarden.com Webtresor verwalten. Möchtest du die Seite jetzt aufrufen?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB verschlüsselter Speicherplatz für Dateianhänge."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Gelöschte Sammlungen"
-  },
-  "itemAddedToFolder": {
-    "message": "Eintrag zum Ordner hinzugefügt"
-  },
-  "itemsAddedToFolder": {
-    "message": "Einträge zum Ordner hinzugefügt"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Der Eintrag hat jetzt keinen Ordner"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Einträge haben jetzt keinen Ordner"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Nach dem Ausloggen verlierest du jeglichen Zugriff auf deinen Tresor und es ist nach Ablauf der Timeout-Zeit eine Online-Authentifizierung erforderlich. Bist du sicher, dass du diese Einstellung nutzen möchtest?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Alle Einträge in einen geteilten Ordner verschieben"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Ohne geteilten Ordner können keine Einträge in $ORGANIZATION$ importiert werden, und du verwaltest dort keinen. Wähle einen anderen Speicherort.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "$COUNT$ Einträge importieren",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Der Vorgang ist genau derselbe wie beim Import aus Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Geh in der KeePassX-Desktop-Anwendung zu \"Datenbank\" → \"Als CSV-Datei exportieren\" und speicher die CSV-Datei."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Gib mehrere E-Mail-Adressen ein, indem du sie mit einem Komma trennst."
   },
-  "emailPlaceholder": {
-    "message": "benutzer@bitwarden.com, benutzer@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "benutzer@bitwarden.com, benutzer@acme.com"
-  },
   "reorderToggleButton": {
     "message": "$LABEL$ umsortieren. Verwende die Pfeiltasten, um den Eintrag nach oben oder unten zu verschieben.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Zu Ordner hinzufügen"
   },
   "deleteCollection": {
     "message": "Sammlung löschen"

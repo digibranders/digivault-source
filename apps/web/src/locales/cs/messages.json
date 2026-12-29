@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "Položky byly přesunuty do koše"
   },
-  "itemAddedToFolder": {
-    "message": "Položka byla přidána do složky"
-  },
-  "itemsAddedToFolder": {
-    "message": "Položky byly přidány do složky"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Položka nyní nemá žádnou složku"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Položky nyní nemají žádnou složku"
-  },
   "overwritePasswordConfirmation": {
     "message": "Opravdu chcete přepsat aktuální heslo?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "Vytvořit účet"
-  },
-  "newToDigiVault": {
-    "message": "Jste noví na DigiVaultu?"
   },
   "setAStrongPassword": {
     "message": "Nastavit hlavní heslo"
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "Tento proces je naprosto stejný jako import z Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "V desktopové aplikaci KeePassX přejděte do \"Database\" → \"Export to CSV file\" a uložte CSV soubor."
   },
@@ -4502,9 +4483,6 @@
   "addCustomDomain": {
     "message": "Přidat vlastní doménu"
   },
-  "newCustomDomainDesc": {
-    "message": "Zadejte seznam domén oddělených čárkou. Povolené jsou pouze \"základní\" domény. Nezadávejte subdomény. Například, místo \"vault.bitwarden.com\" zadejte \"bitwarden.com\". Pokud chcete přiřadit Android aplikaci k ostatním webovým doménám, můžete také zadat \"androidapp://package.name\"."
-  },
   "customDomainX": {
     "message": "Vlastní doména $INDEX$",
     "placeholders": {
@@ -4667,12 +4645,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Opouštíte DigiVault a spouštíte externí webové stránky v novém okně."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Pokračovat na bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "DigiVault Authenticator umožňuje ukládat ověřovací klíče a generovat TOTP kódy pro 2-fázové ověřování. Další informace naleznete na stránkách bitwarden.com"
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Naskenujte QR kód pomocí Vaší ověřovací aplikace nebo zadejte klíč."
@@ -4935,7 +4907,7 @@
     "message": "a "
   },
   "passkeyLoginReportHowToUse": {
-    "message": "jak je používat v Bitwardeu."
+    "message": "jak je používat v DigiVault."
   },
   "passkeyLoginFound": {
     "message": "Přihlašovací účty, které podporují přístupové klíče"
@@ -5731,9 +5703,6 @@
   "businessName": {
     "message": "Název společnosti"
   },
-  "chooseYourPlan": {
-    "message": "Vyberte plán"
-  },
   "choosePlan": {
     "message": "Vybrat plán"
   },
@@ -5832,15 +5801,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Omezeno na $COUNT$ sbírek",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "Omezeno na $COUNT$ sdílených složek",
     "placeholders": {
@@ -5861,9 +5821,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Neomezený počet uživatelů"
-  },
-  "createUnlimitedCollections": {
-    "message": "Neomezený počet sbírek"
   },
   "createUnlimitedSharedFolders": {
     "message": "Vytvořit neomezené sdílené složky"
@@ -8385,7 +8342,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Zkopírujte odkaz a vložte jej tam, kde ho Váš tým najde: do kontrolního seznamu pro onboarding, do kanálu #new-joiners na Slacku, do dokumentů v Notionu nebo do e-mailové šablony."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "Zobrazit průvodce onboardingem do DigiVaultu"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10029,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault Secrets Manager"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Více produktů od DigiVaultu"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10933,20 @@
   "sponsoredFamilies": {
     "message": "DigiVault pro rodinu zdarma"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Sponzorované rodiny"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Výplaty pro nečleny"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Žádné sponzorované rodiny"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "Zatím nedošlo k žádné výplatě"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Zde se zobrazí sponzorované plány rodin, které nejsou členy"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "Žádný nečlen zatím nevyužil sponzorovaný rodinný tarif."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Členové Vaší organizace mají nárok na bezplatné rodiny DigiVault. Můžete sponzorovat zdarma rodiny DigiVault pro zaměstnance, kteří nejsou členy Vaší organizace DigiVault. Sponzorování nečlena vyžaduje dostupné místo ve Vaší organizaci."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Vaši členové mají nárok na využití sponzorovaného rodinného tarifu. Můžete sponzorovat rodinný tarif pro zaměstnance, kteří nejsou členy Vaší organizace DigiVault, ale k tomu je nutné, aby ve Vaší organizaci byla k dispozici volná místa."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "Pokud odeberete aktivní sponzorství, bude po datu obnovení sponzorované organizace k dispozici volný uživatel ve Vaší organizaci."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Vy a Vaše rodina máte nárok na DigiVault pro rodinu zdarma. Nárok můžete uplatnit Vaším osobním e-mailem, abyste zajistili bezpečnost Vašich dat, i když nejste v práci."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "Vy a vaše rodina máte nárok na program \"Sponsored Families Plan\", a to bez jakýchkoli dodatečných nákladů. Tento program si aktivujte pomocí svého osobního e-mailu, abyste zajistili bezpečnost svých dat a oddělili je od svého pracovního účtu v DigiVaultu."
@@ -11012,17 +10954,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Uplatněte ještě dnes svůj plán DigiVault pro rodinu zdarma, aby byla Vaše data bezpečná, i když nejste v práci."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "Plán DigiVault pro rodiny zahrnuje"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "Plán \"DigiVault Families\" obsahuje"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Prémiový přístup až pro 6 uživatelů"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Sdílené sbírky pro členy rodiny"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Sdílené složky pro členy rodiny"
@@ -11269,9 +11205,6 @@
   "migratedKeyConnector": {
     "message": "Migrováno do Key Connectoru"
   },
-  "paymentSponsored": {
-    "message": "Zadejte metodu platby, která se připojí k organizaci. Nebudeme Vám nic účtovat, dokud nevyberete další funkce nebo dokud nevyprší Vaše sponzorství. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Zadejte platební metodu, kterou chcete přiřadit ke svému rodinnému trezoru. Nemějte obavy, nic Vám nebudeme účtovat, dokud si nevyberete další funkce nebo dokud nevyprší platnost Vašeho sponzorství.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11274,6 @@
   },
   "customEnvironment": {
     "message": "Vlastní prostředí"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Zadejte základní URL adresu Vaší vlastní hostované aplikace DigiVault. Příklad: https://bitwarden.spolecnost.cz"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Pro rozšířená nastavení můžete zadat základní URL adresu každé služby zvlášť."
@@ -13029,7 +12959,7 @@
   "moreSettings": {
     "message": "Další nastavení"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Více od DigiVaultu"
   },
   "switchProducts": {
@@ -15523,9 +15453,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "Po provedení aktualizací na cloudovém serveru DigiVaultu nahrajte Váš licenční soubor pro použití nejnovějších změn."
   },
-  "addToFolder": {
-    "message": "Přidat do složky"
-  },
   "selectFolder": {
     "message": "Vybrat složku"
   },
@@ -15656,15 +15583,6 @@
   "optionalOnPremHosting": {
     "message": "Volitelný hosting v místě instalace"
   },
-  "upgradeFreeOrganization": {
-    "message": "Aktualizovat organizaci $NAME$ ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "Ověření SSO"
   },
@@ -15757,9 +15675,6 @@
   },
   "unlimitedSharing": {
     "message": "Neomezené sdílení"
-  },
-  "unlimitedCollections": {
-    "message": "Neomezené sbírky"
   },
   "unlimitedSharedFolders": {
     "message": "Neomezený počet sdílených složek"
@@ -15878,7 +15793,7 @@
     "message": "Spravovat předplatné z",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "Chcete-li hostovat DigiVault na vlastním serveru, musíte nahrát licenční soubor. Chcete-li podporovat plány Free Families a pokročilé možnosti účtování pro Vaši vlastní hostovanou organizaci, budete muset nastavit automatickou synchronizaci ve Vaší vlastní hostované organizaci."
   },
   "selfHostingTitleProper": {
@@ -16685,14 +16600,14 @@
   "openExtensionToAutofill": {
     "message": "Otevřete rozšíření pro příhlášení a spuštění automatického vyplňování."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Otevřít rozšíření DigiVault"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "Pro tipy, jak začít používat DigiVault, navštivte",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Centrum výuky",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16619,7 @@
     "message": " na panelu nástrojů.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Centrum nápovědy",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17054,7 @@
   "upgradeNow": {
     "message": "Aktualizovat nyní"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Získejte pokročilé zabezpečení online s DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17389,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Již máte předplatné?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Otevřete stránku s předplatným na Vašem účtu DigiVault a stáhněte si licenční soubor. Poté se vraťte na tuto obrazovku a nahrajte jej níže."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Otevřete stránku s předplatným na Vašem účtu DigiVault a stáhněte si licenční soubor. Poté se vraťte na tuto obrazovku a nahrajte jej níže."
   },
@@ -17589,12 +17501,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Zadejte více e-mailů oddělených čárkou."
-  },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "Když odeberete úložiště, obdržíte kredit, který bude automaticky převeden do Vašeho dalšího vyúčtování."

@@ -1370,3 +1370,54 @@ describe("FilterMenuComponent empty sections", () => {
     expect(text()).toContain("Pear");
   });
 });
+
+@Component({
+  standalone: true,
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [FilterMenuComponent, FilterOptionComponent],
+  template: `
+    <bit-filter-menu key="test" placeholderText="Test" multiple [virtualized]="virtualized()">
+      <bit-filter-option value="a">a</bit-filter-option>
+    </bit-filter-menu>
+  `,
+})
+class ListEdgesHostComponent {
+  readonly virtualized = signal(false);
+}
+
+/*
+ * The list cancels the menu's padding so that its scrollbar and dividers reach the popover's edge.
+ * Cancelling more than the menu has makes the menu itself overflow and grow two scrollbars.
+ */
+describe("FilterMenuComponent list edges", () => {
+  const steps = (classes: string, utility: string) =>
+    [...classes.matchAll(new RegExp(`${utility}-([\\d.]+)`, "g"))].map(([, step]) => step);
+
+  it.each([false, true])(
+    "stay inside the menu's padding (virtualized: %s)",
+    async (virtualized) => {
+      await TestBed.configureTestingModule({
+        imports: [ListEdgesHostComponent],
+        providers: [{ provide: I18nService, useValue: mockI18nService }],
+      }).compileComponents();
+      const fixture = TestBed.createComponent(ListEdgesHostComponent);
+      fixture.componentInstance.virtualized.set(virtualized);
+      fixture.detectChanges();
+      fixture.debugElement.query(By.directive(MenuTriggerForDirective)).nativeElement.click();
+      fixture.detectChanges();
+
+      const tree = document.querySelector(".bit-menu-panel bit-filter-tree") as HTMLElement;
+      const frame = tree.parentElement as HTMLElement;
+      const [padding] = steps((frame.parentElement as HTMLElement).className, "tw-p");
+      const list = virtualized
+        ? (tree.querySelector("cdk-virtual-scroll-viewport") as HTMLElement).className
+        : frame.className;
+
+      expect(padding).toBeDefined();
+      expect(steps(list, "-tw-mx")).toEqual([padding]);
+      expect(steps(list, "-tw-mb")).toEqual([padding]);
+      expect(steps(list, "tw-px")).toEqual([padding]);
+      expect(steps(list, "tw-pb")).toEqual([padding]);
+    },
+  );
+});

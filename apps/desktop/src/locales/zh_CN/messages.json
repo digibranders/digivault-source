@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "自托管环境"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "指定您的本地托管 DigiVault 安装的基础 URL。示例：https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "对于高级配置，您可以单独指定每个服务的基础 URL。"
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "两步登录要求您从其他设备（例如安全密钥、验证器 App、短信、电话或者电子邮件）来验证您的登录，这能使您的账户更加安全。两步登录需要在 bitwarden.com 网页密码库中设置。现在要访问此网站吗？"
-  },
   "twoStepLogin": {
     "message": "两步登录"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "管理成员资格"
-  },
-  "premiumManageAlert": {
-    "message": "您可以在 bitwarden.com 网页密码库管理您的成员资格。现在要访问此网站吗？"
   },
   "premiumSignUpStorage": {
     "message": "1 GB 文件附件加密存储空间。"
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "删除了集合"
-  },
-  "itemAddedToFolder": {
-    "message": "项目已添加到文件夹"
-  },
-  "itemsAddedToFolder": {
-    "message": "项目已添加到文件夹"
-  },
-  "itemNowHasNoFolder": {
-    "message": "项目目前没有文件夹"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "项目目前没有文件夹"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "超时后注销账户将解除对密码库的所有访问权限，并需要进行在线身份验证。确定要使用此设置吗？"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "将所有项目移动到共享文件夹"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "项目无法导入到没有共享文件夹且您在其中无任何管理权限的 $ORGANIZATION$ 中。请选择其他位置。",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "导入 $COUNT$ 个项目",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "此过程与从 Google Chrome 导入完全相同。",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "使用 KeePassX 桌面应用程序，导航到「Database」→「Export to CSV file」，然后保存 CSV 文件。"
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "使用逗号分隔输入多个电子邮箱。"
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "重新排序 $LABEL$。使用方向键向上或向下移动项目。",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "添加到文件夹"
   },
   "deleteCollection": {
     "message": "删除集合"

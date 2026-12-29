@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Okolje z lastnim gostovanjem"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Določite osnovni URL vaše lokalne namestitve DigiVault. Primer: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Za napredno konfiguracijo lahko neodvisno določite osnovni URL vsake storitve."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Avtentikacija v dveh korakih naredi vaš račun bolj varen, saj od vas zahteva, da svojo prijavo preverite z drugo napravo, kot je varnostni ključ, aplikacija za preverjanje pristnosti, SMS, telefonski klic ali e-pošta. V spletnem trezorju bitwarden.com je lahko omogočite prijavo v dveh korakih. Ali želite spletno stran obiskati sedaj?"
-  },
   "twoStepLogin": {
     "message": "Prijava v dveh korakih"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Upravljanje članstva"
-  },
-  "premiumManageAlert": {
-    "message": "Svoje članstvo lahko upravljate v spletnem trezorju na bitwarden.com. Ali želite zdaj obiskati spletno stran?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB šifriranega prostora za priloge datotek."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Izbrisane zbirke"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Odjava bo odstranila ves dostop do vašega trezorja in po izteku časa zahteva spletno overitev. Ali ste prepričani, da želite uporabiti to nastavitev?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Več e-poštnih naslovov vnesite tako, da jih ločite z vejico."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Preuredite $LABEL$. Uporabite puščične tipke za premik elementa navzgor ali navzdol.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Dodaj v mapo"
   },
   "deleteCollection": {
     "message": "Izbriši zbirko"

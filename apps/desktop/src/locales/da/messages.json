@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Selv-hostet miljø"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Angiv basis-URL'en for den lokalt-hosted DigiVault-installation. Eks.: https://bitwarden.firma.dk"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Til avancerede brugere. Man kan angive basis-URL'en for hver tjeneste uafhængigt."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Totrins-login gør kontoen mere sikker ved at kræve, at man bekræfter sit login med en anden enhed, såsom en sikkerhedsnøgle, godkendelses-app, SMS, telefonopkald eller e-mail. Totrins-login kan aktiveres via bitwarden.com web-boksen. Besøg webstedet nu?"
-  },
   "twoStepLogin": {
     "message": "Totrins-login"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Håndtér medlemsskab"
-  },
-  "premiumManageAlert": {
-    "message": "Medlemskab kan håndteres via bitwarden.com web-boksen. Besøg webstedet nu?"
   },
   "premiumSignUpStorage": {
     "message": "1 GB krypteret lagerplads til filvedhæftninger."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Slettede samlinger"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Udlogning fjerner al adgang til din boks og vil kræve online-godkendelse efter timeout-perioden. Sikker på, at du vil bruge denne indstilling?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Indtast flere e-mails adskilt af komma."
   },
-  "emailPlaceholder": {
-    "message": "bruger@bitwarden.com , bruger@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "bruger@bitwarden.com, bruger@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Omarranger $LABEL$. Brug piletaster til at flytte element op eller ned.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Tilføj til mappe"
   },
   "deleteCollection": {
     "message": "Slet samling"

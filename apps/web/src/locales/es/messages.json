@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "Elementos eliminados"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "¿Estás seguro de que quieres sobreescribir la contraseña actual?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "Crear cuenta"
-  },
-  "newToDigiVault": {
-    "message": "¿Nuevo en DigiVault?"
   },
   "setAStrongPassword": {
     "message": "Establece una contraseña fuerte"
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "El proceso es exactamente igual que al importar desde Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "Con la aplicación de escritorio KeePassX, ve a \"Base de datos\" → \"Exportar a archivo CSV\" y guarda el archivo CSV."
   },
@@ -4667,12 +4648,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Estás saliendo de DigiVault y lanzando un sitio web externo en una nueva ventana."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "¿Continuar a bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "DigiVault Authenticator te permite guardar claves de autenticación y generar códigos TOTP para la verificación en 2 pasos. Más información en el sitio web bitwarden.com."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Escanea el código QR de abajo con tu aplicación de autenticación o introduce la clave."
@@ -5731,9 +5706,6 @@
   "businessName": {
     "message": "Nombre de la empresa"
   },
-  "chooseYourPlan": {
-    "message": "Elige tu plan"
-  },
   "choosePlan": {
     "message": "Elegir plan"
   },
@@ -5832,15 +5804,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Limitado a $COUNT$ colecciones",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "Limitado a $COUNT$ carpetas compartidas",
     "placeholders": {
@@ -5861,9 +5824,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Añade y comparte con usuarios ilimitados"
-  },
-  "createUnlimitedCollections": {
-    "message": "Crea colecciones ilimitadas"
   },
   "createUnlimitedSharedFolders": {
     "message": "Crea carpetas compartidas ilimitadas"
@@ -8385,7 +8345,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Copia y pega el enlace donde tu equipo lo vaya a encontrar: tu lista de incorporación, un canal #nuevos de Slack, documentos de Notion o una plantilla de correo electrónico."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "Ver la guía de incorporación de DigiVault"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10032,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault Secrets Manager"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Más productos de DigiVault"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10936,20 @@
   "sponsoredFamilies": {
     "message": "Familias DigiVault gratis"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Sponsored families"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Non-member redemptions"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "No sponsored families"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "No redemptions yet"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Sponsored non-member families plans will display here"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "No non-members have redeemed the Sponsored Family Plan."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Members of your organization are eligible for Free DigiVault Families. You can sponsor Free DigiVault Families for employees who are not a member of your DigiVault organization. Sponsoring a non-member requires an available seat within your organization."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Your members are eligible to redeem a Sponsored Families Plan. You can sponsor a Families plan for employees who are not members of your DigiVault organization, but this will require available seats within your organization."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "When you remove an active sponsorship, a seat within your organization will be available after the renewal date of the sponsored organization."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Usted y su familia son elegibles para Familias DigiVault Gratis. Canjeé con su correo electrónico personal para mantener tus datos seguros incluso cuando no estés en el trabajo."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "You and your family are eligible for a Sponsored Families Plan at no additional cost to you. Redeem this plan with your personal email to keep your data secure and separate from your DigiVault work account."
@@ -11012,17 +10957,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Reclame su plan gratuito de DigiVault para Familias, para mantener sus datos seguros, incluso cuando no se encuentra en el trabajo."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "The DigiVault for Families plan includes"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "The DigiVault Families plan includes"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Acceso Premium para hasta 6 usuarios"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Colecciones compartidas para miembros familiares"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Shared folders for family members"
@@ -11269,9 +11208,6 @@
   "migratedKeyConnector": {
     "message": "Migrado al Conector de Clave"
   },
-  "paymentSponsored": {
-    "message": "Por favor, proporcione un método de pago para asociar con la organización. No se preocupe, no le cobraremos nada a menos que elija características adicionales o que su patrocinio expire. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Indica un método de pago para asociarlo a tu caja fuerte familiar. No te preocupes: no te cobraremos nada salvo que selecciones funcionalidades adicionales o que tu patrocinio caduque.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11277,6 @@
   },
   "customEnvironment": {
     "message": "Entorno personalizado"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Especifica la dirección URL base de tu instalación alojada localmente de DigiVault. Por ejemplo: https://bitwarden.empresa.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Para la configuración avanzada, puedes especificar la URL base de cada servicio de forma independiente."
@@ -13029,7 +12962,7 @@
   "moreSettings": {
     "message": "More settings"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Más de DigiVault"
   },
   "switchProducts": {
@@ -15523,9 +15456,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "After making updates in the DigiVault cloud server, upload your license file to apply the most recent changes."
   },
-  "addToFolder": {
-    "message": "Añadir a carpeta"
-  },
   "selectFolder": {
     "message": "Seleccionar carpeta"
   },
@@ -15656,15 +15586,6 @@
   "optionalOnPremHosting": {
     "message": "Optional on-premises hosting"
   },
-  "upgradeFreeOrganization": {
-    "message": "Upgrade your $NAME$ organization ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO Authentication"
   },
@@ -15757,9 +15678,6 @@
   },
   "unlimitedSharing": {
     "message": "Unlimited sharing"
-  },
-  "unlimitedCollections": {
-    "message": "Unlimited collections"
   },
   "unlimitedSharedFolders": {
     "message": "Unlimited shared folders"
@@ -15878,7 +15796,7 @@
     "message": "Manage subscription from the",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "To host DigiVault on your own server, you will need to upload your license file. To support Free Families plans and advanced billing capabilities for your self-hosted organization, you will need to set up automatic sync in your self-hosted organization."
   },
   "selfHostingTitleProper": {
@@ -16685,14 +16603,14 @@
   "openExtensionToAutofill": {
     "message": "Open the extension to log in and start autofilling."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Open DigiVault extension"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "For tips on getting started with DigiVault visit the",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Learning Center",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16622,7 @@
     "message": " on the toolbar.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Help Center",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17057,7 @@
   "upgradeNow": {
     "message": "Upgrade now"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Get advanced online security with DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17392,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Already have a subscription?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Open the subscription page on your DigiVault cloud account and download your license file. Then return to this screen and upload it below."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Open the subscription page on your DigiVault account and download your license file. Then return to this screen and upload it below."
   },
@@ -17589,12 +17504,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Enter multiple emails by separating with a comma."
-  },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "When you remove storage, you will receive a prorated account credit that will automatically go toward your next bill."

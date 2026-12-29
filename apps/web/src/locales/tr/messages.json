@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "Kayıtlar çöp kutusuna gönderildi"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "Mevcut parolanın üzerine kaydetmek istediğinizden emin misiniz?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "Hesap aç"
-  },
-  "newToDigiVault": {
-    "message": "DigiVault'da yeni misiniz?"
   },
   "setAStrongPassword": {
     "message": "Güçlü bir parola belirleyin"
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "İşlem, Google Chrome'dan içe aktarmayla tamamen aynıdır.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "KeePassX masaüstü uygulamasında \"Database\" → \"Export to CSV file\" yolunu izleyin ve CSV dosyasını kaydedin."
   },
@@ -4667,12 +4648,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "DigiVault'dan çıkıyorsunuz ve harici bir siteye yeni pencerede giriş yapıyorsunuz."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "bitwarden.com'a gitmek ister misiniz?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "DigiVault Authenticator size kimlik doğrulayıcı anahtarınızı saklama ve 2 aşamalı doğrulama akışları için TOTP anahtarı üretme imkanı sağlar. Daha fazlası için bitwarden.com sitesini ziyaret edin."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Aşağıdaki QR kodunu kimlik doğrulama uygulamanıza okutun veya anahtarı girin."
@@ -5731,9 +5706,6 @@
   "businessName": {
     "message": "Firma adı"
   },
-  "chooseYourPlan": {
-    "message": "Planınızı seçin"
-  },
   "choosePlan": {
     "message": "Plan seçin"
   },
@@ -5832,15 +5804,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "$COUNT$ koleksiyonla sınırlı",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "$COUNT$ paylaşılan klasörle sınırlı",
     "placeholders": {
@@ -5861,9 +5824,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Sınırsız kullanıcı ekleyin ve paylaşın"
-  },
-  "createUnlimitedCollections": {
-    "message": "Sınırsız koleksiyon oluşturma"
   },
   "createUnlimitedSharedFolders": {
     "message": "Sınırsız paylaşılan klasör oluşturun"
@@ -8385,7 +8345,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Bağlantıyı ekibinizin bulacağı bir yere kopyalayıp yapıştırın: işe alıştırma kontrol listeniz, bir Slack #new-joiners kanalı, Notion belgeleri veya bir e-posta şablonu."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "DigiVault işe alıştırma kılavuzunu görüntüle"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10032,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault Secrets Manager"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Diğer DigiVault ürünleri"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10936,20 @@
   "sponsoredFamilies": {
     "message": "Ücretsiz DigiVault Aile"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Sponsorlu aileler"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Üye olmayanların kullanımları"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Sponsor aile yok"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "Henüz kullanım yok"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Üye olmayanlara sponsor olunan Families paketleri burada görünecek"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "Sponsorlu Families paketini henüz üye olmayan kimse kullanmadı."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Kuruluşunuzun üyeleri Ücretsiz DigiVault Aileler'e hak kazanır. DigiVault kuruluşunuzun üyesi olmayan çalışanlar için Ücretsiz DigiVault Aileler'e sponsor olabilirsiniz. Üye olmayan bir kişiye sponsor olmak için kuruluşunuzda kullanılabilir bir yer olması gerekir."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Üyeleriniz Sponsorlu Families paketini kullanmaya hak kazanır. DigiVault kuruluşunuzun üyesi olmayan çalışanlara da Families paketi sponsorluğu yapabilirsiniz, ancak bunun için kuruluşunuzda boş yer olması gerekir."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "Etkin bir sponsorluğu kaldırdığınızda, sponsorlu kuruluşun yenileme tarihinden sonra kuruluşunuzdaki bir yer boşalacaktır."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "Siz ve aileniz Ücretsiz DigiVault Aileleri için uygunsunuz. Verilerinizi işte olmadığınızda bile güvende tutmak için kişisel e-postanızla kullanın."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "Siz ve aileniz ek bir ücret ödemeden Sponsorlu Families paketinden yararlanabilirsiniz. Verilerinizi güvende ve DigiVault iş hesabınızdan ayrı tutmak için bu paketi kişisel e-posta adresinizle kullanın."
@@ -11012,17 +10957,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Verilerinizi evde de güvenle depolamak için Ücretsiz DigiVault Aile paketinizi hemen kullanmaya başlayın."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "DigiVault Aile paketinin özellikleri"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "DigiVault Families paketi şunları içerir"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "6 kullanıcı için premium erişim"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Aile üyeleri için paylaşılan koleksiyonlar"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Aile üyeleri için paylaşılan klasörler"
@@ -11269,9 +11208,6 @@
   "migratedKeyConnector": {
     "message": "Key Connector'a taşındı"
   },
-  "paymentSponsored": {
-    "message": "Lütfen kuruluşla ilişkilendirmek için bir ödeme yöntemi sağlayın. Merak etmeyin, ek özellikler seçmediğiniz veya sponsorluğunuz sona ermediği sürece sizden hiçbir ücret talep etmeyeceğiz. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Lütfen aile kasanızla ilişkilendirilecek bir ödeme yöntemi girin. Endişelenmeyin, ek özellikler seçmediğiniz veya sponsorluğunuzun süresi dolmadığı sürece sizden hiçbir ücret alınmaz.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11277,6 @@
   },
   "customEnvironment": {
     "message": "Özel ortam"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Yerel sunucunuzda barındırılan DigiVault kurulumunuzun temel URL’sini belirtin. Örnek: https://bitwarden.sirketiniz.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "İleri düzey yapılandırma için her hizmetin taban URL'sini bağımsız olarak belirleyebilirsiniz."
@@ -13029,7 +12962,7 @@
   "moreSettings": {
     "message": "Diğer ayarlar"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Diğer DigiVault ürünleri"
   },
   "switchProducts": {
@@ -15523,9 +15456,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "DigiVault bulut sunucusunda güncellemeler yaptıktan sonra, en son değişiklikleri uygulamak için lisans dosyanızı yükleyin."
   },
-  "addToFolder": {
-    "message": "Klasöre ekle"
-  },
   "selectFolder": {
     "message": "Klasör seç"
   },
@@ -15656,15 +15586,6 @@
   "optionalOnPremHosting": {
     "message": "İsteğe bağlı şirket içi barındırma"
   },
-  "upgradeFreeOrganization": {
-    "message": "$NAME$ kuruluşunuzu yükseltin ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO Kimlik Doğrulama"
   },
@@ -15757,9 +15678,6 @@
   },
   "unlimitedSharing": {
     "message": "Sınırsız paylaşım"
-  },
-  "unlimitedCollections": {
-    "message": "Sınırsız koleksiyon"
   },
   "unlimitedSharedFolders": {
     "message": "Sınırsız paylaşılan klasör"
@@ -15878,7 +15796,7 @@
     "message": "Aboneliğinizi şuradan yönetin:",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "DigiVault'ı kendi sunucunuzda barındırmak için lisans dosyanızı yüklemeniz gerekir. Kendi sunucunuzda barındırılan kuruluşunuz için Ücretsiz Aileler planlarını ve gelişmiş faturalandırma özelliklerini desteklemek için, kendi sunucunuzda barındırılan kuruluşunuzda otomatik eşitlemeyi ayarlamanız gerekir."
   },
   "selfHostingTitleProper": {
@@ -16685,14 +16603,14 @@
   "openExtensionToAutofill": {
     "message": "Otomatik doldurmaya başlamak için uzantıyı açıp giriş yapın."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "DigiVault uzantısını aç"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "DigiVault ile çalışmaya başlamaya ilişkin ipuçları için",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Öğrenim Merkezi",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16622,7 @@
     "message": " tıklayarak DigiVault'ı açmanız gerekebilir.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Yardım Merkezi",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17057,7 @@
   "upgradeNow": {
     "message": "Şimdi yükselt"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "DigiVault Premium ile gelişmiş çevrim içi güvenlik edinin."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17392,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Halihazırda bir aboneliğiniz var mı?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "DigiVault bulut hesabınızda abonelik sayfasını açın ve lisans dosyanızı indirin. Ardından bu ekrana dönüp dosyayı aşağıya yükleyin."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "DigiVault hesabınızda abonelik sayfasını açın ve lisans dosyanızı indirin. Ardından bu ekrana dönüp dosyayı aşağıya yükleyin."
   },
@@ -17589,12 +17504,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "E-posta adreslerini virgülle ayırarak yazın."
-  },
-  "emailPlaceholder": {
-    "message": "kullanici@bitwarden.com , kullanici@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "kullanici@bitwarden.com, kullanici@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "Depolama alanını kaldırdığınızda, bir sonraki faturanıza otomatik olarak uygulanacak orantılı bir hesap kredisi alırsınız."

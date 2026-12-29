@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Асяроддзе ўласнага хостынгу"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Пакажыце базавы URL вашай лакальнай інсталяцыі DigiVault. Прыклад: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Для прасунутай налады вы можаце задаць базавы URL кожнага сэрвісу асобна."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Двухэтапны ўваход робіць ваш уліковы запіс больш бяспечным, патрабуючы пацвярджэнне ўваходу на іншай прыладзе з выкарыстаннем ключа бяспекі, праграмы аўтэнтыфікацыі, SMS, тэлефоннага званка або электроннай пошты. Двухэтапны ўваход уключаецца на bitwarden.com. Перайсці на вэб-сайт, каб зрабіць гэта?"
-  },
   "twoStepLogin": {
     "message": "Двухэтапны ўваход"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Кіраваць статусам"
-  },
-  "premiumManageAlert": {
-    "message": "Вы можаце кіраваць сваім статусам на bitwarden.com. Перайсці на вэб-сайт зараз?"
   },
   "premiumSignUpStorage": {
     "message": "1 ГБ зашыфраванага сховішча для далучаных файлаў."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Калекцыі выдалены"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Выхад з сістэмы скасуе ўсе магчымасці доступу да сховішча і запатрабуе аўтэнтыфікацыю праз інтэрнэт пасля завяршэння часу чакання. Вы сапраўды хочаце выкарыстоўваць гэты параметр?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "Працэс цалкам такі ж, як імпарт з Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "У настольным дадатку KeePassX перайдзіце ў \"Database\" → \"Export to CSV file\" і захавайце CSV-файл."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Уводзьце некалькі email-адрасоў, падзяляючы іх коскай."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Змяніць парадак $LABEL$. Выкарыстоўвайце клавішу са стрэлкай, каб перамясціць элемент уверх або ўніз.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Дадаць у тэчку"
   },
   "deleteCollection": {
     "message": "Выдаліць калекцыю"

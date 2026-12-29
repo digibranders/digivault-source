@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "Itens movidos para o lixo"
   },
-  "itemAddedToFolder": {
-    "message": "Item adicionado à pasta"
-  },
-  "itemsAddedToFolder": {
-    "message": "Itens adicionados à pasta"
-  },
-  "itemNowHasNoFolder": {
-    "message": "O item já não tem pasta"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Os itens já não têm pasta"
-  },
   "overwritePasswordConfirmation": {
     "message": "Tem a certeza de que pretende substituir a palavra-passe atual?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "Criar conta"
-  },
-  "newToDigiVault": {
-    "message": "Novo no DigiVault?"
   },
   "setAStrongPassword": {
     "message": "Defina uma palavra-passe forte"
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "O processo é exatamente igual ao da importação a partir do Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "Na aplicação para computador KeePassX, aceda a \"Base de dados\" → \"Exportar para ficheiro CSV\" e guarde o ficheiro CSV."
   },
@@ -4667,12 +4648,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "Está a sair do DigiVault e a abrir um site externo numa nova janela."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "Continuar para bitwarden.com?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "O DigiVault Authenticator permite-lhe armazenar chaves de autenticação e gerar códigos TOTP para fluxos de verificação de 2 passos. Saiba mais no site bitwarden.com."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "Digitalize o código QR abaixo com a sua aplicação de autenticação ou introduza a chave."
@@ -5731,9 +5706,6 @@
   "businessName": {
     "message": "Nome da empresa"
   },
-  "chooseYourPlan": {
-    "message": "Escolha o seu plano"
-  },
   "choosePlan": {
     "message": "Escolher plano"
   },
@@ -5832,15 +5804,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "Limitado a $COUNT$ coleções",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "Limitado a $COUNT$ pastas partilhadas",
     "placeholders": {
@@ -5861,9 +5824,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "Adicione e partilhe com um número ilimitado de utilizadores"
-  },
-  "createUnlimitedCollections": {
-    "message": "Criar coleções ilimitadas"
   },
   "createUnlimitedSharedFolders": {
     "message": "Criar pastas partilhadas ilimitadas"
@@ -8385,7 +8345,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Copie e cole o link onde a sua equipa o possa encontrar: na sua checklist de onboarding, num canal do Slack como o #new-joiners, em documentos do Notion ou num template de e-mail."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "Ver o guia de onboarding do DigiVault"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10032,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault - Gestor de Segredos"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "Mais produtos do DigiVault"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10936,20 @@
   "sponsoredFamilies": {
     "message": "Plano Familiar gratuito DigiVault"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Planos familiares patrocinados"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "Resgates por não membros"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Sem planos familiares patrocinados"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "Ainda não há resgates"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "Os planos familiares patrocinados para não membros serão apresentados aqui"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "Nenhum não membro resgatou o Plano Familiar Patrocinado."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "Os membros da sua organização são elegíveis para o plano Familiar DigiVault gratuito. Pode patrocinar planos Familiares DigiVault gratuitos para empregados que não sejam membros da sua organização DigiVault. O patrocínio de um não membro requer um lugar disponível na sua organização."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "Os seus membros são elegíveis para resgatar um Plano Familiar Patrocinado. Pode patrocinar um plano Familiar para funcionários que não sejam membros da sua organização DigiVault, mas isso requer lugares disponíveis na sua organização."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "Quando remover um patrocínio ativo, ficará disponível um lugar na sua organização após a data de renovação da organização patrocinada."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "O utilizador e a sua família são elegíveis para o plano Familiar gratuito DigiVault. Resgate com o seu e-mail pessoal para manter os seus dados seguros mesmo quando não estiver no trabalho."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "É elegível, juntamente com a sua família, para um Plano Familiar Patrocinado sem custos adicionais. Resgate este plano com o seu e-mail pessoal para manter os seus dados seguros e separados da sua conta DigiVault profissional."
@@ -11012,17 +10957,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "Resgate hoje mesmo o seu plano Familiar gratuito DigiVault para manter os seus dados seguros mesmo quando não está no trabalho."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "O plano DigiVault Familiar inclui"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "O plano Familiar DigiVault inclui"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "Acesso Premium para um máximo de 6 utilizadores"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "Coleções partilhadas para membros familiares"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "Pastas partilhadas para membros da família"
@@ -11269,9 +11208,6 @@
   "migratedKeyConnector": {
     "message": "Migrado para o Key Connector"
   },
-  "paymentSponsored": {
-    "message": "Indique um método de pagamento para associar à organização. Não se preocupe, não lhe cobraremos nada, a menos que selecione funcionalidades adicionais ou que o seu patrocínio expire. "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Forneça um método de pagamento para associar ao seu cofre familiar. Não se preocupe, não lhe cobraremos nada, a menos que selecione funcionalidades adicionais ou que o seu patrocínio expire.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11277,6 @@
   },
   "customEnvironment": {
     "message": "Ambiente personalizado"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "Especifique o URL de base da sua instalação DigiVault hospedada no local. Exemplo: https://bitwarden.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "Para uma configuração avançada, pode especificar o URL de base de cada serviço de forma independente."
@@ -13029,7 +12962,7 @@
   "moreSettings": {
     "message": "Mais definições"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "Mais do DigiVault"
   },
   "switchProducts": {
@@ -15523,9 +15456,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "Depois de fazer atualizações no servidor de nuvem DigiVault, carregue o seu ficheiro de licença para aplicar as alterações mais recentes."
   },
-  "addToFolder": {
-    "message": "Adicionar à pasta"
-  },
   "selectFolder": {
     "message": "Selecionar pasta"
   },
@@ -15656,15 +15586,6 @@
   "optionalOnPremHosting": {
     "message": "Alojamento opcional no local"
   },
-  "upgradeFreeOrganization": {
-    "message": "Atualize o seu plano $NAME$ da organização ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "Autenticação SSO"
   },
@@ -15757,9 +15678,6 @@
   },
   "unlimitedSharing": {
     "message": "Partilha ilimitada"
-  },
-  "unlimitedCollections": {
-    "message": "Coleções ilimitadas"
   },
   "unlimitedSharedFolders": {
     "message": "Pastas partilhadas ilimitadas"
@@ -15878,7 +15796,7 @@
     "message": "Gerir a subscrição a partir do",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "Para hospedar o DigiVault no seu próprio servidor, precisará de carregar o seu ficheiro de licença. Para suportar planos Familiar gratuitos e recursos avançados de faturamento para a sua organização auto-hospedada, precisará de configurar a sincronização automática na sua organização auto-hospedada."
   },
   "selfHostingTitleProper": {
@@ -16685,14 +16603,14 @@
   "openExtensionToAutofill": {
     "message": "Abra a extensão para iniciar sessão e começar o preenchimento automático."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "Abrir a extensão DigiVault"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "Para obter dicas sobre como começar a utilizar o DigiVault, visite a página",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "Centro de aprendizagem",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16622,7 @@
     "message": " na barra de ferramentas.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "Centro de ajuda",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17057,7 @@
   "upgradeNow": {
     "message": "Atualizar agora"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Obtenha segurança online avançada com o DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17392,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "Já tem uma subscrição?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "Abra a página de subscrição da sua conta DigiVault na cloud e transfira o ficheiro de licença. Depois, regresse a este ecrã e carregue-o abaixo."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "Abra a página da subscrição na sua conta DigiVault e transfira o ficheiro de licença. Em seguida, volte a este ecrã e carregue-o abaixo."
   },
@@ -17589,12 +17504,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Introduza vários e-mails, separados por vírgulas."
-  },
-  "emailPlaceholder": {
-    "message": "utilizador@bitwarden.com , utilizador@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "utilizador@bitwarden.com, utilizador@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "Ao remover espaço de armazenamento, receberá um crédito proporcional na conta, que será automaticamente aplicado na sua próxima fatura."

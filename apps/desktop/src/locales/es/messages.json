@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Entorno de alojamiento propio"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Especifica la dirección URL base de tu instalación alojada localmente de DigiVault. Por ejemplo: https://bitwarden.empresa.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Para la configuración avanzada, puedes especificar la URL base de cada servicio de forma independiente."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "La autenticación en dos pasos hace que tu cuenta sea mucho más segura, requiriendo que introduzcas un código de seguridad de una aplicación de autenticación cada vez que accedes. La autenticación en dos pasos puede ser habilitada en la caja fuerte web de bitwarden.com. ¿Quieres visitar ahora el sitio web?"
-  },
   "twoStepLogin": {
     "message": "Autenticación en dos pasos"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Gestionar membresía"
-  },
-  "premiumManageAlert": {
-    "message": "Puedes gestionar tu membresía en la caja fuerte web de bitwarden.com. ¿Quieres visitar el sitio web ahora?"
   },
   "premiumSignUpStorage": {
     "message": "1GB de espacio en disco cifrado."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Colecciones eliminadas"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Si cierras sesión, tu caja fuerte se bloqueará después del tiempo de espera seleccionado hasta que vuelvas a autenticarte. Utiliza esta opción sólo si este es el efecto deseado."
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Mover todos los elementos a una carpeta compartida"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "No se pueden importar elementos en $ORGANIZATION$ sin una carpeta compartida, y no gestionas ninguna en ella. Elige otra ubicación.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Importar $COUNT$ elementos",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "El proceso es exactamente igual que al importar desde Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Con la aplicación de escritorio KeePassX, ve a \"Base de datos\" → \"Exportar a archivo CSV\" y guarda el archivo CSV."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Introduce varios correos electrónicos separándolos con una coma."
   },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "usuario@bitwarden.com, usuario@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Reordenar $LABEL$. Usa la tecla de flecha para mover el elemento hacia arriba o hacia abajo.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Añadir a carpeta"
   },
   "deleteCollection": {
     "message": "Eliminar colección"

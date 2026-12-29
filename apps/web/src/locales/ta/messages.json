@@ -21,7 +21,7 @@
     "message": "அனைத்து முக்கியமான செயலிகள்"
   },
   "appLogoLabel": {
-    "message": "பிட்வார்டன் லோகோ"
+    "message": "DigiVault லோகோ"
   },
   "criticalApplications": {
     "message": "முக்கியமான பயன்பாடுகள்"
@@ -2220,18 +2220,6 @@
   "deletedItems": {
     "message": "பொருட்கள் குப்பைக்கு அனுப்பப்பட்டன"
   },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
-  },
   "overwritePasswordConfirmation": {
     "message": "தற்போதைய கடவுச்சொல்லை மேலெழுத நீங்கள் உறுதியாக இருக்கிறீர்களா?"
   },
@@ -2456,9 +2444,6 @@
   },
   "createAccount": {
     "message": "கணக்கை உருவாக்கு"
-  },
-  "newToDigiVault": {
-    "message": "DigiVault-க்கு புதியதா?"
   },
   "setAStrongPassword": {
     "message": "ஒரு வலுவான கடவுச்சொல்லை அமை"
@@ -3516,10 +3501,10 @@
     "message": "புதிய சாதன உள்நுழைவு பாதுகாப்பை இயக்கவும்"
   },
   "turnOffNewDeviceLoginProtectionModalDesc": {
-    "message": "புதிய சாதனத்திலிருந்து உள்நுழையும்போது bitwarden அனுப்பும் சரிபார்ப்பு மின்னஞ்சல்களை அணைக்க கீழே தொடரவும்."
+    "message": "புதிய சாதனத்திலிருந்து உள்நுழையும்போது DigiVault அனுப்பும் சரிபார்ப்பு மின்னஞ்சல்களை அணைக்க கீழே தொடரவும்."
   },
   "turnOnNewDeviceLoginProtectionModalDesc": {
-    "message": "புதிய சாதனத்திலிருந்து உள்நுழையும்போது bitwarden உங்களுக்கு சரிபார்ப்பு மின்னஞ்சல்களை அனுப்ப கீழே தொடரவும்."
+    "message": "புதிய சாதனத்திலிருந்து உள்நுழையும்போது DigiVault உங்களுக்கு சரிபார்ப்பு மின்னஞ்சல்களை அனுப்ப கீழே தொடரவும்."
   },
   "turnOffNewDeviceLoginProtectionWarning": {
     "message": "புதிய சாதன உள்நுழைவு பாதுகாப்பு அணைக்கப்பட்டிருந்தால், உங்கள் முதன்மை கடவுச்சொல் உள்ள எவரும் எந்த சாதனத்திலிருந்தும் உங்கள் கணக்கை அணுகலாம். சரிபார்ப்பு மின்னஞ்சல்கள் இல்லாமல் உங்கள் கணக்கைப் பாதுகாக்க, இரண்டு-படிநிலை உள்நுழைவை அமைக்கவும்."
@@ -4245,10 +4230,6 @@
       }
     }
   },
-  "importChromiumAliasPreamble": {
-    "message": "இந்த செயல்முறை Google Chrome-லிருந்து இறக்குமதி செய்வதைப் போன்றதே ஆகும்.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
-  },
   "importKeepassxInstructions": {
     "message": "KeePassX டெஸ்க்டாப் பயன்பாட்டைப் பயன்படுத்தி, \"Database\" → \"Export to CSV file\" என்பதற்குச் சென்று CSV கோப்பைச் சேமிக்கவும்."
   },
@@ -4667,12 +4648,6 @@
   },
   "continueToExternalUrlDesc": {
     "message": "நீங்கள் DigiVault-ஐ விட்டு வெளியேறி, ஒரு புதிய விண்டோவில் ஒரு வெளிப்புற இணையதளத்தைத் தொடங்குகிறீர்கள்."
-  },
-  "twoStepContinueToDigiVaultUrlTitle": {
-    "message": "bitwarden.com-க்கு தொடரவா?"
-  },
-  "twoStepContinueToDigiVaultUrlDesc": {
-    "message": "DigiVault Authenticator, அங்கீகார கீகளை சேமிக்கவும், இரண்டு-படிநிலை சரிபார்ப்பு ஓட்டங்களுக்கான TOTP குறியீடுகளை உருவாக்கவும் உங்களை அனுமதிக்கிறது. bitwarden.com இணையதளத்தில் மேலும் அறிக."
   },
   "twoStepAuthenticatorScanCodeV2": {
     "message": "உங்கள் அங்கீகாரச் செயலி மூலம் கீழே உள்ள QR குறியீட்டை ஸ்கேன் செய்யவும் அல்லது கீ-ஐ உள்ளிடவும்."
@@ -5731,9 +5706,6 @@
   "businessName": {
     "message": "வணிகத்தின் பெயர்"
   },
-  "chooseYourPlan": {
-    "message": "உங்கள் திட்டத்தைத் தேர்ந்தெடுக்கவும்"
-  },
   "choosePlan": {
     "message": "திட்டத்தைத் தேர்ந்தெடுக்கவும்"
   },
@@ -5832,15 +5804,6 @@
       }
     }
   },
-  "limitedCollections": {
-    "message": "$COUNT$ சேகரிப்புகளுக்கு மட்டுமே",
-    "placeholders": {
-      "count": {
-        "content": "$1",
-        "example": "2"
-      }
-    }
-  },
   "limitedSharedFolders": {
     "message": "$COUNT$ பகிர்ந்த கோப்புறைகளுக்கு மட்டுமே வரம்பிடப்பட்டது",
     "placeholders": {
@@ -5861,9 +5824,6 @@
   },
   "addShareUnlimitedUsers": {
     "message": "வரம்பற்ற பயனர்களைச் சேர்க்கவும் மற்றும் பகிரவும்"
-  },
-  "createUnlimitedCollections": {
-    "message": "வரம்பற்ற சேகரிப்புகளை உருவாக்கவும்"
   },
   "createUnlimitedSharedFolders": {
     "message": "வரம்பற்ற பகிர்ந்த கோப்புறைகளை உருவாக்கவும்"
@@ -6298,7 +6258,7 @@
     "message": "DigiVault வெப் வால்ட்"
   },
   "bitSecretsManager": {
-    "message": "பிட்வார்டன் ரகசியங்களின் மேலாளர்"
+    "message": "DigiVault ரகசியங்களின் மேலாளர்"
   },
   "loggedIn": {
     "message": "உள்நுழைந்தது"
@@ -8385,7 +8345,7 @@
   "shareTheLinkAnywhereCoachMarkBody": {
     "message": "Copy and paste the link where your team will find it: your onboarding checklist, a Slack #new-joiners channel, Notion docs, or an email template."
   },
-  "viewDigiVaultOnboardingGuide": {
+  "viewBitwardenOnboardingGuide": {
     "message": "View DigiVault onboarding guide"
   },
   "coachMarkStepOfTotal": {
@@ -10072,7 +10032,7 @@
   "bitwardenSecretsManager": {
     "message": "DigiVault ரகசியங்கள் மேலாளர்"
   },
-  "moreProductsFromDigiVault": {
+  "moreProductsFromBitwarden": {
     "message": "DigiVault-னிடமிருந்து மேலும் தயாரிப்புகள்"
   },
   "requestAccessToSecretsManager": {
@@ -10976,35 +10936,20 @@
   "sponsoredFamilies": {
     "message": "இலவச DigiVault குடும்பங்கள்"
   },
-  "sponsoredDigiVaultFamilies": {
-    "message": "Sponsor செய்யப்பட்ட குடும்பங்கள்"
-  },
-  "sponsoredDigiVaultFamiliesV2": {
+  "sponsoredBitwardenFamiliesV2": {
     "message": "உறுப்பினர் அல்லாதவர்களின் மீட்புகள்"
-  },
-  "noSponsoredFamiliesMessage": {
-    "message": "Sponsor செய்யப்பட்ட குடும்பங்கள் இல்லை"
   },
   "noSponsoredFamiliesMessageV2": {
     "message": "இதுவரை மீட்புகள் எதுவும் இல்லை"
   },
-  "noSponsoredFamiliesDetails": {
-    "message": "நிதியுதவி அளிக்கப்பட்ட உறுப்பினர் அல்லாதோருக்கான குடும்பத் திட்டங்கள் இங்கே காட்டப்படும்"
-  },
   "noSponsoredFamiliesDetailsV2": {
     "message": "உறுப்பினர் அல்லாத எவரும் நிதியுதவி அளிக்கப்பட்ட குடும்பத் திட்டத்தை இதுவரை மீட்கவில்லை."
   },
-  "sponsorshipFreeDigiVaultFamilies": {
-    "message": "உங்கள் நிறுவனத்தின் உறுப்பினர்கள் இலவச DigiVault குடும்பங்களுக்குத் தகுதியுடையவர்கள். உங்கள் DigiVault நிறுவனத்தில் உறுப்பினர் இல்லாத ஊழியர்களுக்கு நீங்கள் இலவச DigiVault குடும்பங்களுக்கு sponsor செய்யலாம். உறுப்பினர் அல்லாத ஒருவருக்கு sponsor செய்வதற்கு உங்கள் நிறுவனத்தில் ஒரு இருக்கை காலியாக இருக்க வேண்டும்."
-  },
-  "sponsorshipFreeDigiVaultFamiliesV2": {
+  "sponsorshipFreeBitwardenFamiliesV2": {
     "message": "உங்கள் உறுப்பினர்கள் நிதியுதவி அளிக்கப்பட்ட குடும்பத் திட்டத்தை மீட்கத் தகுதியுடையவர்கள். உங்கள் DigiVault அமைப்பில் உறுப்பினர்களாக இல்லாத பணியாளர்களுக்கான குடும்பத் திட்டத்திற்கு நீங்கள் நிதியுதவி அளிக்கலாம், ஆனால் இதற்கு உங்கள் நிறுவனத்தில் இடங்கள் (seats) இருக்க வேண்டும்."
   },
   "sponsoredFamiliesRemoveActiveSponsorship": {
     "message": "நீங்கள் ஒரு செயலில் உள்ள sponsorship-ஐ அகற்றும்போது, sponsor செய்யப்பட்ட நிறுவனத்தின் புதுப்பித்தல் தேதிக்குப் பிறகு உங்கள் நிறுவனத்தில் ஒரு இருக்கை காலியாக இருக்கும்."
-  },
-  "sponsoredFamiliesEligible": {
-    "message": "நீங்களும் உங்கள் குடும்பத்தினரும் இலவச DigiVault குடும்பங்களுக்குத் தகுதியுடையவர்கள். நீங்கள் வேலையில் இல்லாதபோதும் உங்கள் தரவைப் பாதுகாப்பாக வைத்திருக்க உங்கள் தனிப்பட்ட மின்னஞ்சல் மூலம் ரிடீம் செய்யவும்."
   },
   "sponsoredFamiliesEligibleV2": {
     "message": "நீங்களும் உங்கள் குடும்பத்தினரும் எந்த கூடுதல் செலவுமின்றி நிதியுதவி அளிக்கப்பட்ட குடும்பத் திட்டத்திற்குத் தகுதியுடையவர்கள். உங்கள் தரவைப் பாதுகாப்பாகவும் உங்கள் DigiVault பணி கணக்கிலிருந்து தனித்தனியாகவும் வைத்திருக்க உங்கள் தனிப்பட்ட மின்னஞ்சல் மூலம் இந்தத் திட்டத்தை மீட்டுக்கொள்ளவும்."
@@ -11012,17 +10957,11 @@
   "sponsoredFamiliesEligibleCard": {
     "message": "நீங்கள் வேலையில் இல்லாதபோதும் உங்கள் தரவைப் பாதுகாப்பாக வைத்திருக்க, இன்றே உங்கள் இலவச DigiVault for Families திட்டத்தை ரிடீம் செய்யவும்."
   },
-  "sponsoredFamiliesIncludeMessage": {
-    "message": "DigiVault for Families திட்டத்தில் அடங்குபவை"
-  },
   "sponsoredFamiliesIncludeMessageV2": {
     "message": "DigiVault Families திட்டத்தில் அடங்குபவை"
   },
   "sponsoredFamiliesPremiumAccess": {
     "message": "6 பயனர்கள் வரை பிரீமியம் அணுகல்"
-  },
-  "sponsoredFamiliesSharedCollectionsForFamilyMembers": {
-    "message": "குடும்ப உறுப்பினர்களுக்கான பகிரப்பட்ட சேகரிப்புகள்"
   },
   "sponsoredFamiliesSharedFoldersForFamilyMembers": {
     "message": "குடும்ப உறுப்பினர்களுக்கான பகிரப்பட்ட கோப்புறைகள்"
@@ -11269,9 +11208,6 @@
   "migratedKeyConnector": {
     "message": "கீ கனெக்டருக்கு மாற்றப்பட்டது"
   },
-  "paymentSponsored": {
-    "message": "நிறுவனத்துடன் இணைக்க ஒரு கட்டண முறையை வழங்கவும். கவலைப்பட வேண்டாம், நீங்கள் கூடுதல் அம்சங்களைத் தேர்ந்தெடுத்தாலோ அல்லது உங்கள் sponsorship காலாவதியானாலோ தவிர நாங்கள் உங்களிடம் எதுவும் கட்டணம் வசூலிக்க மாட்டோம். "
-  },
   "paymentSponsoredFamilyVault": {
     "message": "Please provide a payment method to associate with your family vault. Don't worry, we won't charge you anything unless you select additional features or your sponsorship expires.",
     "description": "VFO1 variant of paymentSponsored: 'the organization' becomes 'your family vault'."
@@ -11341,9 +11277,6 @@
   },
   "customEnvironment": {
     "message": "தனிப்பயன் சூழல்"
-  },
-  "selfHostedBaseUrlHint": {
-    "message": "உங்கள் வளாகத்தில் ஹோஸ்ட் செய்யப்பட்ட DigiVault நிறுவலுக்கான அடிப்படை URL-ஐக் குறிப்பிடவும். உதாரணம்: https://bitwarden.company.com"
   },
   "selfHostedCustomEnvHeader": {
     "message": "மேம்பட்ட உள்ளமைவுக்கு, ஒவ்வொரு சேவையின் அடிப்படை URL-ஐயும் நீங்கள் தனித்தனியாகக் குறிப்பிடலாம்."
@@ -13029,7 +12962,7 @@
   "moreSettings": {
     "message": "கூடுதல் அமைப்புகள்"
   },
-  "moreFromDigiVault": {
+  "moreFromBitwarden": {
     "message": "DigiVault-இலிருந்து மேலும்"
   },
   "switchProducts": {
@@ -14993,11 +14926,11 @@
     "description": "This represents the beginning of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to DigiVault using the implementation guide for your Identity Provider"
   },
   "scimIntegrationDescEnd": {
-    "message": "(குறுக்கு-டொமைன் அடையாள மேலாண்மை அமைப்பு) உங்கள் அடையாள வழங்குநருக்கான செயல்படுத்தல் வழிகாட்டியைப் பயன்படுத்தி பிட்வார்டனுக்கு பயனர்களையும் குழுக்களையும் தானாகவே வழங்க.",
+    "message": "(குறுக்கு-டொமைன் அடையாள மேலாண்மை அமைப்பு) உங்கள் அடையாள வழங்குநருக்கான செயல்படுத்தல் வழிகாட்டியைப் பயன்படுத்தி DigiVault-க்கு பயனர்களையும் குழுக்களையும் தானாகவே வழங்க.",
     "description": "This represents the end of a sentence, broken up to include links. The full sentence will be 'Configure SCIM (System for Cross-domain Identity Management) to automatically provision users and groups to DigiVault using the implementation guide for your Identity Provider"
   },
   "bwdc": {
-    "message": "பிட்வார்டன் டைரக்டரி இணைப்பான்"
+    "message": "DigiVault டைரக்டரி இணைப்பான்"
   },
   "bwdcDesc": {
     "message": "உங்கள் அடையாள வழங்குநருக்கான செயல்முறை வழிகாட்டியைப் பயன்படுத்தி பயனர்களையும் குழுக்களையும் தானாகவே வழங்குவதற்கு DigiVault Directory Connector-ஐக் கட்டமைக்கவும்."
@@ -15523,9 +15456,6 @@
   "licenseAndBillingManagementDesc": {
     "message": "DigiVault கிளவுட் சர்வரில் புதுப்பித்தல்களைச் செய்த பிறகு, மிகச் சமீபத்திய மாற்றங்களைப் பயன்படுத்த, உங்கள் உரிமக் கோப்பைப் பதிவேற்றவும்."
   },
-  "addToFolder": {
-    "message": "கோப்புறையில் சேர்க்கவும்"
-  },
   "selectFolder": {
     "message": "கோப்புறையைத் தேர்ந்தெடுக்கவும்"
   },
@@ -15656,15 +15586,6 @@
   "optionalOnPremHosting": {
     "message": "விருப்பத்தின் பேரில் வளாகத்திலேயே ஹோஸ்டிங்"
   },
-  "upgradeFreeOrganization": {
-    "message": "$NAME$ அமைப்பை மேம்படுத்தவும் ",
-    "placeholders": {
-      "name": {
-        "content": "$1",
-        "example": "Teams"
-      }
-    }
-  },
   "includeSsoAuthenticationMessage": {
     "message": "SSO அங்கீகாரம்"
   },
@@ -15757,9 +15678,6 @@
   },
   "unlimitedSharing": {
     "message": "வரம்பற்ற பகிர்தல்"
-  },
-  "unlimitedCollections": {
-    "message": "வரம்பற்ற சேகரிப்புகள்"
   },
   "unlimitedSharedFolders": {
     "message": "வரம்பற்ற பகிர்ந்த கோப்புறைகள்"
@@ -15878,7 +15796,7 @@
     "message": "சந்தாவை நிர்வகிக்கவும்",
     "description": "This represents the beginning of a sentence. The full sentence will be 'Manage subscription from the Provider Portal', but 'Provider Portal' will be a link and thus cannot be included in the translation file."
   },
-  "toHostDigiVaultOnYourOwnServer": {
+  "toHostBitwardenOnYourOwnServer": {
     "message": "உங்கள் சொந்த சேவையகத்தில் DigiVault-ஐ ஹோஸ்ட் செய்ய, உங்கள் உரிமக் கோப்பை பதிவேற்ற வேண்டும். இலவச குடும்பத் திட்டங்கள் மற்றும் உங்களது சுயமாக ஹோஸ்ட் செய்யப்பட்ட அமைப்பிற்கான மேம்பட்ட பில்லிங் திறன்களை ஆதரிக்க, நீங்கள் உங்களது சுயமாக ஹோஸ்ட் செய்யப்பட்ட அமைப்பில் தானியங்கி ஒத்திசைவை அமைக்க வேண்டும்."
   },
   "selfHostingTitleProper": {
@@ -16685,14 +16603,14 @@
   "openExtensionToAutofill": {
     "message": "உள்நுழைந்து தானாக நிரப்பத் தொடங்க நீட்டிப்பைத் திறக்கவும்."
   },
-  "openDigiVaultExtension": {
+  "openBitwardenExtension": {
     "message": "DigiVault நீட்டிப்பைத் திற"
   },
-  "gettingStartedWithDigiVaultPart1": {
+  "gettingStartedWithBitwardenPart1": {
     "message": "DigiVault-ஐப் பயன்படுத்துவது குறித்த குறிப்புகளுக்கு, செல்லவும்",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
-  "gettingStartedWithDigiVaultPart2": {
+  "gettingStartedWithBitwardenPart2": {
     "message": "கற்றல் மையம்",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -16704,7 +16622,7 @@
     "message": " இலிருந்து திறக்க வேண்டியிருக்கலாம்.",
     "description": "This will be used as part of a larger sentence, broken up to include the DigiVault icon. The full sentence will read 'If the extension didn't open, you may need to open DigiVault from the icon [DigiVault Icon] on the toolbar.'"
   },
-  "gettingStartedWithDigiVaultPart3": {
+  "gettingStartedWithBitwardenPart3": {
     "message": "உதவி மையம்",
     "description": "This will be displayed as part of a larger sentence. The whole sentence reads: 'For tips on getting started with DigiVault visit the Learning Center and Help Center'"
   },
@@ -17139,7 +17057,7 @@
   "upgradeNow": {
     "message": "இப்போது மேம்படுத்தவும்"
   },
-  "getAdvancedOnlineSecurityWithDigiVaultPremiumCapitalized": {
+  "getAdvancedOnlineSecurityWithBitwardenPremiumCapitalized": {
     "message": "Get advanced online security with DigiVault Premium."
   },
   "formWillCreateNewFamiliesOrgMessage": {
@@ -17474,9 +17392,6 @@
   "alreadyHaveSubscriptionQuestion": {
     "message": "ஏற்கனவே சந்தா உள்ளதா?"
   },
-  "alreadyHaveSubscriptionSelfHostedMessage": {
-    "message": "உங்கள் DigiVault கிளவுட் கணக்கில் சந்தா பக்கத்தைத் திறந்து உங்கள் உரிமக் கோப்பைப் பதிவிறக்கவும். பின்னர் இந்தத் திரைக்குத் திரும்பி கீழே அதைப் பதிவேற்றவும்."
-  },
   "alreadyHaveSubscriptionSelfHostedMessageV2": {
     "message": "உங்கள் DigiVault கணக்கில் சந்தா பக்கத்தைத் திறந்து உங்கள் உரிமக் கோப்பைப் பதிவிறக்கவும். பின்னர் இந்தத் திரைக்குத் திரும்பி கீழே அதைப் பதிவேற்றவும்."
   },
@@ -17589,12 +17504,6 @@
   },
   "enterMultipleEmailsSeparatedByComma": {
     "message": "காற்புள்ளியால் பிரித்து பல மின்னஞ்சல்களை உள்ளிடவும்."
-  },
-  "emailPlaceholder": {
-    "message": "user@bitwarden.com , user@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "user@bitwarden.com, user@acme.com"
   },
   "whenYouRemoveStorage": {
     "message": "நீங்கள் சேமிப்பகத்தை நீக்கும்போது, விகிதாசாரக் கணக்குக் கிரெடிட்டைப் பெறுவீர்கள், அது தானாகவே உங்கள் அடுத்த கட்டணத்திற்குப் பயன்படுத்தப்படும்."

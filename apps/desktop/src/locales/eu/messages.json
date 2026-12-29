@@ -1809,9 +1809,6 @@
   "selfHostedEnvironment": {
     "message": "Ostatze ingurune propioa"
   },
-  "selfHostedBaseUrlHint": {
-    "message": "Zehaztu zure instalazioaren oinarrizko URLa. Adibidez: https://bitwarden.company.com"
-  },
   "selfHostedCustomEnvHeader": {
     "message": "Konfigurazio aurreraturako, zerbitzu bakoitzaren oinarrizko URLa independenteki zehaztu dezakezu."
   },
@@ -2056,9 +2053,6 @@
       }
     }
   },
-  "twoStepLoginConfirmation": {
-    "message": "Bi urratseko saio hasiera dela eta, zure kontua seguruagoa da, beste aplikazio/gailu batekin saioa hastea eskatzen baitizu; adibidez, segurtasun-gako, autentifikazio-aplikazio, SMS, telefono dei edo email bidez. Bi urratseko saio hasiera bitwarden.com webgunean aktibatu daiteke. Orain joan nahi duzu webgunera?"
-  },
   "twoStepLogin": {
     "message": "Bi urratseko saio hasiera"
   },
@@ -2289,9 +2283,6 @@
   },
   "premiumManage": {
     "message": "Bazkidetza kudeatu"
-  },
-  "premiumManageAlert": {
-    "message": "Zure bazkidetza bitwarden.com webguneko kutxa gotorrean kudeatu dezakezu. Orain bisitatu nahi duzu webgunea?"
   },
   "premiumSignUpStorage": {
     "message": "Eranskinentzako 1GB-eko zifratutako biltegia."
@@ -2963,18 +2954,6 @@
   },
   "deletedCollections": {
     "message": "Ezabatutako bildumak"
-  },
-  "itemAddedToFolder": {
-    "message": "Item added to folder"
-  },
-  "itemsAddedToFolder": {
-    "message": "Items added to folder"
-  },
-  "itemNowHasNoFolder": {
-    "message": "Item now has no folder"
-  },
-  "itemsNowHaveNoFolder": {
-    "message": "Items now have no folder"
   },
   "vaultTimeoutLogOutConfirmation": {
     "message": "Saioa ixteak kutxa gotorreko sarrera guztia kenduko du eta itxaronaldiaren ondoren lineako autentifikazioa eskatuko du. Ziur al zaude hau egin nahi duzula?"
@@ -4863,15 +4842,6 @@
   "importMoveAllItemsIntoSharedFolder": {
     "message": "Move all items into a shared folder"
   },
-  "importNoSharedFoldersForOrg": {
-    "message": "Items can't be imported into $ORGANIZATION$ without a shared folder, and you don't manage any in it. Choose another location.",
-    "placeholders": {
-      "organization": {
-        "content": "$1",
-        "example": "Acme Co"
-      }
-    }
-  },
   "importItemsCount": {
     "message": "Import $COUNT$ items",
     "placeholders": {
@@ -5186,10 +5156,6 @@
         "example": "KeePass"
       }
     }
-  },
-  "importChromiumAliasPreamble": {
-    "message": "The process is exactly the same as importing from Google Chrome.",
-    "description": "Shown for Chromium-based browsers other than Chrome, immediately before importHelpCenterInstructions."
   },
   "importKeepassxInstructions": {
     "message": "Using the KeePassX desktop application, navigate to \"Database\" → \"Export to CSV file\" and save the CSV file."
@@ -7230,12 +7196,6 @@
   "enterMultipleEmailsSeparatedByComma": {
     "message": "Sartu hainbat helbide elektroniko komaz bereizita."
   },
-  "emailPlaceholder": {
-    "message": "erabiltzailea@bitwarden.com , erabiltzailea@acme.com"
-  },
-  "emailPlaceholderMultiple": {
-    "message": "erabiltzailea@bitwarden.com, erabiltzailea@acme.com"
-  },
   "reorderToggleButton": {
     "message": "Berregokitu $LABEL$. Erabili gezi-tekla elementua gora edo behera mugitzeko.",
     "placeholders": {
@@ -7518,9 +7478,6 @@
         "example": "Unknown organization"
       }
     }
-  },
-  "addToFolder": {
-    "message": "Gehitu karpetara"
   },
   "deleteCollection": {
     "message": "Ezabatu bilduma"
