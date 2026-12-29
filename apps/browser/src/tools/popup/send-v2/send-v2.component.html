@@ -1,0 +1,32 @@
+<popup-page [hideOverflow]="showSkeletonsLoaders$ | async" [collapseAboveScrollArea]="true">
+  <popup-header slot="header" [pageTitle]="'send' | i18n">
+    <span slot="title-end" class="tw-text-xs">
+      {{ sendCountLabel() }}
+    </span>
+    @if (!sendsDisabled()) {
+      <app-send-fab slot="end"></app-send-fab>
+    }
+    <ng-container slot="end">
+      <app-pop-out></app-pop-out>
+      <app-current-account></app-current-account>
+    </ng-container>
+  </popup-header>
+  <ng-container slot="above-scroll-area">
+    @if (sendsDisabled()) {
+      <bit-callout [title]="'sendDisabled' | i18n">
+        {{ "sendDisabledWarning" | i18n }}
+      </bit-callout>
+    }
+  </ng-container>
+  <!-- This is needed to offset popup-page's padding -->
+  <tools-send-table-v2
+    class="tw-flex tw-flex-col tw-flex-1 tw-min-h-0 tw-h-full -tw-mx-3 -tw-my-3 -tw-mb-2.5 bit-compact:-tw-mx-2 bit-compact:-tw-mt-2 bit-compact:-tw-mb-1.5"
+    [sends]="allSends()"
+    [queryPrefix]="undefined"
+    [presentation]="'list'"
+    [showCreateButtons]="false"
+    [showDeletionDateCol]="false"
+    [collapseRowActions]="false"
+    (editSend)="editSend($event)"
+  />
+</popup-page>

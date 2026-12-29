@@ -1,0 +1,435 @@
+@import "../../../../../../../../libs/components/src/theme.css";
+@import "../../../../shared/styles/webfonts";
+@import "../../../../shared/styles/variables";
+@import "../../../../../../../../libs/angular/src/scss/icons";
+
+@include theme-properties;
+
+$row-height: 32px;
+$visible-rows: 12;
+$inset: 4px;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow: hidden;
+  pointer-events: none;
+  font-family: var(--font-sans) !important;
+}
+
+body {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+body * {
+  pointer-events: auto;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  outline: none;
+
+  &:focus-visible {
+    box-shadow: inset 0 0 0 2px var(--focus);
+  }
+}
+
+svg {
+  flex-shrink: 0;
+
+  path {
+    fill: currentColor !important;
+  }
+}
+
+.inline-menu-list-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--text);
+  font-family: $font-family-sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+/** The visible box. It stops short of the room the page makes for an open menu. */
+.inline-menu-list-container::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 var(--menu-room, 0) 0;
+  z-index: -1;
+  border: 1px solid var(--frame);
+  border-radius: 8px;
+  background-color: var(--surface);
+}
+
+.inline-menu-list-actions {
+  min-height: 0;
+  max-height: $row-height * $visible-rows + $inset * 2;
+  margin: 0;
+  padding: $inset;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+  list-style: none;
+}
+
+.inline-menu-list-heading {
+  position: sticky;
+  top: -$inset;
+  z-index: 1;
+  padding: 4px 8px;
+  border-bottom: 1px solid transparent;
+  background-color: var(--surface);
+  color: var(--text-quiet);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+
+  &--bordered {
+    border-bottom-color: var(--line);
+  }
+}
+
+.inline-menu-list-actions-item {
+  border-radius: 6px;
+
+  &.matches-entered-username {
+    background-color: var(--selected);
+  }
+
+  &:hover {
+    background-color: var(--hover);
+  }
+
+  &.menu-open {
+    background-color: var(--selected);
+  }
+
+  .cipher-container {
+    display: flex;
+    align-items: center;
+    height: $row-height;
+    padding-inline-end: 4px;
+    border-radius: 6px;
+
+    &:has(.fill-cipher-button:focus-visible) {
+      box-shadow: inset 0 0 0 2px var(--focus);
+    }
+  }
+
+  .fill-cipher-button {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    height: 100%;
+    padding-inline: 8px 4px;
+    border-radius: 6px;
+
+    &:focus-visible {
+      box-shadow: none;
+    }
+
+    &:active {
+      background-color: var(--hover);
+    }
+  }
+
+  .cipher-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: var(--text-quiet);
+    font-size: 16px;
+    line-height: 1;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+
+.cipher-details {
+  display: flex;
+  flex: 1;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+}
+
+.cipher-name,
+.cipher-subtitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cipher-name {
+  flex-shrink: 0;
+  max-width: 58%;
+  font-weight: 550;
+
+  &:only-child {
+    max-width: 100%;
+  }
+}
+
+.cipher-subtitle {
+  min-width: 0;
+  color: var(--text-quiet);
+  font-size: 12px;
+
+  svg {
+    width: 12px;
+    height: 12px;
+    margin-inline-end: 4px;
+    vertical-align: -2px;
+  }
+}
+
+.cipher-totp {
+  margin-inline-start: auto;
+  font-family: $font-family-source-code-pro;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.totp-sec-span {
+  flex-shrink: 0;
+  width: 28px;
+  color: var(--text-quiet);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+
+  &-danger {
+    color: var(--password-special);
+  }
+}
+
+.cipher-menu-button,
+.refresh-generated-password-button {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  color: var(--text-quiet);
+
+  &:hover,
+  &:active,
+  &[aria-expanded="true"] {
+    background-color: var(--line);
+    color: var(--text);
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.cipher-menu {
+  position: absolute;
+  inset-inline-end: 8px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  padding: $inset;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background-color: var(--surface);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.16);
+
+  button {
+    height: 28px;
+    padding-inline: 8px;
+    border-radius: 6px;
+
+    &:hover,
+    &:active,
+    &:focus {
+      background-color: var(--hover);
+    }
+  }
+
+  hr {
+    width: 100%;
+    margin: 4px 0;
+    border: none;
+    border-top: 1px solid var(--line);
+  }
+}
+
+.inline-menu-list-footer {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 4px;
+  min-height: $row-height;
+  padding: 2px $inset;
+  border-top: 1px solid var(--line);
+}
+
+.inline-menu-list-footer-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding-inline: 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+
+  &:hover,
+  &:active {
+    background-color: var(--hover);
+  }
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+#new-item-button {
+  font-weight: 550;
+}
+
+#show-all-items-button,
+#open-vault-button {
+  color: var(--text-quiet);
+  font-size: 12px;
+
+  &:hover,
+  &:focus-visible {
+    color: var(--text);
+  }
+}
+
+#open-vault-button {
+  margin-inline-start: auto;
+}
+
+.inline-menu-list-message {
+  padding: 10px 12px;
+  color: var(--text-quiet);
+}
+
+.inline-menu-list-prompt,
+.passkey-authenticating-loader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: calc(100% - #{$inset * 2});
+  height: $row-height;
+  margin: $inset;
+  padding-inline: 8px;
+  border-radius: 6px;
+  font-weight: 550;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.inline-menu-list-prompt:hover,
+.inline-menu-list-prompt:active {
+  background-color: var(--hover);
+}
+
+@keyframes bwi-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.passkey-authenticating-loader svg {
+  order: -1;
+  animation: bwi-spin 2s infinite linear;
+}
+
+// Password generator styles
+.password-generator-container {
+  padding: $inset;
+}
+
+.password-generator-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-inline-end: 4px;
+  border-radius: 6px;
+
+  &:hover {
+    background-color: var(--hover);
+  }
+
+  .fill-generated-password-button {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: 6px 8px;
+    border-radius: 6px;
+
+    svg {
+      width: 16px;
+      height: 16px;
+      color: var(--text-quiet);
+    }
+  }
+
+  .password-generator-heading {
+    color: var(--text-quiet);
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .colorized-password {
+    display: flex;
+    flex-wrap: wrap;
+    font-family: $font-family-source-code-pro;
+    font-size: 14px;
+    line-height: 20px;
+
+    .password-special {
+      color: var(--password-special);
+    }
+
+    .password-number {
+      color: var(--password-number);
+    }
+  }
+}

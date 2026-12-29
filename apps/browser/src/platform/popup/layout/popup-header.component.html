@@ -1,0 +1,44 @@
+<header>
+  <div
+    data-testid="app-bar"
+    class="tw-flex tw-items-center tw-h-11 tw-px-3 tw-bg-bg-nav tw-text-fg-nav"
+  >
+    <div
+      class="tw-max-w-screen-sm tw-mx-auto tw-flex tw-w-full tw-min-w-0 tw-items-center tw-gap-2"
+    >
+      @if (showBackButton()) {
+        <button
+          bitIconButton="bwi-angle-left"
+          type="button"
+          buttonType="side-nav"
+          [label]="'back' | i18n"
+          [bitAction]="backAction()"
+          size="small"
+          class="-tw-ms-1"
+        ></button>
+      } @else {
+        <bit-svg
+          class="tw-block tw-shrink-0"
+          [class]="pageTitle() ? '' : 'tw-w-[120px] [&_path]:tw-fill-fg-nav'"
+          [content]="pageTitle() ? mark : logo"
+          [ariaLabel]="'appLogoLabel' | i18n"
+        ></bit-svg>
+      }
+      @if (pageTitle()) {
+        <h1
+          bitTypography="body1"
+          class="!tw-mb-0 tw-truncate tw-font-semibold !tw-text-fg-nav"
+          [class.tw-sr-only]="titleHidden()"
+        >
+          {{ pageTitle() }}
+        </h1>
+      }
+      <ng-content select="[slot=title-suffix]"></ng-content>
+      <ng-content select="[slot=search]"></ng-content>
+      <div class="tw-ms-auto tw-flex tw-shrink-0 tw-items-center tw-gap-2">
+        <ng-content select="[slot=title-end]"></ng-content>
+        <ng-content select="[slot=end]"></ng-content>
+      </div>
+    </div>
+  </div>
+</header>

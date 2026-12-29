@@ -1,0 +1,69 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`AutofillInlineMenuButton initAutofillInlineMenuButton creates the button element with the locked icon when the user's auth status is not Unlocked 1`] = `
+<button
+  aria-expanded="false"
+  aria-label="toggleBitwardenVaultOverlay"
+  class="inline-menu-button"
+  tabindex="-1"
+  type="button"
+>
+  <svg
+    aria-hidden="true"
+    class="inline-menu-button-svg-icon logo-locked-icon"
+    fill="none"
+    height="16"
+    viewBox="0 0 32 32"
+    width="16"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <rect
+      fill="#fff"
+      height="29"
+      rx="8"
+      stroke="#6F6A5E"
+      stroke-width="3"
+      width="29"
+      x="1.5"
+      y="1.5"
+    />
+    <path
+      d="M9.5 7h6c5.2 0 9 3.9 9 9s-3.8 9-9 9h-6V7Zm6.6 5.1a2.4 2.4 0 0 0-1.2 4.48v3.62h2.4v-3.62a2.4 2.4 0 0 0-1.2-4.48Z"
+      fill="#6F6A5E"
+      fill-rule="evenodd"
+    />
+  </svg>
+</button>
+`;
+
+exports[`AutofillInlineMenuButton initAutofillInlineMenuButton creates the button element with the normal icon when the user's auth status is Unlocked  1`] = `
+<button
+  aria-expanded="false"
+  aria-label="toggleBitwardenVaultOverlay"
+  class="inline-menu-button"
+  tabindex="-1"
+  type="button"
+>
+  <svg
+    aria-hidden="true"
+    class="inline-menu-button-svg-icon logo-icon"
+    fill="none"
+    height="16"
+    viewBox="0 0 32 32"
+    width="16"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <rect
+      fill="#FF5542"
+      height="32"
+      rx="9"
+      width="32"
+    />
+    <path
+      d="M9.5 7h6c5.2 0 9 3.9 9 9s-3.8 9-9 9h-6V7Zm6.6 5.1a2.4 2.4 0 0 0-1.2 4.48v3.62h2.4v-3.62a2.4 2.4 0 0 0-1.2-4.48Z"
+      fill="#1D1D1C"
+      fill-rule="evenodd"
+    />
+  </svg>
+</button>
+`;

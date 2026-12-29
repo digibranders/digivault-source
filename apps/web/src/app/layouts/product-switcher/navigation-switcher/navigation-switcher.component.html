@@ -1,0 +1,58 @@
+@let accessibleProducts = accessibleProducts$ | async;
+@let activeProduct = activeProduct$ | async;
+
+<!-- With one product there is nothing to switch to. -->
+@if (accessibleProducts && accessibleProducts.length > 1) {
+  <button
+    #menuTrigger="menuTrigger"
+    [class]="
+      sideNavOpen() ? 'tw-justify-between tw-px-1.5' : 'tw-mx-auto tw-max-w-8 tw-justify-center'
+    "
+    [class.tw-bg-bg-nav-hover]="menuTrigger.isOpen()"
+    class="tw-flex tw-min-h-7 tw-w-full tw-items-center tw-gap-1 tw-rounded-md tw-text-sm hover:tw-bg-bg-nav-hover focus-visible:tw-bg-bg-nav-hover focus-visible:tw-outline-none focus-visible:!tw-ring-2 focus-visible:!tw-ring-inset focus-visible:!tw-ring-fg-nav"
+    type="button"
+    [attr.aria-label]="'switchProducts' | i18n"
+    [bitMenuTriggerFor]="navSwitcherMenu"
+    [bitPopoverAnchorFor]="switchProductsCoachmark.popover()"
+    [popoverOpen]="coachmark.isStepActive('switchProducts')"
+    [position]="coachmark.getStepPosition('switchProducts')"
+    [closeOnBackdropClick]="false"
+    [spotlight]="coachmark.isStepActive('switchProducts')"
+  >
+    @if (activeProduct) {
+      <span class="tw-flex tw-min-w-0 tw-items-center tw-gap-1.5">
+        <bit-icon class="tw-w-5 tw-shrink-0 tw-text-center" [name]="activeProduct.icon"></bit-icon>
+        @if (sideNavOpen()) {
+          <span class="tw-truncate">{{ activeProduct.name }}</span>
+        }
+      </span>
+    }
+    @if (sideNavOpen()) {
+      <bit-icon class="tw-text-xs" name="bwi-up-down-btn"></bit-icon>
+    }
+  </button>
+  <vault-coachmark #switchProductsCoachmark stepId="switchProducts" />
+  <bit-menu #navSwitcherMenu>
+    <div role="none" class="tw-flex tw-w-52 tw-flex-col tw-gap-1">
+      @for (product of accessibleProducts; track product.name) {
+        <a
+          bitMenuItem
+          [routerLink]="product.appRoute"
+          [attr.aria-current]="product.isActive ? 'page' : null"
+          [attr.icon]="product.icon"
+          [class.tw-bg-bg-brand-softer]="product.isActive"
+          [class.tw-text-fg-heading]="product.isActive"
+          class="tw-transition-colors"
+        >
+          <bit-icon
+            [class.tw-opacity-0]="!product.isActive"
+            slot="start"
+            [name]="'bwi-check'"
+          ></bit-icon>
+          <bit-icon slot="start" [name]="product.icon"></bit-icon>
+          {{ product.name }}
+        </a>
+      }
+    </div>
+  </bit-menu>
+}

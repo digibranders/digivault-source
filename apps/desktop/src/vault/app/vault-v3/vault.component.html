@@ -1,0 +1,71 @@
+<div
+  class="vault tw-flex tw-flex-col tw-h-full tw-overflow-x-hidden"
+  attr.aria-hidden="{{ showingModal }}"
+>
+  <vault-organization-user-notifications
+    class="tw-shrink-0"
+  ></vault-organization-user-notifications>
+  <div class="tw-px-8">
+    <app-header [title]="title()">
+      @if (showBreadcrumbs()) {
+        <vault-breadcrumbs slot="breadcrumbs" [scope]="vaultScope()" />
+      } @else if (scopedFolderId(); as folderId) {
+        <vault-my-folder-breadcrumbs slot="breadcrumbs" [folderId]="folderId" />
+      } @else if (headerTile(); as tile) {
+        <bit-icon-tile
+          slot="title-prefix"
+          [icon]="tile.icon"
+          [variant]="tile.variant ?? 'primary'"
+          [color]="tile.color"
+          [emphasis]="tile.emphasis ?? 'subtle'"
+          size="sm"
+          aria-hidden="true"
+        />
+      }
+
+      @if (scopedFolderId(); as folderId) {
+        <vault-my-folder-menu slot="title-suffix" [folderId]="folderId" />
+      }
+      @if (collectionMenu; as menu) {
+        <vault-collection-options-menu
+          slot="title-suffix"
+          [collection]="menu.collection"
+          [organization]="menu.organization"
+          [showPin]="true"
+          [showDelete]="false"
+          triggerIcon="bwi-angle-down"
+          idPrefix="vault-v3"
+        />
+      }
+    </app-header>
+  </div>
+  <!-- Remounted per scope: the table reads its filters from the URL once, at mount. -->
+  <app-vault-list-table
+    *vaultRemountOn="filterScopeKey()"
+    class="tw-flex-1 tw-min-h-0"
+    [ciphers]="ciphers"
+    [folders]="folders()"
+    [collections]="scopedCollections"
+    [allCollections]="allCollections"
+    [scopedOrganizationId]="(selectedOrganization$ | async)?.id"
+    [organizations]="scopedOrganizations"
+    [orgRequiresDataOwnership]="(enforceOrgDataOwnershipPolicy$ | async) ?? false"
+    [loading]="refreshing || performingInitialLoad"
+    [canCreateCipher]="(canCreateCipher$ | async) ?? true"
+    [showAddCipherBtn]="(showAddCipherBtn$ | async) ?? true"
+    [scope]="vaultScope()"
+    [organizationName]="emptyVaultOrganizationName()"
+    [defaultCollectionId]="defaultCollectionId()"
+    [sharedFolderName]="emptySharedFolderName"
+    [folderName]="emptyFolderName()"
+    [hasMultipleVaults]="hasMultipleVaults()"
+    [myVaultItemCount]="myVaultItemCount()"
+    (onEvent)="onVaultItemsEvent($event)"
+    (onAddCipher)="addCipher($event)"
+    (onAddFolder)="addFolder()"
+    (onAddLoginToFolder)="addLoginToFolder($event)"
+    (onAddItemDialog)="openAddItemDialog()"
+    (onImport)="openImport()"
+  />
+  <bit-vault-batch-action />
+</div>

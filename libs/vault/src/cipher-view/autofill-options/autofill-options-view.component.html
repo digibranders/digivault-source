@@ -1,0 +1,54 @@
+<section class="tw-border-0 tw-border-b tw-border-solid tw-border-border-light tw-py-1">
+  <h2 class="tw-sr-only">{{ "autofillOptions" | i18n }}</h2>
+  <read-only-cipher-card>
+    @for (item of uris(); track $index) {
+      @if (item.desktopAppName != null) {
+        <bit-form-field data-testid="autofill-view-list">
+          <bit-label>
+            {{ "desktopApp" | i18n }}
+          </bit-label>
+          <input
+            readonly
+            bitInput
+            type="text"
+            [value]="item.desktopAppName"
+            aria-readonly="true"
+            data-testid="login-desktop-app"
+          />
+        </bit-form-field>
+      } @else {
+        <bit-form-field data-testid="autofill-view-list">
+          <bit-label>
+            {{ "website" | i18n }}
+          </bit-label>
+          <input
+            readonly
+            bitInput
+            type="text"
+            [value]="item.login.hostOrUri"
+            aria-readonly="true"
+            data-testid="login-website"
+          />
+          <button
+            bitIconButton="bwi-external-link"
+            bitSuffix
+            type="button"
+            (click)="openWebsite(item.login.launchUri)"
+            data-testid="launch-website"
+            [label]="('launch' | i18n) + ' ' + item.login.hostOrUri"
+          ></button>
+          <button
+            bitIconButton="bwi-clone"
+            bitSuffix
+            type="button"
+            [appCopyClick]="item.login.uri"
+            [valueLabel]="'website' | i18n"
+            showToast
+            [label]="'copyWebsite' | i18n"
+            data-testid="copy-website"
+          ></button>
+        </bit-form-field>
+      }
+    }
+  </read-only-cipher-card>
+</section>

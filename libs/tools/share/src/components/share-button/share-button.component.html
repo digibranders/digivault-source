@@ -1,0 +1,11 @@
+@if (canShare()) {
+  <button
+    type="button"
+    bitButton
+    buttonType="secondary"
+    startIcon="bwi-share-link"
+    (click)="share()"
+  >
+    {{ "shareVerb" | i18n }}
+  </button>
+}

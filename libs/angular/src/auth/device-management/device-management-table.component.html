@@ -1,0 +1,58 @@
+<bit-table-scroll [dataSource]="tableDataSource" [rowSize]="33">
+  <!-- Table Header -->
+  <ng-container header>
+    <th
+      *ngFor="let column of columnConfig"
+      [class]="column.headerClass"
+      bitCell
+      [bitSortable]="column.sortable ? column.name : ''"
+      [fn]="column.sortFn"
+      scope="col"
+      role="columnheader"
+    >
+      {{ column.title }}
+    </th>
+  </ng-container>
+
+  <!-- Table Rows -->
+  <ng-template bitRowDef let-device>
+    <!-- Column: Device Name -->
+    <td bitCell class="tw-flex tw-gap-2 tw-items-center">
+      <bit-icon [name]="device.icon"></bit-icon>
+
+      <div class="tw-flex tw-items-baseline tw-gap-2">
+        @if (device.pendingAuthRequest) {
+          <a bitLink href="#" appStopClick (click)="answerAuthRequest(device.pendingAuthRequest)">
+            {{ device.displayName }}
+          </a>
+          <span *ngIf="device.isTrusted" class="tw-text-xs tw-text-muted">
+            {{ "trusted" | i18n }}
+          </span>
+        } @else {
+          <span>{{ device.displayName }}</span>
+          <span *ngIf="device.isTrusted" class="tw-text-xs tw-text-muted">
+            {{ "trusted" | i18n }}
+          </span>
+        }
+      </div>
+    </td>
+
+    <!-- Column: Recently Active -->
+    <td bitCell>
+      <div class="tw-flex tw-gap-1">
+        <span *ngIf="device.isCurrentDevice" bitBadge variant="primary">
+          {{ "currentSession" | i18n }}
+        </span>
+        <span *ngIf="device.pendingAuthRequest" bitBadge variant="warning">
+          {{ "requestPending" | i18n }}
+        </span>
+        <span *ngIf="!device.isCurrentDevice && !device.pendingAuthRequest">
+          {{ device.recentlyActiveText }}
+        </span>
+      </div>
+    </td>
+
+    <!-- Column: First Login -->
+    <td bitCell>{{ device.firstLogin | date: "medium" }}</td>
+  </ng-template>
+</bit-table-scroll>

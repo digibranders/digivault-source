@@ -1,0 +1,108 @@
+<popup-page [collapseAboveScrollArea]="true" [hideOverflow]="showSkeletonsLoaders$ | async">
+  <popup-header slot="header" [pageTitle]="'vault' | i18n" titleHidden>
+    <app-vault-search
+      slot="search"
+      class="tw-min-w-0 tw-flex-1"
+      [itemCount]="(cipherCount$ | async) ?? 0"
+    ></app-vault-search>
+    @if (canCreateCipher$ | async) {
+      <app-vault-fab
+        slot="end"
+        [initialValues]="popupListFiltersValues()"
+        [organizations]="(organizations$ | async) ?? []"
+        [collections]="(collections$ | async) ?? []"
+      ></app-vault-fab>
+    }
+    <ng-container slot="end">
+      <app-pop-out></app-pop-out>
+      <app-current-account></app-current-account>
+    </ng-container>
+  </popup-header>
+
+  @if (!emptyVault()) {
+    <blocked-injection-banner slot="full-width-notice"></blocked-injection-banner>
+  }
+
+  @if (!emptyVault()) {
+    <fill-assist-active-banner slot="full-width-notice"></fill-assist-active-banner>
+  }
+
+  @if (!emptyVault()) {
+    <ng-container slot="full-width-notice">
+      <vault-at-risk-password-callout></vault-at-risk-password-callout>
+      <vault-organization-user-notifications></vault-organization-user-notifications>
+    </ng-container>
+  } @else {
+    <ng-container slot="full-width-notice">
+      <vault-organization-user-notifications></vault-organization-user-notifications>
+    </ng-container>
+  }
+
+  <!-- Outside the page's scroll area; it collapses alongside the title bar. -->
+  <ng-container slot="above-scroll-area">
+    @if (showPremiumSpotlight$ | async) {
+      <bit-callout
+        [title]="'unlockAdvancedSecurity' | i18n"
+        [icon]="null"
+        (dismiss)="dismissVaultNudgeSpotlight(NudgeType.PremiumUpgrade)"
+      >
+        {{ "unlockAdvancedSecurityDesc" | i18n }}
+        <button
+          slot="end"
+          bitButton
+          type="button"
+          buttonType="primary"
+          (click)="showPremiumDialog()"
+        >
+          {{ "explorePremium" | i18n }}
+        </button>
+      </bit-callout>
+    }
+    @if (emptyVault() && showEmptyVaultSpotlight$ | async) {
+      <bit-callout
+        [title]="'emptyVaultNudgeTitle' | i18n"
+        [icon]="null"
+        (dismiss)="dismissVaultNudgeSpotlight(NudgeType.EmptyVaultNudge)"
+      >
+        {{ "emptyVaultNudgeBody" | i18n }}
+        <button
+          slot="end"
+          bitButton
+          type="button"
+          buttonType="primary"
+          (click)="navigateToImport()"
+        >
+          {{ "emptyVaultNudgeButton" | i18n }}
+        </button>
+      </bit-callout>
+    }
+    @if (showHasItemsVaultSpotlight$ | async) {
+      <div class="tw-mb-4">
+        <bit-callout
+          [title]="'hasItemsVaultNudgeTitle' | i18n"
+          [icon]="null"
+          (dismiss)="dismissVaultNudgeSpotlight(NudgeType.HasVaultItems)"
+        >
+          <ul class="tw-pl-4 tw-text-main tw-mb-0" bitTypography="body2">
+            <li>{{ "hasItemsVaultNudgeBodyOne" | i18n }}</li>
+            <li>{{ "hasItemsVaultNudgeBodyTwo" | i18n }}</li>
+            <li>{{ "hasItemsVaultNudgeBodyThree" | i18n }}</li>
+          </ul>
+        </bit-callout>
+      </div>
+    }
+  </ng-container>
+
+  <!--
+    Always mounted — including the whole-account-empty case, which the table owns itself via
+    EmptyVaultComponent in its own empty slot (see vault-popup-list-table.component.html).
+    Staying mounted in the no-results/deactivated-org states also keeps the table's own search
+    input and filter chips clearable — unmounting would remove the only way to clear whatever
+    produced the state.
+  -->
+  <div class="tw-flex tw-flex-col tw-justify-center tw-h-full">
+    <app-vault-popup-list-table>
+      <app-vault-switcher [scope]="vaultScope()"></app-vault-switcher>
+    </app-vault-popup-list-table>
+  </div>
+</popup-page>

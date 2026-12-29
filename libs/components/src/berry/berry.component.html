@@ -1,0 +1,7 @@
+@if (pulsing()) {
+  <bit-pulse>
+    <span [class]="berryClasses()">{{ content() }}</span>
+  </bit-pulse>
+} @else if (type() === "status" || content()) {
+  {{ content() }}
+}

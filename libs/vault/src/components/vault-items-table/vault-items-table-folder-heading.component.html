@@ -1,0 +1,120 @@
+<div
+  bitHoverRevealContainer
+  class="tw-flex tw-h-full tw-items-center tw-border-0 tw-border-b tw-border-solid tw-border-border-light hover:tw-bg-bg-hover has-[:focus-visible]:tw-bg-bg-hover"
+  [class]="dropping() ? 'tw-bg-bg-brand-softer' : 'tw-bg-bg-secondary'"
+  (dragover)="onDragOver($event)"
+  (dragleave)="onDragLeave($event)"
+  (drop)="onDrop($event)"
+>
+  <!-- As wide as the rows' own checkbox cell, so the two line up. -->
+  <span class="tw-flex tw-w-10 tw-shrink-0 tw-items-center tw-ps-2">
+    @if (canSelect()) {
+      <input
+        bitCheckbox
+        type="checkbox"
+        [attr.aria-label]="'selectEverythingInFolder' | i18n: folder().name"
+        [checked]="allSelected()"
+        [indeterminate]="someSelected()"
+        (change)="toggleSelected()"
+      />
+    }
+  </span>
+
+  <button
+    type="button"
+    class="tw-m-0 tw-flex tw-h-full tw-min-w-0 tw-flex-1 tw-cursor-pointer tw-items-center tw-gap-2 tw-border-0 tw-bg-transparent tw-px-2 tw-py-0 tw-text-start tw-font-sans tw-text-sm tw-text-fg-heading focus-visible:tw-outline-none focus-visible:tw-ring-2 focus-visible:tw-ring-inset focus-visible:tw-ring-border-focus"
+    [attr.id]="pinned() ? null : 'vault-items-table_button_folder-' + folder().folderId"
+    [attr.aria-expanded]="folder().open"
+    (click)="openChange.emit(!folder().open)"
+    (keydown.arrowRight)="openChange.emit(true)"
+    (keydown.arrowLeft)="openChange.emit(false)"
+  >
+    <bit-icon
+      name="bwi-angle-right"
+      class="tw-shrink-0 tw-text-fg-body-subtle tw-transition-transform motion-reduce:tw-transition-none"
+      [class]="folder().open ? 'tw-rotate-90' : 'rtl:tw-rotate-180'"
+      [style.marginInlineStart.px]="indent()"
+    />
+    <bit-icon name="bwi-folder" class="tw-shrink-0 tw-text-fg-body-subtle" />
+    <span class="tw-truncate tw-font-semibold" [title]="folder().name">
+      @if (pinned() && folder().path.length > 0) {
+        <span class="tw-font-normal tw-text-fg-body-subtle"
+          >{{ folder().path.join(" / ") }} /
+        </span>
+      }
+      {{ folder().name }}
+    </span>
+    <span class="tw-shrink-0 tw-text-xs tw-tabular-nums tw-text-fg-body-subtle">{{
+      folder().items.length
+    }}</span>
+    @if (!folder().open) {
+      <span
+        class="tw-ms-2 tw-hidden tw-shrink-0 tw-items-center tw-gap-1.5 md:tw-flex"
+        aria-hidden="true"
+      >
+        @for (item of preview(); track item.id) {
+          <app-vault-icon [cipher]="item" [size]="16" />
+        }
+        @if (folder().items.length > preview().length) {
+          <span class="tw-text-xs tw-text-fg-body-subtle"
+            >+{{ folder().items.length - preview().length }}</span
+          >
+        }
+      </span>
+    }
+  </button>
+
+  @if (real()) {
+    <span class="tw-flex tw-shrink-0 tw-items-center tw-gap-1 tw-pe-3">
+      @if (canAdd()) {
+        <button
+          type="button"
+          bitHoverReveal
+          bitIconButton="bwi-plus"
+          size="small"
+          class="tw-hidden md:tw-block"
+          [label]="'addLoginToFolder' | i18n: folder().name"
+          (click)="add.emit()"
+        ></button>
+      }
+      <button
+        type="button"
+        bitIconButton="bwi-ellipsis-v"
+        size="small"
+        [label]="'optionsForItem' | i18n: folder().name"
+        [bitMenuTriggerFor]="folderMenu"
+      ></button>
+    </span>
+    <bit-menu #folderMenu>
+      @if (canAdd()) {
+        <button type="button" bitMenuItem (click)="add.emit()">
+          <bit-icon fixedWidth name="bwi-plus" slot="start" />
+          {{ "addLoginHere" | i18n }}
+        </button>
+      }
+      <button type="button" bitMenuItem (click)="addFolderInside()">
+        <bit-icon fixedWidth name="bwi-folder" slot="start" />
+        {{ "newFolderInside" | i18n }}
+      </button>
+      <button type="button" bitMenuItem (click)="edit()">
+        <bit-icon fixedWidth name="bwi-pencil-square" slot="start" />
+        {{ "editFolder" | i18n }}
+      </button>
+      @if (folder().inner.length > 0) {
+        <button type="button" bitMenuItem (click)="innerOpenChange.emit(true)">
+          <bit-icon fixedWidth name="bwi-angle-down" slot="start" />
+          {{ "openAllInside" | i18n }}
+        </button>
+        <button type="button" bitMenuItem (click)="innerOpenChange.emit(false)">
+          <bit-icon fixedWidth name="bwi-angle-up" slot="start" />
+          {{ "closeAllInside" | i18n }}
+        </button>
+      }
+      <bit-menu-divider />
+      <button type="button" bitMenuItem variant="danger" (click)="delete()">
+        <bit-icon fixedWidth name="bwi-trash" slot="start" />
+        {{ "deleteFolder" | i18n }}
+      </button>
+    </bit-menu>
+  }
+</div>

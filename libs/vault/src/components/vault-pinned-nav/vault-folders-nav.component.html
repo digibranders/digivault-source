@@ -1,0 +1,34 @@
+@if (nodes().length > 0) {
+  <bit-nav-group
+    [icon]="icon()"
+    [text]="label() | i18n"
+    [route]="listRoute()"
+    [queryParamsHandling]="listQueryParamsHandling()"
+    [open]="nodes().length <= maxOpen"
+    [disableToggleOnClick]="shared()"
+    [hideActiveStyles]="hideActiveStyles()"
+    [forceActiveStyles]="shared() && listInView()"
+    [ariaCurrentWhenActive]="listInView() ? 'page' : undefined"
+  >
+    <!-- A top-level group's row only opens and closes it, so the list needs an entry of its own. -->
+    @if (!shared()) {
+      <bit-nav-item
+        icon="bwi-list-alt"
+        [text]="'allFolders' | i18n"
+        [route]="listRoute()"
+        [routerLinkActiveOptions]="exactPath"
+      ></bit-nav-item>
+    }
+    @for (node of nodes(); track node.id) {
+      <vault-folder-nav-node [node]="node" [organization]="organization()" />
+    }
+  </bit-nav-group>
+} @else {
+  <bit-nav-item
+    [icon]="icon()"
+    [text]="label() | i18n"
+    [route]="listRoute()"
+    [queryParamsHandling]="listQueryParamsHandling()"
+    [hideActiveStyles]="hideActiveStyles()"
+  ></bit-nav-item>
+}

@@ -1,0 +1,26 @@
+<section class="tw-py-1">
+  <h2 class="tw-sr-only">{{ "itemHistory" | i18n }}</h2>
+  <dl class="tw-mb-0">
+    @for (row of historyRows; track row.labelKey) {
+      <div class="tw-flex tw-min-h-8 tw-items-center tw-gap-2 tw-px-2">
+        <dt class="tw-w-28 tw-shrink-0 tw-text-xs tw-font-normal tw-text-fg-body-subtle">
+          {{ row.labelKey | i18n }}
+        </dt>
+        <dd class="tw-mb-0 tw-text-sm">{{ row.date | date: "medium" }}</dd>
+      </div>
+    }
+  </dl>
+  @if (cipher.hasPasswordHistory) {
+    <button
+      bitButton
+      buttonType="secondary"
+      size="small"
+      startIcon="bwi-clock"
+      type="button"
+      class="tw-ms-2 tw-mt-1"
+      (click)="viewPasswordHistory()"
+    >
+      {{ "passwordHistory" | i18n }}
+    </button>
+  }
+</section>

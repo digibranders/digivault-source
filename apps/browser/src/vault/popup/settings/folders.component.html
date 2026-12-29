@@ -1,0 +1,42 @@
+<popup-page>
+  <popup-header slot="header" [pageTitle]="'myFolders' | i18n" showBackButton>
+    <ng-container slot="end">
+      <button
+        type="button"
+        bitIconButton="bwi-plus"
+        size="small"
+        buttonType="side-nav"
+        id="folders_button_new-folder"
+        [label]="'newFolder' | i18n"
+        (click)="openAddEditFolderDialog()"
+      ></button>
+      <app-pop-out></app-pop-out>
+    </ng-container>
+  </popup-header>
+
+  @if (folders$ | async; as folders) {
+    @if (folders.length) {
+      <bit-item-group>
+        @for (folder of folders; track folder.id) {
+          <bit-item>
+            <button
+              type="button"
+              bit-item-content
+              (click)="openAddEditFolderDialog(folder)"
+              [title]="'editFolderWithName' | i18n: folder.name"
+              data-testid="edit-folder-button"
+            >
+              <p>{{ folder.name }}</p>
+              <bit-icon slot="end" name="bwi-pencil-square" aria-hidden="true" />
+            </button>
+          </bit-item>
+        }
+      </bit-item-group>
+    } @else {
+      <bit-status-lockup class="tw-h-full tw-flex tw-items-center">
+        <ng-container slot="title">{{ "youHaveNoFoldersV2" | i18n }}</ng-container>
+        <ng-container slot="description">{{ "emptyFoldersDescriptionV2" | i18n }}</ng-container>
+      </bit-status-lockup>
+    }
+  }
+</popup-page>

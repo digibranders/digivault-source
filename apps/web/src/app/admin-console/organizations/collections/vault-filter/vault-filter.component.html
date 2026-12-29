@@ -1,0 +1,27 @@
+<div data-testid="filters">
+  @if (!isLoaded()) {
+    <div class="tw-text-center tw-p-5">
+      <i class="bwi bwi-spinner bwi-spin" aria-hidden="true"></i>
+    </div>
+  } @else {
+    <bit-search
+      id="search"
+      class="tw-mb-2 tw-block"
+      placeholder="{{ searchPlaceholder | i18n }}"
+      [ngModel]="searchText()"
+      (ngModelChange)="searchText.set($event)"
+      autocomplete="off"
+      appAutofocus
+    />
+    @for (f of filtersList(); track f) {
+      <div class="filter">
+        <app-filter-section
+          [activeFilter]="activeFilter()"
+          [section]="f"
+          [isCollectionFilter]="f === filters()?.collectionFilter"
+        >
+        </app-filter-section>
+      </div>
+    }
+  }
+</div>

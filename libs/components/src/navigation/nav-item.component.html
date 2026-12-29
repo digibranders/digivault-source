@@ -1,0 +1,127 @@
+@let open = sideNavService.open();
+@let interactiveElClass =
+  "tw-size-full tw-px-0 tw-block tw-truncate tw-border-none !tw-text-fg-nav tw-text-start hover:tw-no-underline focus:tw-outline-none [&_i]:tw-leading-[1.25rem]";
+
+<!-- Declared before `startSlot` so an icon tile is matched as a tile, never as generic start content. -->
+<ng-template #iconTileSlot><ng-content select="bit-icon-tile"></ng-content></ng-template>
+<ng-template #startSlot><ng-content select="[slot=start]"></ng-content></ng-template>
+<ng-template #endSlot><ng-content select="[slot=end]"></ng-content></ng-template>
+
+<div class="tw-cursor-pointer">
+  @if (open || icon() || hasStartIconTile()) {
+    <div
+      class="tw-relative tw-rounded-md tw-text-sm tw-bg-bg-nav hover:tw-bg-bg-nav-hover"
+      [class]="fvwStyles()"
+      [class.tw-max-w-8]="!open"
+      [class.tw-mx-auto]="!open"
+      [style]="showActiveStyles() ? '--color-nav-bg-brand: var(--color-nav-bg-brand-soft);' : ''"
+      data-testid="nav-item-container"
+      data-spotlight-target
+    >
+      @if (showActiveStyles()) {
+        <span
+          aria-hidden="true"
+          class="tw-absolute tw-inset-y-1.5 tw-z-10 tw-w-0.5 tw-rounded-full tw-bg-spark"
+          [class]="open ? '-tw-start-2' : '-tw-start-1.5'"
+        ></span>
+      }
+      <div class="tw-relative tw-flex tw-items-center tw-h-full">
+        <!-- Non-tile leading content (e.g. a collapse toggle); a tile renders inside the interactive element instead.
+             This slot always supplies the row's leading space, so the content adds none of its own while open.
+             Reserving its full width keeps leaf rows aligned with sibling groups' toggles. -->
+        @if (open) {
+          <div
+            class="tw-shrink-0"
+            [class]="reserveStartSlot() ? 'tw-w-7 tw-flex' : 'tw-ps-1.5'"
+            [style.margin-inline-start]="nestedIndent()"
+          >
+            <ng-container *ngTemplateOutlet="startSlot"></ng-container>
+          </div>
+        }
+        @if (route()) {
+          <!-- The `data-fvw` attribute passes focus to `this.focusVisibleWithin` -->
+          <a
+            [class]="interactiveElClass"
+            data-fvw
+            [routerLink]="route()"
+            [relativeTo]="relativeTo()"
+            [queryParamsHandling]="queryParamsHandling()"
+            [attr.aria-label]="ariaLabel() || text()"
+            [attr.aria-expanded]="ariaExpanded()"
+            [attr.aria-controls]="ariaControls()"
+            routerLinkActive
+            [routerLinkActiveOptions]="routerLinkActiveOptions()"
+            [ariaCurrentWhenActive]="ariaCurrentWhenActive()"
+            (isActiveChange)="setIsActive($event)"
+            (click)="mainContentClicked.emit()"
+            [state]="{
+              focusAfterNav: focusAfterNavTarget(),
+            }"
+            [bitTooltip]="open ? '' : text()"
+            tooltipPosition="right-center"
+            data-testid="nav-item-interactive"
+          >
+            <ng-container *ngTemplateOutlet="anchorAndButtonContent"></ng-container>
+          </a>
+        } @else {
+          <button
+            type="button"
+            [class]="interactiveElClass"
+            data-fvw
+            [attr.aria-expanded]="ariaExpanded()"
+            [attr.aria-controls]="ariaControls()"
+            [attr.aria-current]="ariaCurrentValue()"
+            [attr.aria-label]="ariaLabel() || text()"
+            (click)="mainContentClicked.emit()"
+            [bitTooltip]="open ? '' : text()"
+            tooltipPosition="right-center"
+            data-testid="nav-item-interactive"
+          >
+            <ng-container *ngTemplateOutlet="anchorAndButtonContent"></ng-container>
+          </button>
+        }
+
+        @if (open) {
+          <div
+            class="tw-flex tw-items-center tw-pe-1.5 tw-gap-1 empty:tw-hidden tw-self-stretch"
+            (click)="onEndSlotClick($event)"
+          >
+            <ng-container *ngTemplateOutlet="endSlot"></ng-container>
+          </div>
+        }
+      </div>
+    </div>
+  }
+</div>
+
+<!-- Main content of `NavItem` -->
+<ng-template #anchorAndButtonContent>
+  <!-- Native title covers the truncated label when open; collapsed, `bitTooltip` owns it and a
+       lingering title would show a second, unthemed tooltip behind ours. -->
+  <div
+    [attr.title]="open ? text() : null"
+    class="tw-py-1 tw-pe-1.5 tw-flex tw-items-center tw-h-full"
+    [class.tw-ps-1.5]="!open"
+    [class.tw-gap-1]="hasStartIconTile()"
+    [class.tw-text-center]="!open"
+    [class.tw-justify-center]="!open"
+    [class.tw-font-normal]="!showActiveStyles()"
+    [class.tw-font-semibold]="showActiveStyles()"
+  >
+    <!-- Leading icon tile: inside the interactive element and, when collapsed, the sole rail glyph -->
+    <ng-container *ngTemplateOutlet="iconTileSlot"></ng-container>
+    @if (icon() && !hasStartIconTile()) {
+      <div class="tw-size-5 tw-shrink-0 tw-flex tw-items-center tw-justify-center">
+        <bit-icon
+          class="!tw-m-0 tw-text-base tw-shrink-0"
+          [name]="icon()"
+          [attr.aria-hidden]="open"
+          [attr.aria-label]="text()"
+        ></bit-icon>
+      </div>
+    }
+    @if (open) {
+      <span class="tw-truncate tw-ps-1.5">{{ text() }}</span>
+    }
+  </div>
+</ng-template>

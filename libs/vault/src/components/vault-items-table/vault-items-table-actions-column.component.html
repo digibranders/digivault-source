@@ -1,0 +1,25 @@
+<bit-column [width]="columnWidth()">
+  <bit-header-cell>
+    <span class="tw-sr-only">{{ "options" | i18n }}</span>
+  </bit-header-cell>
+
+  <bit-cell *bitCellLoading>
+    <div class="tw-flex tw-justify-end">
+      <bit-skeleton-text class="tw-w-6" />
+    </div>
+  </bit-cell>
+
+  <bit-cell *bitCellDef="table().columns.actions; let row">
+    <!--
+      Everything sits in the `end` slot so it is pushed hard right by the cell's flex-grow
+      middle element. That keeps the overflow trigger at an identical position on every row
+      while the revealed quick actions grow leftward inside this column's own track.
+    -->
+    <vault-items-table-item-actions
+      slot="end"
+      [cipher]="row"
+      [rowActions]="rowActions()"
+      [copyPresentation]="copyPresentation()"
+    />
+  </bit-cell>
+</bit-column>

@@ -1,0 +1,36 @@
+@if (badgeComponent) {
+  <div class="tw-px-2 tw-py-1">
+    <ng-container
+      *ngComponentOutlet="
+        badgeComponent;
+        inputs: {
+          cipher: cipher(),
+          isAdminConsole: isAdminConsole(),
+        }
+      "
+    />
+  </div>
+}
+@if (rows().length) {
+  <section class="tw-border-0 tw-border-b tw-border-solid tw-border-border-light tw-py-1">
+    <h2 class="tw-sr-only">{{ "itemDetails" | i18n }}</h2>
+    <dl class="tw-mb-0">
+      @for (row of rows(); track row.labelKey) {
+        <div
+          class="tw-flex tw-min-h-8 tw-items-center tw-gap-2 tw-px-2"
+          data-testid="item-details-row"
+        >
+          <dt class="tw-w-28 tw-shrink-0 tw-text-xs tw-font-normal tw-text-fg-body-subtle">
+            {{ row.labelKey | i18n }}
+          </dt>
+          <dd
+            class="tw-mb-0 tw-min-w-0 tw-break-words tw-py-1 tw-text-sm"
+            [class.tw-text-fg-body-subtle]="!row.value"
+          >
+            {{ row.value ?? (row.emptyKey | i18n) }}
+          </dd>
+        </div>
+      }
+    </dl>
+  </section>
+}

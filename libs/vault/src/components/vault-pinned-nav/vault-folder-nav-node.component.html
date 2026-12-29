@@ -1,0 +1,55 @@
+@let icon = node().collection ? "bwi-shared-folder" : "bwi-folder";
+
+@if (node().children.length > 0) {
+  <!-- The row navigates; only the chevron toggles the folders beneath it. -->
+  <bit-nav-group
+    bitHoverRevealContainer
+    [icon]="icon"
+    [text]="node().name"
+    [route]="node().route"
+    [disableToggleOnClick]="true"
+    [forceActiveStyles]="active()"
+  >
+    <ng-container slot="end" *ngTemplateOutlet="end" />
+    @for (child of node().children; track child.id) {
+      <vault-folder-nav-node [node]="child" [organization]="organization()" />
+    }
+  </bit-nav-group>
+} @else {
+  <bit-nav-item bitHoverRevealContainer [icon]="icon" [text]="node().name" [route]="node().route">
+    <ng-container slot="end" *ngTemplateOutlet="end" />
+  </bit-nav-item>
+}
+
+<!-- The count and the options share one place: pointing at the row swaps one for the other. -->
+<ng-template #end>
+  <div
+    class="tw-grid tw-items-center tw-justify-items-end [&>*]:tw-col-start-1 [&>*]:tw-row-start-1"
+  >
+    @if (node().itemCount; as count) {
+      <span
+        class="tw-text-xs tw-tabular-nums tw-text-fg-nav-heading"
+        [class]="
+          node().collection
+            ? 'tw-opacity-[calc(1_-_var(--bit-hover-reveal,0))] tw-transition-opacity'
+            : ''
+        "
+        data-testid="folder-item-count"
+        >{{ count }}</span
+      >
+    }
+    @if (node().collection; as collection) {
+      <div bitHoverReveal>
+        <vault-collection-options-menu
+          idPrefix="vault-pinned-nav"
+          triggerIcon="bwi-ellipsis-h"
+          triggerButtonType="side-nav"
+          triggerSize="xsmall"
+          [collection]="collection"
+          [organization]="organization()"
+          [showPin]="true"
+        />
+      </div>
+    }
+  </div>
+</ng-template>

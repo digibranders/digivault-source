@@ -1,0 +1,92 @@
+import { CommonModule } from "@angular/common";
+import { Component, computed, inject, OnInit } from "@angular/core";
+import { toSignal } from "@angular/core/rxjs-interop";
+import { RouterModule } from "@angular/router";
+import { map, Observable, switchMap } from "rxjs";
+
+import { PasswordManagerLogo } from "@bitwarden/assets/svg";
+import {
+  canAccessEmergencyAccess,
+  singleOrganizationPolicyApplies$,
+} from "@bitwarden/common/admin-console/abstractions/organization/organization.service.abstraction";
+import { PolicyService } from "@bitwarden/common/admin-console/abstractions/policy/policy.service.abstraction";
+import { AccountService } from "@bitwarden/common/auth/abstractions/account.service";
+import { getUserId } from "@bitwarden/common/auth/services/account.service";
+import { SyncService } from "@bitwarden/common/platform/sync";
+import { PopoverModule, SvgModule } from "@bitwarden/components";
+import { SendPolicyService } from "@bitwarden/send-ui";
+import { I18nPipe } from "@bitwarden/ui-common";
+import {
+  BULK_DELETE_DIALOG,
+  COLLECTION_DIALOG,
+  VaultManageNavComponent,
+  VaultNavSectionComponent,
+  CoachmarkComponent,
+  CoachmarkService,
+} from "@bitwarden/vault";
+import { BulkDeleteDialogWebAdapter } from "@bitwarden/web-vault/app/vault/individual-vault/bulk-action-dialogs/bulk-delete-dialog-web.adapter";
+import { CollectionWebDialogAdapter } from "@bitwarden/web-vault/app/vault/individual-vault/shared-folders/collection-web-dialog.adapter";
+
+import { BillingFreeFamiliesNavItemComponent } from "../billing/shared/billing-free-families-nav-item.component";
+import { PamUserNavSlotComponent } from "../pam/user-nav-slot/pam-user-nav-slot.component";
+
+import { WebLayoutModule } from "./web-layout.module";
+
+// FIXME(https://bitwarden.atlassian.net/browse/CL-764): Migrate to OnPush once routed pages no longer rely on Default CD
+// eslint-disable-next-line @angular-eslint/prefer-on-push-component-change-detection
+@Component({
+  selector: "app-user-layout",
+  templateUrl: "user-layout.component.html",
+  imports: [
+    CommonModule,
+    RouterModule,
+    I18nPipe,
+    WebLayoutModule,
+    SvgModule,
+    VaultManageNavComponent,
+    VaultNavSectionComponent,
+    BillingFreeFamiliesNavItemComponent,
+    PamUserNavSlotComponent,
+    PopoverModule,
+    CoachmarkComponent,
+  ],
+  providers: [
+    { provide: COLLECTION_DIALOG, useClass: CollectionWebDialogAdapter },
+    { provide: BULK_DELETE_DIALOG, useClass: BulkDeleteDialogWebAdapter },
+  ],
+})
+export class UserLayoutComponent implements OnInit {
+  private readonly syncService = inject(SyncService);
+  private readonly accountService = inject(AccountService);
+  private readonly policyService = inject(PolicyService);
+  private readonly sendPolicyService = inject(SendPolicyService);
+
+  protected readonly logo = PasswordManagerLogo;
+  protected readonly showEmergencyAccess = toSignal(
+    this.accountService.activeAccount$.pipe(
+      getUserId,
+      switchMap((userId) => canAccessEmergencyAccess(userId, this.policyService)),
+    ),
+  );
+  protected readonly sendEnabled$: Observable<boolean> = this.sendPolicyService.disableSend$.pipe(
+    map((disableSend) => !disableSend),
+  );
+
+  protected readonly coachmarkService = inject(CoachmarkService);
+  protected readonly singleOrgPolicyApplies = toSignal(
+    this.accountService.activeAccount$.pipe(
+      getUserId,
+      switchMap((userId) => singleOrganizationPolicyApplies$(userId, this.policyService)),
+    ),
+    { initialValue: true },
+  );
+
+  protected readonly reportsCoachmarkOpen = computed(
+    () => this.coachmarkService.activeStepId() === "monitorSecurity",
+  );
+
+  async ngOnInit() {
+    document.body.classList.remove("layout_frontend");
+    await this.syncService.fullSync(false);
+  }
+}

@@ -1,0 +1,7 @@
+@if (nodes().length > 0) {
+  <bit-nav-section [label]="'pinned' | i18n" icon="bwi-pin">
+    @for (node of nodes(); track node.id) {
+      <vault-folder-nav-node [node]="node" [organization]="organization()" />
+    }
+  </bit-nav-section>
+}

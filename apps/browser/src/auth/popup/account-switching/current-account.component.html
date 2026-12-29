@@ -1,0 +1,34 @@
+<div>
+  <button
+    *ngIf="currentAccount$ | async as currentAccount; else defaultButton"
+    type="button"
+    class="tw-rounded-full tw-border-0 tw-bg-transparent tw-p-0 hover:tw-ring-1 hover:tw-ring-fg-nav focus-visible:tw-outline-none focus-visible:tw-ring-2 focus-visible:tw-ring-border-nav-focus"
+    (click)="currentAccountClicked()"
+    data-testid="current-account-button"
+  >
+    <span class="tw-sr-only"> {{ "bitwardenAccount" | i18n }} {{ currentAccount.email }}</span>
+    <bit-avatar
+      [id]="currentAccount.id"
+      [text]="currentAccount.name"
+      [color]="currentAccount.avatarColor"
+      size="sm"
+      aria-hidden="true"
+    ></bit-avatar>
+  </button>
+  <ng-template #defaultButton>
+    <button
+      type="button"
+      routerLink="/account-switcher"
+      class="tw-rounded-full tw-border-0 tw-bg-transparent tw-p-0 hover:tw-ring-1 hover:tw-ring-fg-nav focus-visible:tw-outline-none focus-visible:tw-ring-2 focus-visible:tw-ring-border-nav-focus"
+    >
+      <span class="tw-sr-only">{{ "switchAccounts" | i18n }}</span>
+      <bit-avatar
+        [text]="'&hellip;'"
+        color="brand"
+        size="sm"
+        aria-hidden="true"
+        class="[&>img]:tw-block"
+      ></bit-avatar>
+    </button>
+  </ng-template>
+</div>

@@ -1,0 +1,11 @@
+<div class="tw-px-8 tw-pb-4">
+  <app-header> </app-header>
+
+  <!-- The V2 table component handles filtering, sorting, and the empty state itself
+   so the intermediate send-list component is no longer required -->
+  <tools-send-table-v2
+    [sends]="allSends()"
+    (editSend)="onEditSend($event)"
+    (addSend)="addSend($event)"
+  />
+</div>

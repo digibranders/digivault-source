@@ -1,0 +1,67 @@
+@import "./toast.tokens.css";
+
+/*
+ * Chrome 152+ bug workaround: don't import "ngx-toastr/toastr" until Chrome fixes it.
+ *
+ * Its width-range media queries make scrolling in the extension popup janky. Chrome now remeasures
+ * auto-sized popups on every layout change, the queries flip each time, and every scroll frame pays
+ * for a full style and layout recalc. So we copy only the ngx-toastr rules our toasts rely on.
+ * https://github.com/willmartian/chrome-popup-autosize-scroll-repro
+ */
+.toast-container {
+  pointer-events: none;
+  position: fixed;
+  z-index: 999999;
+}
+
+.toast-container * {
+  box-sizing: border-box;
+}
+
+/* The corners hold the buttons people copy from, so a message sits clear of them. */
+.toast-container.toast-bottom-center {
+  bottom: 16px;
+  inset-inline: 0;
+}
+
+.toast-container.toast-top-full-width,
+.toast-container.toast-bottom-full-width {
+  right: 0;
+  width: 100%;
+}
+
+.toast-container.toast-bottom-full-width {
+  bottom: 0;
+}
+
+/* Override all default styles from `ngx-toaster` */
+.toast-container .ngx-toastr {
+  all: unset;
+  display: block;
+  width: fit-content;
+  max-width: var(--bit-toast-width);
+  margin-inline-start: auto;
+
+  /* Needed to make hover states work in Electron, since the toast appears in the draggable region. */
+  -webkit-app-region: no-drag;
+}
+
+.toast-container.toast-bottom-center .ngx-toastr {
+  margin-inline: auto;
+}
+
+.toast-container.toast-top-full-width .ngx-toastr {
+  max-width: 96%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.toast-container.toast-bottom-full-width .ngx-toastr {
+  max-width: var(--bit-toast-width-full);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.toast-container.toast-top-full-width {
+  top: var(--bit-toast-top);
+}

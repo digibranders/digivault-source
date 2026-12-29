@@ -1,0 +1,84 @@
+<!--
+  In view mode every field is read-only, so its container has no hover background and no
+  interactive border to animate. Suppressing the colour transition keeps a field that renders
+  before it knows it is read-only from fading its outline away, which reads as a flicker when the
+  drawer swaps between Sends. Scoped here rather than in the component library so interactive
+  fields elsewhere keep their transition.
+-->
+<form
+  [id]="formId()"
+  [formGroup]="sendFormService.sendForm()"
+  [bitSubmit]="submit"
+  [class]="editing() ? '' : '[&_[bitfieldcontainer]]:!tw-transition-none'"
+>
+  @if (!loading()) {
+    @let isItemTypeSend = sendFormService.sendFormConfig.sendType === SendType.Item;
+    @if (isItemTypeSend) {
+      @if (itemSendItemDeleted | async) {
+        <bit-callout type="info" [title]="'itemSendDeletedItemCalloutTitle' | i18n">
+          {{ "itemSendDeletedItemCalloutBody" | i18n }}
+        </bit-callout>
+      }
+      <p
+        class="tw-mb-0 tw-break-words tw-px-2 tw-py-1 tw-font-medium tw-text-fg-heading"
+        data-testid="item-name"
+      >
+        {{ itemViews().cipher.name }}
+      </p>
+      <app-item-details-v2
+        [cipher]="itemViews().cipher"
+        [folder]="itemViews().folder"
+        [organization]="itemViews().organization"
+        [collections]="itemViews().collections"
+      />
+      <div class="tw-mt-3 tw-flex tw-gap-2">
+        @if (!sendDisabled() && !(itemSendItemDeleted | async)) {
+          <button
+            bitButton
+            buttonType="primary"
+            type="button"
+            startIcon="bwi-clone"
+            [appCopyClick]="sendLink()"
+            showToast
+            [valueLabel]="'sendLink' | i18n"
+          >
+            {{ "copyShareLink" | i18n }}
+          </button>
+        }
+        @if (!(itemSendItemDeleted | async)) {
+          <button bitButton buttonType="secondary" type="button" (click)="goToItem()">
+            {{ "viewItem" | i18n }}
+          </button>
+        }
+      </div>
+    }
+    @if (!sendDisabled() && !editing() && !isItemTypeSend) {
+      <bit-card>
+        <div bitTypography="h4">{{ "sendLink" | i18n }}</div>
+        <div
+          class="tw-text-muted tw-mt-2 tw-mb-4 tw-truncate"
+          bitTypography="body2"
+          aria-hidden="true"
+        >
+          {{ sendLink() }}
+        </div>
+        <button
+          class="tw-w-full"
+          bitButton
+          type="button"
+          showToast
+          buttonType="primary"
+          startIcon="bwi-clone"
+          [appCopyClick]="sendLink()"
+          [valueLabel]="'sendLink' | i18n"
+        >
+          {{ "copy" | i18n }}
+        </button>
+      </bit-card>
+    }
+    <tools-send-details
+      [editing]="editing()"
+      (openPasswordGenerator)="openPasswordGenerator.emit()"
+    ></tools-send-details>
+  }
+</form>

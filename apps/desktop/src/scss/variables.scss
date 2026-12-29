@@ -1,0 +1,182 @@
+﻿$dark-icon-themes: "theme_dark";
+
+$font-family-sans-serif: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+$font-family-monospace: Menlo, Monaco, Consolas, "Courier New", monospace;
+$font-size-base: 14px;
+$font-size-large: 18px;
+$font-size-small: 12px;
+$text-color: #1b1a17;
+$border-color: #f2f0ea;
+$border-color-dark: #e5e2d9;
+$list-item-hover: #faf9f6;
+$list-icon-color: #938e80;
+$border-radius: 3px;
+$line-height-base: 1.42857143;
+
+$gray: #4d493f;
+$gray-light: #6f6a5e;
+$text-muted: $gray-light;
+
+$brand-primary: #292929;
+$brand-danger: #cb263a;
+$brand-success: #0c8018;
+$brand-info: #6f6a5e;
+$brand-warning: #8e4000;
+$brand-primary-accent: #1d1d1c;
+
+$background-color: white;
+$background-color-alt: #faf9f6;
+$background-color-alt2: #faf9f6; // Ensure the `window.main.ts` is updated with this value
+
+$box-background-color: $background-color;
+$box-background-hover-color: $list-item-hover;
+$box-border-color: $border-color;
+$border-color-alt: #cfcbbe;
+
+$button-border-color: darken($border-color-dark, 12%);
+$button-background-color: white;
+$button-color: lighten($text-color, 40%);
+$button-color-primary: darken($brand-primary, 8%);
+$button-color-danger: darken($brand-danger, 10%);
+
+$code-color: #c01176;
+$code-color-dark: #f08dc7;
+$code-color-nord: #dbb1d5;
+
+$themes: (
+  light: (
+    textColor: $text-color,
+    borderColor: $border-color-dark,
+    backgroundColor: $background-color,
+    borderColorAlt: $border-color-alt,
+    backgroundColorAlt: $background-color-alt,
+    // Ensure the `window.main.ts` is updated with this value
+    backgroundColorAlt2: $background-color-alt2,
+    boxBackgroundColor: $box-background-color,
+    boxBackgroundHoverColor: $box-background-hover-color,
+    boxBorderColor: $box-border-color,
+    headerBackgroundColor: var(--color-nav-bg-brand),
+    headerBorderColor: var(--color-nav-bg-primary-strong),
+    headerInputBackgroundColor: darken($brand-primary, 20%),
+    headerInputBackgroundFocusColor: darken($brand-primary, 25%),
+    headerInputColor: #ffffff,
+    headerInputPlaceholderColor: lighten($brand-primary, 35%),
+    listItemBackgroundColor: $background-color,
+    listItemBackgroundHoverColor: $list-item-hover,
+    listItemBorderColor: $border-color,
+    disabledIconColor: $list-icon-color,
+    headingColor: $gray-light,
+    headingButtonColor: lighten($gray-light, 30%),
+    headingButtonHoverColor: $gray-light,
+    labelColor: $gray-light,
+    mutedColor: $text-muted,
+    totpStrokeColor: $brand-primary,
+    boxRowButtonColor: $brand-primary,
+    boxRowButtonHoverColor: darken($brand-primary, 10%),
+    inputBorderColor: darken($border-color-dark, 7%),
+    inputBackgroundColor: #ffffff,
+    inputPlaceholderColor: lighten($gray-light, 35%),
+    buttonBackgroundColor: $button-background-color,
+    buttonBorderColor: $button-border-color,
+    buttonColor: $button-color,
+    buttonPrimaryColor: $button-color-primary,
+    buttonDangerColor: $button-color-danger,
+    primaryColor: $brand-primary,
+    primaryAccentColor: $brand-primary-accent,
+    dangerColor: $brand-danger,
+    successColor: $brand-success,
+    infoColor: $brand-info,
+    warningColor: $brand-warning,
+    logoSuffix: "dark",
+    passwordNumberColor: #007fde,
+    passwordSpecialColor: #c40800,
+    passwordCountText: #212529,
+    calloutBorderColor: $border-color-dark,
+    calloutBackgroundColor: $background-color,
+    toastTextColor: #ffffff,
+    accountSwitcherBackgroundColor: $background-color,
+    accountSwitcherTextColor: #ffffff,
+    svgSuffix: "-light.svg",
+    hrColor: #f2f0ea,
+    codeColor: $code-color,
+  ),
+  dark: (
+    textColor: #ffffff,
+    borderColor: #0f0e0c,
+    backgroundColor: #1b1a17,
+    borderColorAlt: #6f6a5e,
+    backgroundColorAlt: #282622,
+    // Ensure the `window.main.ts` is updated with this value
+    backgroundColorAlt2: #0f0e0c,
+    boxBackgroundColor: #282622,
+    boxBackgroundHoverColor: #38352e,
+    boxBorderColor: #4d493f,
+    headerBackgroundColor: var(--color-nav-bg-brand),
+    headerBorderColor: var(--color-nav-bg-primary-strong),
+    headerInputBackgroundColor: #38352e,
+    headerInputBackgroundFocusColor: #4d493f,
+    headerInputColor: #ffffff,
+    headerInputPlaceholderColor: #cfcbbe,
+    listItemBackgroundColor: #1b1a17,
+    listItemBackgroundHoverColor: #282622,
+    listItemBorderColor: #4d493f,
+    disabledIconColor: #6f6a5e,
+    headingColor: #cfcbbe,
+    headingButtonColor: #cfcbbe,
+    headingButtonHoverColor: #ffffff,
+    labelColor: #cfcbbe,
+    mutedColor: #cfcbbe,
+    totpStrokeColor: #4d493f,
+    boxRowButtonColor: #cfcbbe,
+    boxRowButtonHoverColor: #ffffff,
+    inputBorderColor: #4d493f,
+    inputBackgroundColor: #282622,
+    inputPlaceholderColor: #cfcbbe,
+    buttonBackgroundColor: #282622,
+    buttonBorderColor: #4d493f,
+    buttonColor: #cfcbbe,
+    buttonPrimaryColor: #f1ecdf,
+    buttonDangerColor: #ff8d85,
+    primaryColor: #f1ecdf,
+    primaryAccentColor: #f1ecdf,
+    dangerColor: #ff8d85,
+    successColor: #52e07c,
+    infoColor: #938e80,
+    warningColor: #ffeb66,
+    logoSuffix: "white",
+    passwordNumberColor: #f1ecdf,
+    passwordSpecialColor: #ff8d85,
+    passwordCountText: #ffffff,
+    calloutBorderColor: #4d493f,
+    calloutBackgroundColor: #38352e,
+    toastTextColor: #1b1a17,
+    accountSwitcherBackgroundColor: #282622,
+    accountSwitcherTextColor: #ffffff,
+    svgSuffix: "-dark.svg",
+    hrColor: #cfcbbe,
+    codeColor: $code-color-dark,
+  ),
+);
+
+@mixin themify($themes: $themes) {
+  @each $theme, $map in $themes {
+    html.theme_#{$theme} & {
+      $theme-map: () !global;
+      @each $key, $submap in $map {
+        $value: map-get(map-get($themes, $theme), "#{$key}");
+        $theme-map: map-merge(
+          $theme-map,
+          (
+            $key: $value,
+          )
+        ) !global;
+      }
+      @content;
+      $theme-map: null !global;
+    }
+  }
+}
+
+@function themed($key) {
+  @return map-get($theme-map, $key);
+}

@@ -1,0 +1,61 @@
+@if (wideWindow() && !CipherViewLikeUtils.decryptionFailure(cipher())) {
+  <div [class]="quickActionsClass()">
+    @if (CipherViewLikeUtils.canLaunch(cipher())) {
+      <button
+        type="button"
+        bitIconButton="bwi-external-link"
+        size="small"
+        [label]="'launchWebsite' | i18n"
+        (click)="launch()"
+      ></button>
+    }
+
+    <vault-item-copy-actions
+      class="tw-flex tw-flex-nowrap tw-items-center tw-gap-1"
+      [cipher]="cipher()"
+      [showQuickCopyActions]="expandedCopy()"
+    />
+  </div>
+}
+
+@if (visibleActions().length > 0) {
+  <button
+    type="button"
+    bitIconButton="bwi-ellipsis-v"
+    size="small"
+    [label]="'optionsForItem' | i18n: cipher().name"
+    [bitMenuTriggerFor]="rowMenu"
+    vaultItemsTableRowContextMenu
+  ></button>
+  <bit-menu #rowMenu>
+    @for (rowAction of visibleActions(); track rowAction.id) {
+      @if (rowAction.premiumGated?.(cipher())) {
+        <button
+          type="button"
+          bitMenuItem
+          [attr.id]="'vault-items-table_menu-item_' + rowAction.id + '-' + cipher().id"
+          [variant]="rowAction.variant ?? 'primary'"
+          (click)="featureBasedUpgradePaths() ? onArchiveUpgrade() : badge.promptForPremium($event)"
+        >
+          <bit-icon slot="start" fixedWidth [name]="rowAction.icon" />
+          {{ rowAction.label }}
+          <div slot="end" class="-tw-mt-0.5" aria-hidden>
+            <app-premium-badge #badge />
+          </div>
+        </button>
+      } @else {
+        <button
+          type="button"
+          bitMenuItem
+          [attr.id]="'vault-items-table_menu-item_' + rowAction.id + '-' + cipher().id"
+          [variant]="rowAction.variant ?? 'primary'"
+          [disabled]="rowAction.disabled?.(cipher()) ?? false"
+          (click)="handleAction(rowAction)"
+        >
+          <bit-icon slot="start" fixedWidth [name]="rowAction.icon" />
+          {{ rowAction.label }}
+        </button>
+      }
+    }
+  </bit-menu>
+}

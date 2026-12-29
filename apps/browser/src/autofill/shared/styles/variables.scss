@@ -1,0 +1,46 @@
+$font-family-sans-serif: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+$font-family-source-code-pro: "Source Code Pro", monospace;
+
+/**
+ * Colours for the pages DigiVault draws on websites. The values match the light and dark ramps in
+ * libs/components/src/tw-theme.css, which needs Tailwind and so cannot be imported here.
+ */
+$themes: (
+  light: (
+    text: #1b1a17,
+    text-quiet: #6f6a5e,
+    surface: #ffffff,
+    hover: #f1f1f0,
+    selected: #fff5f1,
+    line: #e5e2d9,
+    line-strong: #938e80,
+    frame: #cfcbbe,
+    focus: #0f0e0c,
+    password-special: #b80017,
+    password-number: #1452c1,
+  ),
+  dark: (
+    text: #faf9f6,
+    text-quiet: #a8a396,
+    surface: #1b1a17,
+    hover: #272623,
+    selected: #33211c,
+    line: #38352e,
+    line-strong: #6f6a5e,
+    frame: #4d493f,
+    focus: #ffffff,
+    password-special: #ff8d85,
+    password-number: #8fb3f5,
+  ),
+);
+
+/** Emits each theme as custom properties, so rules read `var(--text)` in either theme. */
+@mixin theme-properties {
+  @each $theme, $colors in $themes {
+    .theme_#{$theme} {
+      @each $name, $value in $colors {
+        --#{$name}: #{$value};
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+<div
+  class="tw-relative tw-flex tw-max-w-full tw-items-start tw-gap-2 tw-overflow-hidden tw-rounded-lg tw-border tw-border-solid tw-border-border-base tw-bg-bg-primary tw-py-1.5 tw-ps-2.5 tw-pe-1.5 tw-text-sm tw-text-fg-heading tw-shadow-lg tw-pointer-events-auto tw-cursor-default"
+  [attr.role]="variant() === 'error' ? 'alert' : null"
+>
+  <i aria-hidden="true" class="bwi tw-flex-none tw-text-base/6 {{ style().icon }}"></i>
+  <div class="tw-min-w-0 tw-flex-1 tw-break-words tw-py-0.5">
+    <span class="tw-sr-only">{{ variant() | i18n }}</span>
+    @if (title(); as title) {
+      <p data-testid="toast-title" class="tw-mb-0 tw-text-sm/5 tw-font-medium">{{ title }}</p>
+    }
+    @for (m of messageArray(); track m) {
+      <p
+        data-testid="toast-message"
+        class="tw-mb-1 last:tw-mb-0"
+        [class]="title() ? 'tw-text-xs/4 tw-text-fg-body' : 'tw-text-sm/5'"
+      >
+        {{ m }}
+      </p>
+    }
+  </div>
+  @if (action(); as action) {
+    <button
+      data-testid="bit-toast-action"
+      class="tw-flex-none tw-self-center"
+      bitLink
+      type="button"
+      (click)="runAction(action)"
+    >
+      {{ action.label }}
+    </button>
+  }
+  <button
+    data-testid="bit-toast-close"
+    class="tw-flex-none"
+    bitIconButton="bwi-close"
+    buttonType="primaryGhost"
+    type="button"
+    size="small"
+    (click)="onClose.emit()"
+    [label]="'close' | i18n"
+  ></button>
+  <div
+    class="tw-absolute tw-bottom-0 tw-start-0 tw-h-0.5 {{ style().progress }}"
+    [style.width]="progressWidth() + '%'"
+  ></div>
+</div>
