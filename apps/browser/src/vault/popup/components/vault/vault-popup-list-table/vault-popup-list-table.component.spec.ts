@@ -1491,6 +1491,20 @@ describe("VaultPopupListTableComponent", () => {
 
       expect(component["firstSuggestion"]()?.cipher.id).toBe("a");
     });
+
+    it("keeps Fill to the right of the hover actions, so it does not move when they appear", async () => {
+      autoFillCiphers$.next([makeCipher({ id: "a" })]);
+      fixture.nativeElement.style.height = "600px";
+      fixture.detectChanges();
+      await fixture.whenStable();
+      fixture.detectChanges();
+
+      const hoverActions: HTMLElement = fixture.nativeElement.querySelector(
+        '[data-testid="row-hover-actions"]',
+      );
+
+      expect(hoverActions.nextElementSibling?.textContent?.trim()).toBe("fill");
+    });
   });
 
   describe("onCipherSelect", () => {

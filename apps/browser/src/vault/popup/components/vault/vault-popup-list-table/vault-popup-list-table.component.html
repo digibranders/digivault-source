@@ -184,19 +184,6 @@
         </span>
       </button>
       <div slot="end" class="tw-flex tw-items-center tw-shrink-0">
-        @if (row.actions.showFill) {
-          <button
-            type="button"
-            bitButton
-            size="small"
-            [buttonType]="row === firstSuggestion() ? 'primary' : 'secondary'"
-            class="tw-me-1"
-            (click)="doAutofill(row.cipher)"
-            [appA11yTitle]="'autofillTitle' | i18n: row.cipher.name"
-          >
-            {{ "fill" | i18n }}
-          </button>
-        }
         <!-- Hidden rather than see-through, so a row at rest gives this width to the text. -->
         <div
           data-testid="row-hover-actions"
@@ -215,6 +202,20 @@
             ></button>
           }
         </div>
+        <!-- After the hover actions, so Fill stays under the pointer when they appear. -->
+        @if (row.actions.showFill) {
+          <button
+            type="button"
+            bitButton
+            size="small"
+            [buttonType]="row === firstSuggestion() ? 'primary' : 'secondary'"
+            class="tw-mx-1"
+            (click)="doAutofill(row.cipher)"
+            [appA11yTitle]="'autofillTitle' | i18n: row.cipher.name"
+          >
+            {{ "fill" | i18n }}
+          </button>
+        }
         <app-item-more-options
           [cipher]="row.cipher"
           [showAutofill]="row.actions.showAutofillInMenu"
